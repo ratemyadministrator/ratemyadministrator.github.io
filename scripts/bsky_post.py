@@ -50,7 +50,7 @@ def link_facets(text):
 
 
 def get(method, params, token):
-    req = urllib.request.Request(API + method + "?" + urllib.parse.urlencode(params),
+    req = urllib.request.Request(API + method + "?" + urllib.parse.urlencode(params, doseq=True),
                                  headers={"Authorization": "Bearer " + token})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
