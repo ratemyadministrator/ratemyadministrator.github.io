@@ -140,48 +140,6 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
-    "cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
-    "author": "calmatters.org",
-    "created": "2026-11-27T21:30:29Z",
-    "text": "California\u2019s higher education systems are considering building their own data centers and creating in-house alternatives to ChatGPT, Claude, and other commercial AI products. cal.news/4jFCPtL\n\n\ud83d\udcf7 McKenzie Patterson",
-    "likes": 17,
-    "reposts": 5,
-    "replies": 4,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3d54ihv2w2u",
-    "comments": [
-      {
-        "author": "danacairnswatson.bsky.social",
-        "text": "These data centers are already here: the libraries! And maybe there should be some area of society that keeps data in a non-electronic form, values authorship, and focuses on education for human actualization rather then efficiency.",
-        "likes": 4,
-        "uri": "at://did:plc:ilbroa3lw4saubgdcfjir6bz/app.bsky.feed.post/3n3d62fzaw22s",
-        "cid": "bafyreifn3ztxrglx4vaysv3gak5dmrwibbu3ci7cc5ykzhgoeflylccbem"
-      },
-      {
-        "author": "brainthink.bsky.social",
-        "text": "My data center is under my desk. Used a Qwen 3.8 local model yesterday and got 131 tokens per second. On a consumer video card. And a consumer PC. Universities can absolutely do this for far cheaper and far less disruptive than AI companies will.",
-        "likes": 1,
-        "uri": "at://did:plc:yztzmjhhxfhydxe2xqppstcb/app.bsky.feed.post/3n3etc6wb4k2g",
-        "cid": "bafyreie57qpho6goy3kinfqipxc5p5ad57ynkbaeknrbup7snzyenp5nca"
-      },
-      {
-        "author": "theonetruedoink.bsky.social",
-        "text": "Because on a world literally on fire we can't have too many water guzzling data centers?",
-        "likes": 1,
-        "uri": "at://did:plc:ljalkqu5k4xtvgdv2n67crst/app.bsky.feed.post/3n3d7zbs7g22w",
-        "cid": "bafyreidkysevstxxuedvddwqwptmdr7vhvovr6uhxivcd6k3bmm3wnmapm"
-      },
-      {
-        "author": "davidsicairos.bsky.social",
-        "text": "California universities building their own data centers is a big decision \u2014 transparency about costs, energy use, and who benefits matters for students and taxpayers.",
-        "likes": 0,
-        "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3dmaxzhbc2y",
-        "cid": "bafyreib7akewzt5anuw434ocllcu3hhvipsyhf6tsjltladafycpii3lqa"
-      }
-    ]
-  },
-  {
-    "source": "followed",
     "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cunav7wc2o",
     "cid": "bafyreicb4unlsgk7l7e2u6ru3gtrzdqb45nmsuayuh2y5bmq5qmr2yfmry",
     "author": "rweingarten.bsky.social",
@@ -257,8 +215,8 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-28T20:02:40.369Z",
     "text": "Being in LA\u2014- 2 earthquakes this am and everyone yawned \u2026",
-    "likes": 15,
-    "reposts": 3,
+    "likes": 21,
+    "reposts": 4,
     "replies": 3,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fiof4hg22o",
     "comments": [
@@ -292,7 +250,7 @@
     "author": "calmatters.org",
     "created": "2026-11-27T02:00:24Z",
     "text": "Starting next month, the U.S. Department of Housing and Urban Development plans to bar all families with a \u201cmixed\u201d immigration status from federally funded housing. The upheaval is expected to hit California harder than any other state. cal.news/4AlxzBq\n\n\ud83d\udcf8 Pablo Unzueta",
-    "likes": 46,
+    "likes": 47,
     "reposts": 38,
     "replies": 2,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3b3qaid2g2r",
@@ -320,15 +278,15 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-28T20:03:20.172Z",
     "text": "The stories here are heartbreaking and infuriating. One child losing SNAP benefits is one too many. To think that millions of children and even more adults lost reliable access to food, as GOP policies drive up the cost of groceries, is simply unconscionable.\nwww.nytimes.com/2026/11/28/u...",
-    "likes": 31,
-    "reposts": 22,
+    "likes": 43,
+    "reposts": 28,
     "replies": 2,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fipl36j22o",
     "comments": [
       {
         "author": "rweingarten.bsky.social",
         "text": "All of this after Republicans promised that children would not be affected. All of this to pay for tax cuts for billionaire donors. This administration needs to stop the constant betrayal of hardworking families.",
-        "likes": 12,
+        "likes": 14,
         "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fipm5h6s2o",
         "cid": "bafyreibhyvstmri26zhajqpm4ijx45fogq3taybjgatgmkrsjolmp3sroe"
       },
@@ -404,7 +362,7 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-28T20:02:47.916Z",
     "text": "Andrea was committed to serving our children and our communities. There was simply no leader\u2014or friend\u2014 like her anywhere in the country. May her memory be a blessing.\nbsky.app/profile/ufta...",
-    "likes": 11,
+    "likes": 13,
     "reposts": 1,
     "replies": 2,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fiomcrjs2o",

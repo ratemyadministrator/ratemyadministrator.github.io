@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:39",
+  "updated": "2026-11-28T21:43",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2d3egfpqk2t": {
       "type": "post",
@@ -216,6 +216,30 @@
       "reply": 0,
       "quote": 0,
       "replied_to": "cfaunited.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3foda7pue2j": {
+      "type": "reply",
+      "to_uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3dmaxzhbc2y",
+      "text": "Add who does the extra work to that list. New tools mean new training and redone courses. Ask whether that time is paid before it quietly becomes part of the job.",
+      "at": "2026-11-28T21:43:48.392740Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3foda7pue2j",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "davidsicairos.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3fod6lpu22o": {
+      "type": "quote",
+      "to_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3ct2etphb2a",
+      "text": "Retired and still picking up work for a college? Check your pension system's limits before you say yes. Finding out afterward is the expensive way.",
+      "at": "2026-11-28T21:43:46.377223Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3fod6lpu22o",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "calmatters.org"
     }
   }
 }
