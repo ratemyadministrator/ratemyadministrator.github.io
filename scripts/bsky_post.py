@@ -186,10 +186,64 @@ def gather_candidates(s):
             out.append({"uri": post["uri"], "cid": post["cid"], "author": post["author"]["handle"],
                         "created": created, "text": post["record"].get("text", "")[:500],
                         "likes": post.get("likeCount", 0), "reposts": post.get("repostCount", 0),
+                        "replies": post.get("replyCount", 0),
                         "url": f"https://bsky.app/profile/{post['author']['handle']}/post/{post['uri'].rsplit('/', 1)[1]}"})
     out.sort(key=lambda c: c["created"], reverse=True)
     json.dump(out, open(CANDIDATES, "w"), indent=2)
     print(len(out), "repost candidates saved")
+    gather_conversations(s, out)
+
+
+CONVERSATIONS = "social/conversations.json"
+SEARCH_TERMS = ["#AcademicSky", "#HigherEd", "#Adjunct", "#FacultyUnion", "shared governance", "adjunct faculty",
+                "faculty senate", "college administrators", "classified staff", "unpaid committee work"]
+MIN_COMMENTS = 2  # only join conversations that already have at least this many comments (Andy, 2026-11-28)
+
+
+def gather_conversations(s, candidates):
+    """Posts from the last 48 hours that already have a real conversation (MIN_COMMENTS+ replies), from
+    accounts we follow and from Bluesky search, with their existing top-level comments, so the operator
+    can join a discussion instead of being the only commenter. Writes social/conversations.json."""
+    since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=48)).isoformat()
+    already = {r.get("root_uri") for r in load(REPLIED)} | {r.get("to_uri") for r in load(REPLIED)}
+    pool = {c["uri"]: {"source": "followed", **c} for c in candidates if c.get("replies", 0) >= MIN_COMMENTS}
+    for term in SEARCH_TERMS:
+        try:
+            res = get("app.bsky.feed.searchPosts", {"q": term, "limit": 25, "sort": "top", "since": since}, s["accessJwt"])["posts"]
+        except Exception as e:
+            print("search failed", term, e)
+            continue
+        for post in res:
+            rec = post.get("record", {})
+            if rec.get("reply") or post.get("replyCount", 0) < MIN_COMMENTS or post["author"]["did"] == s["did"]:
+                continue
+            if post["uri"] not in pool:
+                pool[post["uri"]] = {"source": f"search: {term}", "uri": post["uri"], "cid": post["cid"],
+                                     "author": post["author"]["handle"], "created": rec.get("createdAt", ""),
+                                     "text": rec.get("text", "")[:500], "likes": post.get("likeCount", 0),
+                                     "replies": post.get("replyCount", 0),
+                                     "url": f"https://bsky.app/profile/{post['author']['handle']}/post/{post['uri'].rsplit('/', 1)[1]}"}
+    out = []
+    for uri, c in sorted(pool.items(), key=lambda kv: (kv[1].get("replies", 0), kv[1].get("likes", 0)), reverse=True)[:25]:
+        if uri in already or c.get("created", "") < since:
+            continue
+        try:
+            thread = get("app.bsky.feed.getPostThread", {"uri": uri, "depth": 1, "parentHeight": 0}, s["accessJwt"])["thread"]
+        except Exception as e:
+            print("thread failed", uri, e)
+            continue
+        comments = []
+        for r in thread.get("replies", []) or []:
+            p = r.get("post")
+            if not p or p["author"]["did"] == s["did"]:
+                continue
+            comments.append({"author": p["author"]["handle"], "text": p["record"].get("text", "")[:400],
+                             "likes": p.get("likeCount", 0), "uri": p["uri"], "cid": p["cid"]})
+        comments.sort(key=lambda x: x["likes"], reverse=True)
+        if len(comments) >= MIN_COMMENTS:
+            out.append({**c, "comments": comments[:8]})
+    json.dump(out, open(CONVERSATIONS, "w"), indent=2)
+    print(len(out), "conversations saved")
 
 
 def repost_some(s):
