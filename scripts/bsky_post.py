@@ -10,8 +10,11 @@ Queue format: a list of {"id": "...", "text": "...", "kind": "...", "not_before"
 "priority": true (optional, skips variety rules), "links": [{"text", "url"}] (optional: makes those
 words in the text a link, so long URLs don't count toward the 300 characters),
 "image": "social/images/<file>.png" (optional: a card shown with the post), "alt": "..." (required with an image),
-"aspect": [width, height] (optional, 1200x675 for images)}. Kinds: editorial, solidarity, news, win, spotlight,
+"aspect": [width, height] (optional, 1200x675 for images),
+"quote": {"uri", "cid"} (optional: makes the post a quote post of that post)}. Kinds: editorial, solidarity, news, win, spotlight,
 know-your-rights, site, question. Up to two posts a day, rotating kinds; solidarity at most once per 3 days.
+A social/repost.json item with "text" is published as a quote post with that one-line take instead of a
+plain repost (never during the evening no-post run).
 URLs in the text become clickable links. Each run publishes at most one post. Published posts
 move to social/posted.json along with their Bluesky link.
 """
@@ -96,8 +99,15 @@ IMAGE_TYPES = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg"}
 IMAGE_MAX_BYTES = 1_000_000
 
 
+def quote_embed(ref):
+    return {"$type": "app.bsky.embed.record", "record": {"uri": ref["uri"], "cid": ref["cid"]}}
+
+
 def image_problem(post):
-    """Why this queued post's image can't be published, or None. Posts without an image are fine."""
+    """Why this queued post's image or quote can't be published, or None. Posts without either are fine."""
+    quote = post.get("quote")
+    if quote is not None and not (isinstance(quote, dict) and quote.get("uri") and quote.get("cid")):
+        return "a quote needs the quoted post's uri and cid"
     path = post.get("image")
     if not path:
         return None
@@ -248,23 +258,42 @@ def gather_conversations(s, candidates):
 
 
 def repost_some(s):
-    """Repost up to REPOSTS_PER_RUN items from social/repost.json (each {"uri", "cid"}, as in candidates.json)."""
+    """Share up to REPOSTS_PER_RUN items from social/repost.json (each {"uri", "cid"}, as in candidates.json).
+    An item with "text" becomes a quote post with that take; it waits during the evening no-post run."""
     todo, done = load(REPOST), load(REPOSTED)
     shared = {r["uri"] for r in done}
-    for item in todo[:REPOSTS_PER_RUN]:
+    no_post = os.environ.get("NO_POST", "").lower() == "true"
+    ready = [i for i in todo if not (no_post and i.get("text", "").strip())]
+    for item in ready[:REPOSTS_PER_RUN]:
         todo.remove(item)
         if item["uri"] in shared:
             continue
+        shared.add(item["uri"])
         now = datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z")
+        take, mine = item.get("text", "").strip(), {}
         try:
-            call("com.atproto.repo.createRecord", {"repo": s["did"], "collection": "app.bsky.feed.repost",
-                 "record": {"$type": "app.bsky.feed.repost", "subject": {"uri": item["uri"], "cid": item["cid"]},
-                            "createdAt": now}}, s["accessJwt"])
-            result = "reposted"
+            if len(take) > 300:
+                raise ValueError(f"quote text is {len(take)} characters; Bluesky allows 300")
+            if take:
+                record = {"$type": "app.bsky.feed.post", "text": take, "langs": ["en"], "createdAt": now,
+                          "embed": quote_embed(item)}
+                facets = link_facets(take)
+                if facets:
+                    record["facets"] = facets
+                r = call("com.atproto.repo.createRecord", {"repo": s["did"], "collection": "app.bsky.feed.post",
+                         "record": record}, s["accessJwt"])
+                mine = {"post_uri": r["uri"],
+                        "post_url": f"https://bsky.app/profile/{s['handle']}/post/{r['uri'].rsplit('/', 1)[1]}"}
+                result = "quoted"
+            else:
+                call("com.atproto.repo.createRecord", {"repo": s["did"], "collection": "app.bsky.feed.repost",
+                     "record": {"$type": "app.bsky.feed.repost", "subject": {"uri": item["uri"], "cid": item["cid"]},
+                                "createdAt": now}}, s["accessJwt"])
+                result = "reposted"
         except Exception as e:
             result = f"failed: {e}"
         print(item["uri"], result)
-        done.append({**item, "at": now, "result": result})
+        done.append({**item, **mine, "at": now, "result": result})
     json.dump(todo, open(REPOST, "w"), indent=2)
     json.dump(done, open(REPOSTED, "w"), indent=2)
 
@@ -361,6 +390,10 @@ def record_engagement(s):
     for r in replied:
         if r.get("uri") and r.get("at", "") > since:
             items[r["uri"]] = {"type": "reply", "to_uri": r.get("to_uri"), "text": r["text"][:200], "at": r["at"], "url": r.get("url")}
+    for r in load(REPOSTED):
+        if r.get("post_uri") and r.get("at", "") > since:
+            items[r["post_uri"]] = {"type": "quote", "to_uri": r["uri"], "text": r["text"][:200], "at": r["at"],
+                                    "url": r.get("post_url")}
     uris = list(items)
     for i in range(0, len(uris), 25):
         try:
@@ -371,7 +404,7 @@ def record_engagement(s):
         except Exception as e:
             print("engagement lookup failed:", e)
     # who we replied to, by handle, for the report
-    to = [it["to_uri"] for it in items.values() if it["type"] == "reply" and it.get("to_uri")]
+    to = [it["to_uri"] for it in items.values() if it.get("to_uri")]
     for i in range(0, len(to), 25):
         try:
             handles = {p["uri"]: p["author"]["handle"] for p in get("app.bsky.feed.getPosts", {"uris": to[i:i + 25]}, s["accessJwt"])["posts"]}
@@ -515,6 +548,10 @@ def main():
             return
         record["embed"] = {"$type": "app.bsky.embed.images", "images": [
             {"image": blob, "alt": post["alt"][:2000], "aspectRatio": {"width": w, "height": h}}]}
+    if post.get("quote"):  # quote post; a card or video, if any, is shown with the quoted post
+        quoted = quote_embed(post["quote"])
+        record["embed"] = ({"$type": "app.bsky.embed.recordWithMedia", "record": quoted, "media": record["embed"]}
+                           if "embed" in record else quoted)
     r = call("com.atproto.repo.createRecord",
              {"repo": s["did"], "collection": "app.bsky.feed.post", "record": record}, s["accessJwt"])
     rkey = r["uri"].rsplit("/", 1)[1]
