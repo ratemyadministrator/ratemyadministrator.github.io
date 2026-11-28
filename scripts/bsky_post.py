@@ -256,13 +256,15 @@ def send_replies(s):
         facets = link_facets(text)
         if facets:
             record["facets"] = facets
+        mine = {}
         try:
-            call("com.atproto.repo.createRecord", {"repo": s["did"], "collection": "app.bsky.feed.post", "record": record}, s["accessJwt"])
+            r = call("com.atproto.repo.createRecord", {"repo": s["did"], "collection": "app.bsky.feed.post", "record": record}, s["accessJwt"])
             result = "replied"
+            mine = {"uri": r["uri"], "url": f"https://bsky.app/profile/{s['handle']}/post/{r['uri'].rsplit('/', 1)[1]}"}
         except Exception as e:
             result = f"failed: {e}"
         print("reply", item["to_uri"], result)
-        done.append({**item, "at": now, "result": result})
+        done.append({**item, **mine, "at": now, "result": result})
     mentions = load(MENTIONS)
     answered = {d["to_uri"] for d in done if d.get("result") == "replied"}
     for m in mentions:
@@ -271,6 +273,61 @@ def send_replies(s):
     json.dump(mentions, open(MENTIONS, "w"), indent=2)
     json.dump(todo, open(REPLIES, "w"), indent=2)
     json.dump(done, open(REPLIED, "w"), indent=2)
+
+
+ENGAGEMENT = "social/engagement.json"
+
+
+def record_engagement(s):
+    """Likes, reposts, replies and quotes on our posts and replies from the last 14 days, for the
+    daily report: social/engagement.json maps each of our post URIs to its counts and context.
+    Also works out, for replies posted before URIs were saved, which post of ours is the reply."""
+    since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=14)).isoformat()
+    posted, replied = load(POSTED), load(REPLIED)
+    items = {}
+    for p in posted:
+        if p.get("posted_at", "") > since and p.get("url") and not p.get("deleted_at"):
+            rkey = p["url"].rstrip("/").rsplit("/", 1)[1]
+            items[f"at://{s['did']}/app.bsky.feed.post/{rkey}"] = {"type": "post", "id": p.get("id"), "kind": p.get("kind"),
+                                                                  "text": p["text"][:200], "at": p["posted_at"], "url": p["url"]}
+    missing = [r for r in replied if r.get("result") == "replied" and not r.get("uri") and r.get("at", "") > since]
+    if missing:  # find our older replies by matching text in our own feed
+        try:
+            feed = get("app.bsky.feed.getAuthorFeed", {"actor": s["did"], "limit": 100, "filter": "posts_with_replies"}, s["accessJwt"])["feed"]
+            for r in missing:
+                for f in feed:
+                    if f["post"]["record"].get("text", "").strip() == r["text"].strip():
+                        r["uri"] = f["post"]["uri"]
+                        r["url"] = f"https://bsky.app/profile/{s['handle']}/post/{r['uri'].rsplit('/', 1)[1]}"
+                        break
+            json.dump(replied, open(REPLIED, "w"), indent=2)
+        except Exception as e:
+            print("couldn't match older replies:", e)
+    for r in replied:
+        if r.get("uri") and r.get("at", "") > since:
+            items[r["uri"]] = {"type": "reply", "to_uri": r.get("to_uri"), "text": r["text"][:200], "at": r["at"], "url": r.get("url")}
+    uris = list(items)
+    for i in range(0, len(uris), 25):
+        try:
+            for post in get("app.bsky.feed.getPosts", {"uris": uris[i:i + 25]}, s["accessJwt"])["posts"]:
+                it = items.get(post["uri"])
+                if it is not None:
+                    it.update({k: post.get(k + "Count", 0) for k in ("like", "repost", "reply", "quote")})
+        except Exception as e:
+            print("engagement lookup failed:", e)
+    # who we replied to, by handle, for the report
+    to = [it["to_uri"] for it in items.values() if it["type"] == "reply" and it.get("to_uri")]
+    for i in range(0, len(to), 25):
+        try:
+            handles = {p["uri"]: p["author"]["handle"] for p in get("app.bsky.feed.getPosts", {"uris": to[i:i + 25]}, s["accessJwt"])["posts"]}
+            for it in items.values():
+                if it.get("to_uri") in handles:
+                    it["replied_to"] = handles[it["to_uri"]]
+        except Exception as e:
+            print("handle lookup failed:", e)
+    out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat()[:16], "items": items}
+    json.dump(out, open(ENGAGEMENT, "w"), indent=2)
+    print(len(items), "posts/replies with engagement recorded")
 
 
 def record_stats(s):
@@ -335,12 +392,14 @@ def main():
     s = call("com.atproto.server.createSession", {"identifier": handle, "password": pw})
     if os.environ.get("STATS_ONLY", "").lower() == "true":  # fresh numbers for the daily report; no posting or following
         record_stats(s)
+        record_engagement(s)
         return
     follow_some(s)
     repost_some(s)
     gather_mentions(s)
     record_stats(s)
     send_replies(s)
+    record_engagement(s)
     gather_candidates(s)
     if os.environ.get("NO_POST", "").lower() == "true":  # evening run: engagement and stats only
         print("Evening run: no post.")
