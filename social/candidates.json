@@ -1,11 +1,41 @@
 [
   {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3fab7cs322d",
+    "cid": "bafyreigxxcwtff6talunthzupoxblmullur4iohp5qb6cvxnk2e5gu4ikq",
+    "author": "insidehighered.com",
+    "created": "2026-11-28T17:32:08.125765108Z",
+    "text": "ICYMI | Here are some headlines from this week:\n\n\ud83e\udd16 What\u2019s Really Fueling Higher Ed\u2019s AI \u2018Witch Hunt\u2019?\n\ud83d\udc68\u200d\ud83c\udf93 What Students Want From Student Success Leaders\n\ud83c\udf0f Global Higher Education Enrollments \u2018to Peak by 2036\u2019\n\nRead the full weekly news update \u27a1\ufe0f https://bit.ly/4jhqWKJ",
+    "likes": 0,
+    "reposts": 0,
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3fab7cs322d"
+  },
+  {
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3f6iplrnb24",
+    "cid": "bafyreibt7gz5g4u4cb2fjapqqq2v7txwwzrlhsjnfxotgyynswv6lar5de",
+    "author": "calmatters.org",
+    "created": "2026-11-28T17:00:32Z",
+    "text": "Leaders and business owners around the state agree that the results of the midterm elections could bring about changes as the president loses the Republican-majority Congress that gave him outsized power \u2014 but not all the possible changes would be welcome to them. cal.news/4zTlYsD \n\n\ud83d\udcf7 Chad Surmick",
+    "likes": 4,
+    "reposts": 1,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3f6iplrnb24"
+  },
+  {
+    "uri": "at://did:plc:ysdibsjglggly2lpmoekupxd/app.bsky.feed.post/3n3ey7y25vk2t",
+    "cid": "bafyreibwzkobqxmmsjpojasuqp4lc5jnjzmir22arf24ecohto6a5hdkfu",
+    "author": "psc-cuny.org",
+    "created": "2026-11-28T15:08:17.024Z",
+    "text": "PSC statement on the passing of Senate Majority Leader Andrea Stewart-Cousins",
+    "likes": 6,
+    "reposts": 2,
+    "url": "https://bsky.app/profile/psc-cuny.org/post/3n3ey7y25vk2t"
+  },
+  {
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3dm7axymu25",
     "cid": "bafyreicjsjkq7hqkut56mesb3dyxrhhmpu2yeq6k2fu4jeromfvmejb44e",
     "author": "calmatters.org",
     "created": "2026-11-28T02:00:27Z",
     "text": "Opinion | California's philanthropic funders need to give bravely, counteract federal cuts\n\nFoundations and donors should increase support for CA nonprofits serving immigrants, low-income and racial communities losing federal funds.",
-    "likes": 10,
+    "likes": 16,
     "reposts": 4,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3dm7axymu25"
   },
@@ -25,8 +55,8 @@
     "author": "calmatters.org",
     "created": "2026-11-27T23:00:21Z",
     "text": "California, along with 21 other states and Washington D.C., filed a lawsuit on Monday challenging a Trump administration rule that would bar tens of thousands of low-income households from receiving federal housing assistance. cal.news/4AP10Mb\n\n\ud83d\udcf7 Larry Valenzuela",
-    "likes": 22,
-    "reposts": 10,
+    "likes": 25,
+    "reposts": 11,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3dc57dr372d"
   },
   {
@@ -35,8 +65,8 @@
     "author": "calmatters.org",
     "created": "2026-11-27T21:30:29Z",
     "text": "California\u2019s higher education systems are considering building their own data centers and creating in-house alternatives to ChatGPT, Claude, and other commercial AI products. cal.news/4jFCPtL\n\n\ud83d\udcf7 McKenzie Patterson",
-    "likes": 13,
-    "reposts": 4,
+    "likes": 17,
+    "reposts": 5,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3d54ihv2w2u"
   },
   {
@@ -45,8 +75,8 @@
     "author": "calmatters.org",
     "created": "2026-11-27T20:00:40Z",
     "text": "Pockets of unvaccinated communities have driven local outbreaks in the state, including two earlier this year in Shasta and Riverside counties as well as a regional outbreak in Sacramento and Placer counties. cal.news/4j3SNhf\n\n\ud83d\udcf7 Justin Sullivan",
-    "likes": 17,
-    "reposts": 6,
+    "likes": 19,
+    "reposts": 7,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3cy3vhbjr25"
   },
   {
@@ -55,8 +85,8 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-27T18:58:48.069Z",
     "text": "Just heard-so tragic!! Andrea Stewart Cousins was a smart, strategic, caring legislator. She will be sorely missed.  nypost.com/2026/11/27/u...,",
-    "likes": 26,
-    "reposts": 6,
+    "likes": 34,
+    "reposts": 10,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cunav7wc2o"
   },
   {
@@ -65,7 +95,7 @@
     "author": "calmatters.org",
     "created": "2026-11-27T18:30:20Z",
     "text": "California limits how much retirees can work while receiving a pension, but people \u2014 and employers \u2014 often make mistakes. CalPERS is trying to clarify the rules with two new policies.  cal.news/4AWCKI0\n\n\ud83d\udcf7 Miguel Gutierrez Jr. ",
-    "likes": 6,
+    "likes": 7,
     "reposts": 3,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3ct2etphb2a"
   },
@@ -85,8 +115,8 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-27T16:40:39.237Z",
     "text": "Devices down, eyes up, hands-on. Educators across California are seeing what happens when kids put their phones away: more engagement in the classroom, more face-to-face conversations and, in some schools, less bullying & fewer fights. www.latimes.com/california/s...",
-    "likes": 38,
-    "reposts": 16,
+    "likes": 41,
+    "reposts": 18,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmwa25gc23"
   },
   {
@@ -95,8 +125,8 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-27T16:39:57.272Z",
     "text": "Thousands of Americans provide care for family members or loved ones, and the cost of providing that care goes beyond just finances - it takes a toll on caregivers' mental & physical health too. We should be providing more support for these caregivers. www.kff.org/public-opini...",
-    "likes": 15,
-    "reposts": 4,
+    "likes": 16,
+    "reposts": 5,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmuxzgys23"
   },
   {
@@ -105,8 +135,8 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-27T16:38:51.286Z",
     "text": "This is a huge win for working people. With the passage of Prop 3, Vermont will:\n\u270aEstablish a state constitutional right for workers to organize or join a union\n\u270aProhibit laws that interfere with the right to collectively bargain\n\u270aProhibit right-to-work laws\nafscme.org/blog/vermont...",
-    "likes": 30,
-    "reposts": 10,
+    "likes": 31,
+    "reposts": 12,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmsz3qjk23"
   },
   {
@@ -135,8 +165,8 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-27T16:36:39.376Z",
     "text": "Educators, nurses, and public servants did everything right for years; now processing delays, errors, and system glitches are keeping their loan forgiveness stuck. These are not just glitches for them; it\u2019s their financial future. www.forbes.com/sites/adammi...",
-    "likes": 21,
-    "reposts": 7,
+    "likes": 22,
+    "reposts": 8,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmp3c56s23"
   },
   {
@@ -155,8 +185,8 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-11-27T16:35:14.587Z",
     "text": "Anti-public school talking heads are desperate to keep their billionaire donors\u2019 money flowing after the midterm losses. They\u2019re spreading a false post-election narrative to diminish public education despite what we all know when talking to folks in our communities \u2013 public schools matter \u2013 a lot!",
-    "likes": 13,
-    "reposts": 1,
+    "likes": 14,
+    "reposts": 2,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmmkgmfs23"
   },
   {
@@ -205,7 +235,7 @@
     "author": "calmatters.org",
     "created": "2026-11-27T02:00:24Z",
     "text": "Starting next month, the U.S. Department of Housing and Urban Development plans to bar all families with a \u201cmixed\u201d immigration status from federally funded housing. The upheaval is expected to hit California harder than any other state. cal.news/4AlxzBq\n\n\ud83d\udcf8 Pablo Unzueta",
-    "likes": 45,
+    "likes": 46,
     "reposts": 38,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3b3qaid2g2r"
   },
@@ -390,16 +420,6 @@
     "url": "https://bsky.app/profile/insidehighered.com/post/3n36cjo46si2b"
   },
   {
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n36b7bsply25",
-    "cid": "bafyreiamsileaguqwd4fzrq5pbvngo4eq5u5xfzmmbppckbq4bojeyv3ni",
-    "author": "calmatters.org",
-    "created": "2026-11-25T23:00:18Z",
-    "text": "California\u2019s workforce is projected to get much older over the next decade. By 2040, about 23% of Californians will be 65 or older, according to an October report from the Public Policy Institute of California. cal.news/3VcxxwG\n\n\ud83d\udcf7 Miguel Gutierrez Jr.",
-    "likes": 11,
-    "reposts": 2,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n36b7bsply25"
-  },
-  {
     "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n367a67az52h",
     "cid": "bafyreic2zxclyjafxjdlze6pednec6uc7yzeqdnoyhhfyyrkny2vwwfwsq",
     "author": "insidehighered.com",
@@ -435,8 +455,8 @@
     "author": "byjoshmoody.bsky.social",
     "created": "2026-11-25T20:24:57.317Z",
     "text": "Scoop: Education Secretary Linda McMahon and co-defendants (Vince McMahon, WWE, TKO) have agreed to private mediation with the 'Ring Boys' who accused them of overlooking child sexual abuse. The move raises the prospect of a settlement without a trial. \nwww.insidehighered.com/news/governm...",
-    "likes": 12,
-    "reposts": 12,
+    "likes": 13,
+    "reposts": 13,
     "url": "https://bsky.app/profile/byjoshmoody.bsky.social/post/3n35yjhqnoc25"
   },
   {
@@ -505,8 +525,8 @@
     "author": "aaup.org",
     "created": "2026-11-25T16:45:34.742Z",
     "text": "Florida\u2019s Commission for Independent Education voted to require private colleges to respond to ED Secretary McMahon\u2019s Compact 2.0 or lose state licensure\u2026\ud83d\udc40\n\nSee AAUP Compact 2.0 resources here:\n\nwww.aaup.org/issues-highe...",
-    "likes": 5,
-    "reposts": 3,
+    "likes": 8,
+    "reposts": 5,
     "url": "https://bsky.app/profile/aaup.org/post/3n35mb6wqjk2l"
   },
   {
@@ -560,16 +580,6 @@
     "url": "https://bsky.app/profile/aft.org/post/3n35hem5nkk2q"
   },
   {
-    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n35eo7zrx62k",
-    "cid": "bafyreiglqhalqpiuzyddwtc6voukr7fpsmzuji2i6xh3iljqrx2xvprpki",
-    "author": "insidehighered.com",
-    "created": "2026-11-25T14:29:42.149627175Z",
-    "text": "Career Advice | Why Professors Should Teach the Relational Aspects of Group Work\n\nTeaching students to thoughtfully navigate situations where peers contribute unequally is an important part of career preparation. By Sothy Eng: https://bit.ly/4zGY0k4\n\n#EDUSky #AcademicSky #HigherEd",
-    "likes": 5,
-    "reposts": 1,
-    "url": "https://bsky.app/profile/insidehighered.com/post/3n35eo7zrx62k"
-  },
-  {
     "uri": "at://did:plc:oxahz6hhtvdg7wbpsy6iausu/app.bsky.feed.post/3n33wuvtovw2v",
     "cid": "bafyreif4l3xsmeetreqp7b5jilsyu52y5jmdkylgx56tvg63xqqdfvjlvu",
     "author": "cfaunited.bsky.social",
@@ -618,55 +628,5 @@
     "likes": 9,
     "reposts": 5,
     "url": "https://bsky.app/profile/aft.org/post/3n33ob5v6yo2l"
-  },
-  {
-    "uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3346dhvbc2t",
-    "cid": "bafyreic2a4cxudkjmcpe2yfdgiqqfwbbizgemzsbgvul4wcjv3l6kiwkge",
-    "author": "aaup.org",
-    "created": "2026-11-24T16:52:19.482Z",
-    "text": "\u201cA staggering amount of what the world knows about diet & health is due to the work of Walter and his colleagues\u2026to pause that even for a second is a deplorable assault on the public good.\u201d\n\nCongress must end Trump\u2019s disastrous, deadly assault on science immediately.",
-    "likes": 37,
-    "reposts": 12,
-    "url": "https://bsky.app/profile/aaup.org/post/3n3346dhvbc2t"
-  },
-  {
-    "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n32zbt7vkb2q",
-    "cid": "bafyreicmpnw3jukohuowtnp67tdbllusmv6clogb7curvvybvumnrrzxqu",
-    "author": "chronicle.com",
-    "created": "2026-11-24T16:00:35.422399463Z",
-    "text": "Opinion: Three Emory professors arrested during a 2024 campus protest sued the university. Now Emory is using an anti-SLAPP motion \u2014 a tool meant to protect speech \u2014 to argue the professors are trying to intimidate it. Read their essay: https://chroni.cl/4ja1CEO",
-    "likes": 16,
-    "reposts": 7,
-    "url": "https://bsky.app/profile/chronicle.com/post/3n32zbt7vkb2q"
-  },
-  {
-    "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n32vwltnxw2t",
-    "cid": "bafyreihxdkfewgrlrspbpekpkfrrcnhiv3owuonxatme3ky452mibqgfwu",
-    "author": "chronicle.com",
-    "created": "2026-11-24T15:00:37.346347571Z",
-    "text": "UC Berkeley's business school is piloting an AI grading tool in the spring. Intended to save professors and teaching assistants time, the tool has raised some questions about the impact on students and working conditions. https://chroni.cl/4zMnCfr",
-    "likes": 5,
-    "reposts": 2,
-    "url": "https://bsky.app/profile/chronicle.com/post/3n32vwltnxw2t"
-  },
-  {
-    "uri": "at://did:plc:3a2boyuqqdv3igi2lzfqkiul/app.bsky.feed.post/3n32tdzez2s2q",
-    "cid": "bafyreig3ayb7kmzdsznpcdha25mvz3m5khixbegrg56fn7v65pol42r6fe",
-    "author": "apscuf.org",
-    "created": "2026-11-24T14:14:26.558Z",
-    "text": "Rural education matters: Save Mansfield University\n\npenncapital-star.com/education/ru...\n\n#SaveMansfield",
-    "likes": 1,
-    "reposts": 0,
-    "url": "https://bsky.app/profile/apscuf.org/post/3n32tdzez2s2q"
-  },
-  {
-    "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n32tcb66wr22",
-    "cid": "bafyreie2jx3manfw6bgksz3hz6d7aenrzfpe32mxyujlb2wpqlcht2ilhi",
-    "author": "chronicle.com",
-    "created": "2026-11-24T14:13:27.593267984Z",
-    "text": "Opinion: For millennial humanities scholars, the choice can feel stark: build an audience online and risk institutional skepticism, or stay offline and get left out of the conversation. https://chroni.cl/49c6e8X",
-    "likes": 5,
-    "reposts": 1,
-    "url": "https://bsky.app/profile/chronicle.com/post/3n32tcb66wr22"
   }
 ]
