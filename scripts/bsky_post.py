@@ -306,7 +306,7 @@ def record_stats(s):
     print("followers", prof.get("followersCount", 0), "new", counts)
 
 
-GAP_HOURS = 10  # morning and evening runs can each post: up to two posts a day
+GAP_HOURS = 3  # the 16:07 and 20:07 UTC runs are 4 hours apart, so both can post: two posts a day
 KIND_CAPS = {"solidarity": 3}  # at most one post of this kind per N days (unless "priority": true)
 
 
@@ -342,6 +342,9 @@ def main():
     record_stats(s)
     send_replies(s)
     gather_candidates(s)
+    if os.environ.get("NO_POST", "").lower() == "true":  # evening run: engagement and stats only
+        print("Evening run: no post.")
+        return
     queue = json.load(open(QUEUE)) if os.path.exists(QUEUE) else []
     today = datetime.date.today().isoformat()
     post_id = os.environ.get("POST_ID", "").strip()

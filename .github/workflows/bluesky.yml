@@ -1,10 +1,12 @@
 name: Post to Bluesky
 
-# Publishes at most one queued post per run from social/queue.json.
+# Two posting runs a day (8:07 AM and 12:07 PM Pacific), each publishing at most one queued post,
+# plus an evening run that only reposts, gathers candidates and records stats (never posts).
 on:
   schedule:
-    - cron: "17 17 * * *"   # about 9-10 AM Pacific
-    - cron: "47 2 * * *"    # about 6-7 PM Pacific (reposts and fresh candidates; still one post a day max)
+    - cron: "7 16 * * *"    # 8:07 AM Pacific (9:07 AM during daylight time): post
+    - cron: "7 20 * * *"    # 12:07 PM Pacific: post
+    - cron: "47 2 * * *"    # about 6:47 PM Pacific: reposts, replies, candidates, stats; no post
   workflow_dispatch:
     inputs:
       stats_only:
@@ -34,6 +36,7 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           STATS_ONLY: ${{ inputs.stats_only }}
           POST_ID: ${{ inputs.post_id }}
+          NO_POST: ${{ github.event.schedule == '47 2 * * *' }}
         run: python3 scripts/bsky_post.py
       - name: Save queue changes
         run: |
