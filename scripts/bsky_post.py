@@ -29,6 +29,7 @@ REPOSTS_PER_RUN = 2
 MENTIONS, REPLIES, REPLIED = "social/mentions.json", "social/replies.json", "social/replied.json"
 REPLIES_PER_RUN = 5
 STATS = "social/stats.json"
+STARTER = "social/starterpack.json"
 
 
 def call(method, body, token=None):
@@ -165,6 +166,58 @@ def follow_some(s):
         todo.remove(handle)
     json.dump(todo, open(FOLLOW, "w"), indent=2)
     json.dump(done, open(FOLLOWED, "w"), indent=2)
+
+
+def starter_pack(s):
+    """Create or top up the starter pack described in social/starterpack.json ({"name", "description",
+    "handles": [...], "intro": {"id", "text", "not_before"}}). Progress (list_uri, items, uri, url) is
+    saved after every step, so a failed run resumes without creating duplicates. To refresh the pack,
+    add handles (or remove one together with its "items" entry after deleting it in the app).
+    The first time the pack exists, the intro post is added to the queue with the pack as its card."""
+    if not os.path.exists(STARTER):
+        return
+    cfg = json.load(open(STARTER))
+    save = lambda: json.dump(cfg, open(STARTER, "w"), indent=2)
+    now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z")
+    create = lambda collection, record: call("com.atproto.repo.createRecord", {
+        "repo": s["did"], "collection": collection,
+        "record": {"$type": collection, **record, "createdAt": now()}}, s["accessJwt"])
+    try:
+        if not cfg.get("list_uri"):
+            cfg["list_uri"] = create("app.bsky.graph.list", {
+                "purpose": "app.bsky.graph.defs#referencelist", "name": cfg["name"]})["uri"]
+            save()
+        items = cfg.setdefault("items", {})
+        for handle in cfg["handles"]:
+            if handle in items:
+                continue
+            try:
+                did = get("com.atproto.identity.resolveHandle", {"handle": handle}, s["accessJwt"])["did"]
+            except urllib.error.HTTPError as e:  # handle gone or renamed: leave it out
+                print(f"::warning::Starter pack: skipping {handle}: {e}")
+                continue
+            items[handle] = create("app.bsky.graph.listitem", {"subject": did, "list": cfg["list_uri"]})["uri"]
+            save()
+        if not cfg.get("uri"):
+            if len(items) < 8:  # Bluesky starter packs need a minimum number of accounts to be useful
+                print(f"::warning::Starter pack waits: only {len(items)} accounts added.")
+                return
+            r = create("app.bsky.graph.starterpack", {
+                "name": cfg["name"], "description": cfg["description"], "list": cfg["list_uri"]})
+            cfg["uri"], cfg["cid"] = r["uri"], r["cid"]
+            cfg["url"] = f"https://bsky.app/starter-pack/{s['handle']}/{r['uri'].rsplit('/', 1)[1]}"
+            save()
+            print("Starter pack:", cfg["url"])
+        intro = cfg.get("intro")
+        if intro and not cfg.get("intro_queued"):
+            queue = load(QUEUE)
+            if not any(p.get("id") == intro["id"] for p in queue + load(POSTED)):
+                queue.append({**intro, "kind": "site", "quote": {"uri": cfg["uri"], "cid": cfg["cid"]}})
+                json.dump(queue, open(QUEUE, "w"), indent=2)
+            cfg["intro_queued"] = True
+            save()
+    except Exception as e:  # never block replies or posting; the next run resumes
+        print(f"::warning::Starter pack not finished: {e}")
 
 
 def load(path):
@@ -483,6 +536,7 @@ def main():
         record_engagement(s)
         return
     follow_some(s)
+    starter_pack(s)
     repost_some(s)
     gather_mentions(s)
     record_stats(s)
