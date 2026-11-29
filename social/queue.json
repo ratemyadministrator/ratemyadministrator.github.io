@@ -132,18 +132,6 @@
     "kind": "editorial"
   },
   {
-    "id": "news-berkeley-ai-grading",
-    "kind": "news",
-    "not_before": "2026-11-24",
-    "text": "UC Berkeley's business school is piloting an AI grading tool in the spring, raising questions about students and working conditions, the Chronicle reports. Faculty and TAs should have a say before tools like this change the job.\n\nRead more #AcademicSky",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://chroni.cl/4zMnCfr"
-      }
-    ]
-  },
-  {
     "id": "card-question-unpaid",
     "kind": "question",
     "not_before": "2026-11-24",
