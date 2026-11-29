@@ -132,14 +132,6 @@
     "kind": "editorial"
   },
   {
-    "id": "card-question-unpaid",
-    "kind": "question",
-    "not_before": "2026-11-24",
-    "text": "Reply with the task, not the names. We're listening.\n\n#AcademicSky #HigherEd",
-    "image": "social/images/rma-question-unpaid.png",
-    "alt": "Card: QUESTION FOR FACULTY AND STAFF. What unpaid task were you handed this semester? Committee work, events, trainings outside contract hours. Reply below. No names needed. Footer: ratemyadministrator.github.io, @ratemyadmin.bsky.social"
-  },
-  {
     "id": "card-post-safely",
     "kind": "site",
     "not_before": "2026-11-26",
