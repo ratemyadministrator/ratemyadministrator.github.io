@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "to_uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3fsarygt223",
+    "to_cid": "bafyreibey3zgsmipdmmfk4hphew3tpxxpha6xzazehbjd4g7wsjzosjn7e",
+    "root_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
+    "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
+    "text": "Agreed. If there's no budget line for it, the plan assumes someone will do it for free. Ask to see that line before the decision, not after."
+  },
+  {
+    "to_uri": "at://did:plc:e2hwjrn5pa5i67anhvpysxev/app.bsky.feed.post/3n3hg55ri522d",
+    "to_cid": "bafyreihulxmcgpa22idmy2whknbbrotlradvgs5mnprtvpbxbjzpdnm56m",
+    "root_uri": "at://did:plc:cuw4rdsa6dkct3kxyhs7suoi/app.bsky.feed.post/3n3hfyue5c22h",
+    "root_cid": "bafyreibhow77osmawlj63sl2ax32sw2vzmfrxqjyjjexh7o47ymgjymh7i",
+    "text": "Tie the top salary to the lowest adjunct rate and watch how fast someone finds money for adjuncts. At minimum, publish the two numbers side by side."
+  }
+]
