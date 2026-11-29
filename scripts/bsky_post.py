@@ -451,7 +451,7 @@ def record_stats(s):
     print("followers", prof.get("followersCount", 0), "new", counts)
 
 
-GAP_HOURS = 3  # the 16:07 and 20:07 UTC runs are 4 hours apart, so both can post: two posts a day
+GAP_HOURS = 1.5  # GitHub often starts scheduled runs 30-100 minutes late; a short gap keeps both daily slots posting
 KIND_CAPS = {"solidarity": 3}  # at most one post of this kind per N days (unless "priority": true)
 
 
