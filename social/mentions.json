@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3fsarygt223",
+    "cid": "bafyreibey3zgsmipdmmfk4hphew3tpxxpha6xzazehbjd4g7wsjzosjn7e",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "Right \u2014 that labor cost should be in the decision, not discovered after. If a university builds its own data center, the public question is who pays for the training, the course redesigns, and the ongoing support, and where that is in the budget.",
+    "at": "2026-11-28T22:54:01.525Z",
+    "root_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
+    "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3fsarygt223"
+  }
+]
