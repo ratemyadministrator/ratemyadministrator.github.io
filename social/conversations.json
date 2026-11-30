@@ -113,6 +113,41 @@
   },
   {
     "source": "followed",
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3i7q34tj72f",
+    "cid": "bafyreiay2kpeyeu3coba2zw2tmrxj5kkddw7grj6lqb3qrxxulxznp4wda",
+    "author": "calmatters.org",
+    "created": "2026-11-29T22:00:32Z",
+    "text": "Pockets of unvaccinated communities have driven local outbreaks in the state, including two earlier this year in Shasta and Riverside counties as well as a regional outbreak in Sacramento and Placer counties. cal.news/4f0wSFh\n\n\ud83d\udcf7 Justin Sullivan",
+    "likes": 24,
+    "reposts": 11,
+    "replies": 3,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3i7q34tj72f",
+    "comments": [
+      {
+        "author": "big-steppa.bsky.social",
+        "text": "Shasta CA is its own state \ud83e\udd23\ud83e\udd23\ud83e\udd23\n\nIt\u2019s barely California \n\nIt\u2019s watered down rural Arkansas",
+        "likes": 3,
+        "uri": "at://did:plc:iqfdqthkrvhigvy2hht3hprz/app.bsky.feed.post/3n3iao7ek5k2t",
+        "cid": "bafyreibtd3w7yeg3pgbnmzn2zxoli5t2u26wsch2cs6hkjytjfxwiu6rpi"
+      },
+      {
+        "author": "tmv7o.bsky.social",
+        "text": "To not get your kids vaccinated is profoundly irresponsible and shows ignorance. It\u2019s like having your kids play ball on a busy freeway when an empty field is nearby.",
+        "likes": 2,
+        "uri": "at://did:plc:g6grfweksoi27lbvfrvr73vg/app.bsky.feed.post/3n3ibk3ui4k2x",
+        "cid": "bafyreibeyel5j5bifilk2ake5hza2af43f27liaxxxt5f2ojag3quhwkba"
+      },
+      {
+        "author": "microbesinfo.bsky.social",
+        "text": "\ud83d\ude2e",
+        "likes": 0,
+        "uri": "at://did:plc:ce27x2xpuaoxdqhuagq55tkv/app.bsky.feed.post/3n3ij4kxwc22p",
+        "cid": "bafyreigbbvmmso5nqdgydt6gx2roqykwmhs6n5w56sxfnhoa4nyaanigoe"
+      }
+    ]
+  },
+  {
+    "source": "followed",
     "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fiof4hg22o",
     "cid": "bafyreiaajey4jicphrk6tb34uixxtrdpbijtkkicl7wth6azqjkl43vrsy",
     "author": "rweingarten.bsky.social",
@@ -143,41 +178,6 @@
         "likes": 0,
         "uri": "at://did:plc:it6zt5poyyqwezvq7be7qrro/app.bsky.feed.post/3n3fiqnqubk2w",
         "cid": "bafyreihv2zulojbqz4nrkca3hjwemgam2ht3hzb5ux75chbj5ygcksmdq4"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3i7q34tj72f",
-    "cid": "bafyreiay2kpeyeu3coba2zw2tmrxj5kkddw7grj6lqb3qrxxulxznp4wda",
-    "author": "calmatters.org",
-    "created": "2026-11-29T22:00:32Z",
-    "text": "Pockets of unvaccinated communities have driven local outbreaks in the state, including two earlier this year in Shasta and Riverside counties as well as a regional outbreak in Sacramento and Placer counties. cal.news/4f0wSFh\n\n\ud83d\udcf7 Justin Sullivan",
-    "likes": 21,
-    "reposts": 11,
-    "replies": 3,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3i7q34tj72f",
-    "comments": [
-      {
-        "author": "big-steppa.bsky.social",
-        "text": "Shasta CA is its own state \ud83e\udd23\ud83e\udd23\ud83e\udd23\n\nIt\u2019s barely California \n\nIt\u2019s watered down rural Arkansas",
-        "likes": 3,
-        "uri": "at://did:plc:iqfdqthkrvhigvy2hht3hprz/app.bsky.feed.post/3n3iao7ek5k2t",
-        "cid": "bafyreibtd3w7yeg3pgbnmzn2zxoli5t2u26wsch2cs6hkjytjfxwiu6rpi"
-      },
-      {
-        "author": "tmv7o.bsky.social",
-        "text": "To not get your kids vaccinated is profoundly irresponsible and shows ignorance. It\u2019s like having your kids play ball on a busy freeway when an empty field is nearby.",
-        "likes": 2,
-        "uri": "at://did:plc:g6grfweksoi27lbvfrvr73vg/app.bsky.feed.post/3n3ibk3ui4k2x",
-        "cid": "bafyreibeyel5j5bifilk2ake5hza2af43f27liaxxxt5f2ojag3quhwkba"
-      },
-      {
-        "author": "microbesinfo.bsky.social",
-        "text": "\ud83d\ude2e",
-        "likes": 0,
-        "uri": "at://did:plc:ce27x2xpuaoxdqhuagq55tkv/app.bsky.feed.post/3n3ij4kxwc22p",
-        "cid": "bafyreigbbvmmso5nqdgydt6gx2roqykwmhs6n5w56sxfnhoa4nyaanigoe"
       }
     ]
   },
@@ -246,6 +246,34 @@
   },
   {
     "source": "followed",
+    "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3k2o6mleu2w",
+    "cid": "bafyreifov3a5q6loogbbejafp7thxklpwedppgtob3fa5bjo5xqnmipamy",
+    "author": "aft.org",
+    "created": "2026-11-30T15:35:19.841601756Z",
+    "text": "The AFT has sued the Education Department for wrongfully blocking thousands of PSLF borrowers from the student loan forgiveness they deserve.\n\nRead this story of how one impacted borrower fought back after finding out his forgiveness date was pushed back nearly two years by the Trump administration.",
+    "likes": 30,
+    "reposts": 10,
+    "replies": 2,
+    "url": "https://bsky.app/profile/aft.org/post/3n3k2o6mleu2w",
+    "comments": [
+      {
+        "author": "aft.org",
+        "text": "Learn more about what you should do if your loan forgiveness is affected and how the AFT can help \u2935\ufe0f\nwww.aft.org/pslf",
+        "likes": 4,
+        "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3k2rjx33222",
+        "cid": "bafyreihvnyearjl3ubyqbyf74qesirv64ma35esdduteqrpy6zafjbx5tm"
+      },
+      {
+        "author": "policyvibe.bsky.social",
+        "text": "PSLF only works if the government can keep an accurate payment record. When that system fails, borrowers are forced to become auditors of their own public-service careers just to claim a benefit they already earned.",
+        "likes": 0,
+        "uri": "at://did:plc:263le3mwwohvamyuf3cioov6/app.bsky.feed.post/3n3k37golnc25",
+        "cid": "bafyreihbsczknskt4nzoh7auqwdlt4oesmyhok7blcdyqsvclxt2yhkfzu"
+      }
+    ]
+  },
+  {
+    "source": "followed",
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3fpb56k7t2n",
     "cid": "bafyreicwn5yn7qnicetrryijul5cf2265agt3skmsh6gworzvuyni4tgdy",
     "author": "calmatters.org",
@@ -269,6 +297,33 @@
         "likes": 0,
         "uri": "at://did:plc:cxseftwskmcs3j6r2p4pjhp6/app.bsky.feed.post/3n3gnzkxmgs2n",
         "cid": "bafyreib6zr6iptb5ea42tr3yz5pife5whr4eepkcwpdx7oepjkcccmb3e4"
+      }
+    ]
+  },
+  {
+    "source": "search: university provost",
+    "uri": "at://did:plc:jtzxnbwxwbywld23yvnyokzf/app.bsky.feed.post/3n3j7c2e7w22g",
+    "cid": "bafyreibylr55kmz5oddwawghjcl5uppkhf5jpmpsve2e73p6iz2g4lnrky",
+    "author": "shannonmattern.bsky.social",
+    "created": "2026-11-30T07:25:21.708Z",
+    "text": "Sharing screenshots from @mckenziewark.bsky.social's IG (for those who, like me, won't do X). \n\nSo much university trustee corruption \u2014\u00a0yet another recent example: www.newschoolfreepress.com/2026/04/15/a...",
+    "likes": 28,
+    "replies": 2,
+    "url": "https://bsky.app/profile/shannonmattern.bsky.social/post/3n3j7c2e7w22g",
+    "comments": [
+      {
+        "author": "arunadsouza.bsky.social",
+        "text": "Who holds boards of trustees to account? Why are there no consequences for making terrible decisons or double-dealing? Stories like this make me INSANE with rage.",
+        "likes": 4,
+        "uri": "at://did:plc:oyikr46fnivpf2ilv27novyu/app.bsky.feed.post/3n3jahdu3ks2s",
+        "cid": "bafyreibxebqbvvcewjbv6mghry3uczgrc5qysugbusjqvagupuhsufqiye"
+      },
+      {
+        "author": "organizer.bsky.social",
+        "text": "Oh my. I had forgotten about the College of Saint Rose.",
+        "likes": 1,
+        "uri": "at://did:plc:lguhf7m5zh3oworcs47hbvbu/app.bsky.feed.post/3n3jdwd2xvk2w",
+        "cid": "bafyreibkhbdbq4obn3br45siintoq5k4otr2xazeg2ur7tiyfxwms5vrvi"
       }
     ]
   },
@@ -297,6 +352,61 @@
         "likes": 0,
         "uri": "at://did:plc:g4uwibhhsxwkovwkpr6jeagf/app.bsky.feed.post/3n3fja5obks2w",
         "cid": "bafyreigxludrsyqkj7ypgjlb5admwyr6a32js6wsy5mgvu4ypjqoebf7f4"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3jzxmxijd2a",
+    "cid": "bafyreiee7435275qigbc6oz6xevxe57hrm4or6bl3p2ekroewdyejicuxy",
+    "author": "aft.org",
+    "created": "2026-11-30T15:22:43.130370585Z",
+    "text": "\ud83d\udcdd Sign the petition: Tell Google to stop forcing AI into classrooms!\n\nGoogle is giving schools a false choice\u2014either allow AI into classrooms or lose access to Google Search. It's a shameful abuse of Big Tech's power. \n\nTake action to stop Google from forcing its AI on our students and schools \u2935\ufe0f",
+    "likes": 12,
+    "reposts": 7,
+    "replies": 2,
+    "url": "https://bsky.app/profile/aft.org/post/3n3jzxmxijd2a",
+    "comments": [
+      {
+        "author": "honestweighman.bsky.social",
+        "text": "Use DuckDuckGo.",
+        "likes": 1,
+        "uri": "at://did:plc:iaxwtuwamrltweuygkpi7ajo/app.bsky.feed.post/3n3k3extmhc2k",
+        "cid": "bafyreihet7s3kz2gkdpahfedkc3jifdbzchhzsmexrs42gshpt5r56vwry"
+      },
+      {
+        "author": "stormsailing.bsky.social",
+        "text": "That\u2019s crazy. \nI have deleted all my Google apps. There are alternatives.\nI only use Google maps and I turn it on when I need it.\nI don\u2019t trust Google at all.\nEvery time I clean my equipment from data extraction, Google is always the most prevalent.\nToo big, too much information, too influential \ufffc",
+        "likes": 0,
+        "uri": "at://did:plc:qikwmxmzqp67n4ijgop5xiwp/app.bsky.feed.post/3n3k5idzd7k25",
+        "cid": "bafyreibk7zwv6k2ckfmqi6zemuommsg3z3l24xw3hmlvmb2gxesr257ggq"
+      }
+    ]
+  },
+  {
+    "source": "search: shared governance",
+    "uri": "at://did:plc:ccxl3ictrlvtrrgh5swvvg47/app.bsky.feed.post/3n3k3bhi6qk2j",
+    "cid": "bafyreifq6cop2d46pw6xsz54m2pqnsr7sqdz2ortqp25mjipixa5fjln4e",
+    "author": "lastnpcalex.agency",
+    "created": "2026-11-30T15:46:06.690Z",
+    "text": "spiritually, most of Bluesky hates the concept of shared governance",
+    "likes": 6,
+    "replies": 2,
+    "url": "https://bsky.app/profile/lastnpcalex.agency/post/3n3k3bhi6qk2j",
+    "comments": [
+      {
+        "author": "snowjob.bsky.social",
+        "text": "Everybody just wants philosopher tyrants who do exactly what *they* agree with",
+        "likes": 3,
+        "uri": "at://did:plc:ldb5qllcnooe6hzcbnq2xkfv/app.bsky.feed.post/3n3k3lmk5zk25",
+        "cid": "bafyreiavqyuwan7qh5alls7lsc4uvh4276dawcgh3yf4522rihmfmfhr6e"
+      },
+      {
+        "author": "mara.x0f.nl",
+        "text": "i don't think i do, at all, but i am somewhat particular who i share governance with. just too much trauma with being screwed over, one way or another. i find it very hard to trust random people i don't know",
+        "likes": 1,
+        "uri": "at://did:plc:uv76n3a4zrgxzo45cgpemkve/app.bsky.feed.post/3n3k4kfyllk2i",
+        "cid": "bafyreia432jgzwl7gstj6w73n4e4ltrfa3sjftz4avjhixbc664a6r2374"
       }
     ]
   }
