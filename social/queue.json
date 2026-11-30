@@ -169,12 +169,22 @@
     "id": "kyr-title5-senate",
     "kind": "know-your-rights",
     "not_before": "2026-11-24",
-    "text": "California community colleges: on academic and professional matters, Title 5 §53203 requires the board to consult collegially with the academic senate, by relying primarily on its advice or by reaching mutual agreement. Read the rule\n#CCCfaculty #HigherEd",
+    "text": "California community colleges: on academic and professional matters, Title 5 \u00a753203 requires the board to consult collegially with the academic senate, by relying primarily on its advice or by reaching mutual agreement. Read the rule\n#CCCfaculty #HigherEd",
     "links": [
       {
         "text": "Read the rule",
         "url": "https://www.law.cornell.edu/regulations/california/5-CCR-53203"
       }
     ]
+  },
+  {
+    "id": "starter-pack-intro",
+    "not_before": "2026-11-25",
+    "text": "A starter pack for following higher-ed work: faculty and staff unions, faculty associations, and reporters who cover bargaining and governance. Who's missing?\n\n#AcademicSky #HigherEd",
+    "kind": "site",
+    "quote": {
+      "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.graph.starterpack/3n3it5r7hgq2i",
+      "cid": "bafyreibuwjwhinhx5l57i2awxloccmfp3ykv2hhlg3hdn2zgdbxqpjtoxe"
+    }
   }
 ]

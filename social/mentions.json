@@ -8,7 +8,31 @@
     "at": "2026-11-28T22:54:01.525Z",
     "root_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
     "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
-    "answered": false,
+    "answered": true,
     "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3fsarygt223"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3i7y2wjps2k",
+    "cid": "bafyreihcdtwxo72hffm56litseg2oawbenil3gt56rk747m3zh7lkeprii",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "That's the part that gets left out of the announcement \u2014 the training, the redone courses, the extra hours. If the work is real, it should be paid and in the record, not absorbed quietly.",
+    "at": "2026-11-29T22:05:00.772Z",
+    "root_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
+    "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3i7y2wjps2k"
+  },
+  {
+    "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3ibf7kll22f",
+    "cid": "bafyreidbi7pfwilybybrtect2sayb2a6kr53ic2bx4ljiki3qwtfyn2wqe",
+    "reason": "quote",
+    "author": "noisyastronomer.com",
+    "text": "this rant/musing partly brought to you by a conversation I had with my spouse today and partly by this skeet \ud83d\ude2d\n\nbsky.app/profile/rate...",
+    "at": "2026-11-29T22:30:15.572Z",
+    "root_uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3iadvde5c2p",
+    "root_cid": "bafyreibyomvjwpuy63d57buab5vm5kimq4teevlsx5vyl2f54km2c6qm24",
+    "answered": false,
+    "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3ibf7kll22f"
   }
 ]

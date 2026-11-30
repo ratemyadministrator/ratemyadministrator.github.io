@@ -1,18 +1,6 @@
 {
-  "updated": "2026-11-29T21:38",
+  "updated": "2026-11-30T03:48",
   "items": {
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2fmkodfbc2o": {
-      "type": "post",
-      "id": "safety",
-      "kind": "site",
-      "text": "Posting safely: describe patterns, not one-off details only you would know. A specific meeting date or a program you alone teach can identify you at a small college.\n\nThe How it works page has a short",
-      "at": "2026-11-16T03:46:58.969800Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n2fmkodfbc2o",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0
-    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2i4ef6uue2j": {
       "type": "post",
       "id": "ed-unpaid",
@@ -203,7 +191,7 @@
       "like": 0,
       "repost": 0,
       "reply": 0,
-      "quote": 0
+      "quote": 1
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3dkzylmt22x": {
       "type": "reply",
@@ -247,11 +235,27 @@
       "text": "Add who does the extra work to that list. New tools mean new training and redone courses. Ask whether that time is paid before it quietly becomes part of the job.",
       "at": "2026-11-28T21:43:48.392740Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3foda7pue2j",
-      "like": 0,
+      "like": 1,
       "repost": 0,
-      "reply": 1,
+      "reply": 2,
       "quote": 0,
       "replied_to": "davidsicairos.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3it5sl3x42j": {
+      "type": "reply",
+      "to_uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3fsarygt223",
+      "text": "Agreed. If there's no budget line for it, the plan assumes someone will do it for free. Ask to see that line before the decision, not after.",
+      "at": "2026-11-30T03:48:14.224850Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3it5sl3x42j",
+      "replied_to": "davidsicairos.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3it5stdmi2u": {
+      "type": "reply",
+      "to_uri": "at://did:plc:e2hwjrn5pa5i67anhvpysxev/app.bsky.feed.post/3n3hg55ri522d",
+      "text": "Tie the top salary to the lowest adjunct rate and watch how fast someone finds money for adjuncts. At minimum, publish the two numbers side by side.",
+      "at": "2026-11-30T03:48:14.495486Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3it5stdmi2u",
+      "replied_to": "dr-g.myatproto.social"
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3fod6lpu22o": {
       "type": "quote",
