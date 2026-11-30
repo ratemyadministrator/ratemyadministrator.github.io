@@ -23,6 +23,7 @@ import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.req
 API = "https://bsky.social/xrpc/"
 QUEUE, POSTED = "social/queue.json", "social/posted.json"
 FOLLOW, FOLLOWED = "social/follow.json", "social/followed.json"
+NO_FOLLOW = "social/no_follow.json"  # handles never to follow back (spam or bots)
 FOLLOWS_PER_RUN = 5
 CANDIDATES, REPOST, REPOSTED = "social/candidates.json", "social/repost.json", "social/reposted.json"
 REPOSTS_PER_RUN = 2
@@ -484,7 +485,7 @@ def record_stats(s):
         return
     seen = set(stats.get("seen", []))
     counts = {"follow": 0, "repost": 0, "like": 0, "quote": 0, "reply": 0, "mention": 0}
-    new_followers, engagers = [], []
+    new_followers, engagers, follow_back = [], [], set()
     for n in notes:
         if n["uri"] in seen or n["reason"] not in counts:
             continue
@@ -493,11 +494,19 @@ def record_stats(s):
             new_followers.append(n["author"]["handle"])
         elif n["reason"] in ("like", "repost"):
             engagers.append(f'{n["reason"]}: {n["author"]["handle"]}')
+        follow_back.add(n["author"]["handle"])
         seen.add(n["uri"])
     stats["history"].append({"at": datetime.datetime.now(datetime.timezone.utc).isoformat()[:16],
                              "followers": prof.get("followersCount", 0), "following": prof.get("followsCount", 0),
                              "posts": prof.get("postsCount", 0), "new": counts, "new_followers": new_followers,
                              "liked_or_shared_by": engagers})
+    # Follow back everyone who engages with us (Andy, 2026-11-29), except handles in social/no_follow.json
+    skip = set(load(NO_FOLLOW)) | {f["handle"] for f in load(FOLLOWED) if f.get("result") == "followed"} | {s["handle"]}
+    todo = load(FOLLOW)
+    added = [h for h in sorted(follow_back) if h not in skip and h not in todo]
+    if added:
+        json.dump(todo + added, open(FOLLOW, "w"), indent=2)
+        print("follow back queued:", added)
     stats["history"] = stats["history"][-120:]
     stats["seen"] = list(seen)[-1000:]
     json.dump(stats, open(STATS, "w"), indent=2)
