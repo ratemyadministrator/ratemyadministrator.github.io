@@ -208,5 +208,30 @@
     "handle": "jmaerz.bsky.social",
     "at": "2026-11-30T17:09:01.968232+00:00",
     "result": "followed"
+  },
+  {
+    "handle": "jondorn.bsky.social",
+    "at": "2026-11-30T20:45:45.624389+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "longdouble.bsky.social",
+    "at": "2026-11-30T20:45:46.017741+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "maciekhamela.bsky.social",
+    "at": "2026-11-30T20:45:46.389219+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "mariely.bsky.social",
+    "at": "2026-11-30T20:45:46.767734+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "noisyastronomer.com",
+    "at": "2026-11-30T20:45:47.150642+00:00",
+    "result": "followed"
   }
 ]

@@ -64,6 +64,55 @@
   },
   {
     "source": "followed",
+    "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3iadvde5c2p",
+    "cid": "bafyreibyomvjwpuy63d57buab5vm5kimq4teevlsx5vyl2f54km2c6qm24",
+    "author": "noisyastronomer.com",
+    "created": "2026-11-29T22:11:37.550Z",
+    "text": "Who wants to start a worker-owned co-op coffee shop/bookstore/makerspace with me?\n\nI'm over academia, but I don't want a boss or to be a small business owner \ud83d\ude1d",
+    "likes": 26,
+    "reposts": 1,
+    "replies": 6,
+    "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3iadvde5c2p",
+    "comments": [
+      {
+        "author": "noisyastronomer.com",
+        "text": "Back in college when I thought I had no hope of getting into grad school, I was going to run away to California and beg to be an intern on Mythbusters.\n\nMaybe Adam Savage could use a middle-aged intern at Tested?",
+        "likes": 7,
+        "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3iahvvaoc2p",
+        "cid": "bafyreihlhiknxm2jt3tqf3q746olkw6xeie53aq3d4fdnaaipfel25k6hi"
+      },
+      {
+        "author": "penguingalaxy.bsky.social",
+        "text": "If you can set it up in Stockholm, YES PLEASE. Can I create a space themed cafe area called the Flying Saucer and we have a projector to hold occasional space/science talks and events on days when makerspace things aren't happening?",
+        "likes": 2,
+        "uri": "at://did:plc:rwpieexjk5pkq66ytvfgmzj3/app.bsky.feed.post/3n3ibj4nna225",
+        "cid": "bafyreiao7canqeo5qde4zbstrlvkyts2ure57czhv57rliuom3luu7gxka"
+      },
+      {
+        "author": "doctorapatite.bsky.social",
+        "text": "Last night some friends of ours tried (facetiously) to convince my wife and I to join them in starting a private \"space academy\" to cash in on both TX vouchers and space hype.",
+        "likes": 1,
+        "uri": "at://did:plc:wr66z33llczxioj3ikcm2xfy/app.bsky.feed.post/3n3ic2ke45d2f",
+        "cid": "bafyreid4elrgoatypamfjsop2yoeg6qa62ut7q23g2t4lu3jb5weseulne"
+      },
+      {
+        "author": "pborenstein.com",
+        "text": "The closest I've gotten to that is hanging out in libraries that allow coffee. Close, but not quite. \n\nI want a place where I can do my stuff and no one tells me what to do and by some alchemy my rent gets paid.",
+        "likes": 1,
+        "uri": "at://did:plc:cxanujrx65atb5ln5rpw4g3l/app.bsky.feed.post/3n3idlqm7cc2s",
+        "cid": "bafyreiangdrv4hdm6oibgotuepo54uuixa43hpi34twwsab5x7ph2jl67e"
+      },
+      {
+        "author": "mikemeraz.com",
+        "text": "Honestly, I'd gladly pay a monthly or annual membership fee to a library that served coffee and stayed open 'til 11pm. \ud83d\ude1c",
+        "likes": 1,
+        "uri": "at://did:plc:bgxlhnt5jfnw3tuzwgie452d/app.bsky.feed.post/3n3ihkeqvqc26",
+        "cid": "bafyreieznwrje7q2gbrmilyr755kbafb3g3dsbbzqavrhtl5yjy3rmefre"
+      }
+    ]
+  },
+  {
+    "source": "followed",
     "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fxpa7yrs2v",
     "cid": "bafyreicgyf25aviay3szcfk5yykqf474ddex5vwvo3plsswrfgojhpxtau",
     "author": "rweingarten.bsky.social",
@@ -113,12 +162,54 @@
   },
   {
     "source": "followed",
+    "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3hxr66bns23",
+    "cid": "bafyreifziebi5dvorakx2btyqyeznlgxr7rqjhvfzo4c4xyss5ku7tl57i",
+    "author": "noisyastronomer.com",
+    "created": "2026-11-29T19:37:59.350Z",
+    "text": "Call me a Pollyanna... I think there are still clever Uranus jokes to be invented. \n\nBut your individual chance of hitting on one is worse than winning the lottery.",
+    "likes": 18,
+    "reposts": 0,
+    "replies": 4,
+    "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3hxr66bns23",
+    "comments": [
+      {
+        "author": "philplait.bsky.social",
+        "text": "Futurama had an amazing one, and I myself came up with another. I have a post going up soon with a funny happenstance about Uranus, but I've seen nothing else in years.",
+        "likes": 130,
+        "uri": "at://did:plc:6zp4cfbvk6cqi7vf6gzb7ayy/app.bsky.feed.post/3n3hyi727bk2a",
+        "cid": "bafyreigiqhaw36bcabv3ztmrvsx6ekcvibh4t5lpmlgybjoqjwmvvwzana"
+      },
+      {
+        "author": "drspacejunk.bsky.social",
+        "text": "I've got a Uranus story for you\u2026 In Adelaide CBD, there's a wonderful car park of which each level is named for a planet. Outside the lifts there's a big picture of the planet, and when you press the lift buttons there's a picture of the planet (and yes Pluto is in there, it's quite old).",
+        "likes": 2,
+        "uri": "at://did:plc:d33ov6qj5n2yhs27nyvpkpt2/app.bsky.feed.post/3n3id6jhens2y",
+        "cid": "bafyreiehllqlvrcpbz62lwwekr7dvn6zt22poixkzlyhzrxpax7os7sav4"
+      },
+      {
+        "author": "andrusi.bsky.social",
+        "text": "I made an attempt once but it went sideways",
+        "likes": 1,
+        "uri": "at://did:plc:uiw6nvnlhb6ahfyafff4ohe2/app.bsky.feed.post/3n3i3wvirv22m",
+        "cid": "bafyreignxbj4ppipjqvgsgmkcgv4nxjxs2wtevsmm5lgnr3cl2mvvludaa"
+      },
+      {
+        "author": "matthewchat.bsky.social",
+        "text": "The Uranus Fudge Factory has been at it for a long time, has 3 different locations. Uranus fudge, put Uranus under the tree, talk to Uranus\u2026\n\nwww.uranusgeneralstore.com",
+        "likes": 0,
+        "uri": "at://did:plc:ih65jes4hz5znvpp2swncrhi/app.bsky.feed.post/3n3i7ll7p3c24",
+        "cid": "bafyreiduxls243cvy5ldswojz5uv6povh5dmpsooa72pvpq22uqqaegapq"
+      }
+    ]
+  },
+  {
+    "source": "followed",
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3i7q34tj72f",
     "cid": "bafyreiay2kpeyeu3coba2zw2tmrxj5kkddw7grj6lqb3qrxxulxznp4wda",
     "author": "calmatters.org",
     "created": "2026-11-29T22:00:32Z",
     "text": "Pockets of unvaccinated communities have driven local outbreaks in the state, including two earlier this year in Shasta and Riverside counties as well as a regional outbreak in Sacramento and Placer counties. cal.news/4f0wSFh\n\n\ud83d\udcf7 Justin Sullivan",
-    "likes": 24,
+    "likes": 25,
     "reposts": 11,
     "replies": 3,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3i7q34tj72f",
@@ -147,37 +238,36 @@
     ]
   },
   {
-    "source": "followed",
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fiof4hg22o",
-    "cid": "bafyreiaajey4jicphrk6tb34uixxtrdpbijtkkicl7wth6azqjkl43vrsy",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-28T20:02:40.369Z",
-    "text": "Being in LA\u2014- 2 earthquakes this am and everyone yawned \u2026",
-    "likes": 22,
-    "reposts": 4,
+    "source": "search: college dean",
+    "uri": "at://did:plc:6srmlf7guiy534fkxhfmlubf/app.bsky.feed.post/3n3kdnpf5os2b",
+    "cid": "bafyreif4foj7jeyjtz5nxga653v2xrjmqvynulva2lfnb5ph3g53x4p7ay",
+    "author": "alsobrooks.senate.gov",
+    "created": "2026-11-30T18:16:07.561Z",
+    "text": "Thank you to Dean Rivera, Dr. Banks, and the UMD College of Behavioral and Social Sciences for inviting me to deliver the Feller Lecture. We discussed leading through challenging times, standing up for what is right, and holding on to hope because seasons change.",
+    "likes": 21,
     "replies": 3,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fiof4hg22o",
+    "url": "https://bsky.app/profile/alsobrooks.senate.gov/post/3n3kdnpf5os2b",
     "comments": [
       {
-        "author": "piperdown.bsky.social",
-        "text": "\ud83d\ude2c",
-        "likes": 0,
-        "uri": "at://did:plc:zlr6wsxh4u4gqhgqwn4yigfy/app.bsky.feed.post/3n3fiwh7v6c2k",
-        "cid": "bafyreiagk5krjf2txybplkwiyssqbrmqtdmng6uhdyggoej7igkvjx73ia"
+        "author": "patriarchysux.bsky.social",
+        "text": "",
+        "likes": 2,
+        "uri": "at://did:plc:s6zjj6aw652mmvsrs573j6ti/app.bsky.feed.post/3n3kenjfovs2s",
+        "cid": "bafyreihmtrpedmfdhtekee6ptdkklensdz4ocjfivfxk5wtok2rur3kdme"
       },
       {
-        "author": "hairgae.bsky.social",
-        "text": "They\u2019re more worried about El Ni\u00f1o. \ud83e\udd10",
-        "likes": 0,
-        "uri": "at://did:plc:luc5wmsb2clotgma56mk7jg5/app.bsky.feed.post/3n3fkl3i2vs24",
-        "cid": "bafyreih53lfdxlh2gntjzuwwk2mmxjcmomrer4todz2z5qlvodzoeivklq"
+        "author": "previouslypcccar.bsky.social",
+        "text": "Don't ruin another thing for us minorities. Your continued support of Schumer and israel is disgusting.  We will primary, you out social media never forgets.",
+        "likes": 1,
+        "uri": "at://did:plc:qu6ziqyadumtd25tvh623y4u/app.bsky.feed.post/3n3kigocxts2j",
+        "cid": "bafyreigjtlvheep7bco63jbgvwuruu3vnl62z6epjcf3dlrvvcqhmhgx5a"
       },
       {
-        "author": "harrymeanwell4.bsky.social",
-        "text": "12 in the last 2 hours.  We just don\u2019t want them to be foreshocks\u2026",
+        "author": "lilly8berry.bsky.social",
+        "text": "Please find the courage to represent the people and vote for Van Hollen!\n\nWhatever Schumer is bribing you with, it's not worth selling out the people and Maryland!",
         "likes": 0,
-        "uri": "at://did:plc:it6zt5poyyqwezvq7be7qrro/app.bsky.feed.post/3n3fiqnqubk2w",
-        "cid": "bafyreihv2zulojbqz4nrkca3hjwemgam2ht3hzb5ux75chbj5ygcksmdq4"
+        "uri": "at://did:plc:cwtuvb6qixhd6wd57f6bxa24/app.bsky.feed.post/3n3kjtz4lxk2y",
+        "cid": "bafyreiehl3jlorxysxg7jjdbfg6lxjlnsueyrcgxou7u4hjwuupdfigbtm"
       }
     ]
   },
@@ -217,30 +307,29 @@
     ]
   },
   {
-    "source": "followed",
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fipl36j22o",
-    "cid": "bafyreiaj7yxjqjweqnupbkrz4em7rum2qnmggalhuoxqb65wfrbfh2xzha",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-28T20:03:20.172Z",
-    "text": "The stories here are heartbreaking and infuriating. One child losing SNAP benefits is one too many. To think that millions of children and even more adults lost reliable access to food, as GOP policies drive up the cost of groceries, is simply unconscionable.\nwww.nytimes.com/2026/11/28/u...",
-    "likes": 56,
-    "reposts": 35,
-    "replies": 2,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fipl36j22o",
+    "source": "search: faculty union",
+    "uri": "at://did:plc:gu5az3iedw32t4kmsqmtwvjn/app.bsky.feed.post/3n3kd2hw4i22r",
+    "cid": "bafyreicwlxgygjbt4avywo4egwgzkw45k2zowpqog7ahzzzixaufb73wle",
+    "author": "afamiglietti.org",
+    "created": "2026-11-30T18:05:22.163Z",
+    "text": "My faculty #union, #APSCUF is rallying today with labor allies, students, legislators and many more to #SaveMansfield from the threat by #PASSHE to close this vital rural campus",
+    "likes": 2,
+    "replies": 3,
+    "url": "https://bsky.app/profile/afamiglietti.org/post/3n3kd2hw4i22r",
     "comments": [
       {
-        "author": "rweingarten.bsky.social",
-        "text": "All of this after Republicans promised that children would not be affected. All of this to pay for tax cuts for billionaire donors. This administration needs to stop the constant betrayal of hardworking families.",
-        "likes": 19,
-        "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fipm5h6s2o",
-        "cid": "bafyreibhyvstmri26zhajqpm4ijx45fogq3taybjgatgmkrsjolmp3sroe"
+        "author": "afamiglietti.org",
+        "text": "Sorry to do this but this seems potentially interesting to @badpacifist.bsky.social @aspatriarca.bsky.social @kekondrlik.bsky.social @dmgreene.bsky.social @banditelli.org @thehangedman.com @gregpak.net",
+        "likes": 2,
+        "uri": "at://did:plc:gu5az3iedw32t4kmsqmtwvjn/app.bsky.feed.post/3n3kdvecwbs2r",
+        "cid": "bafyreihvi5jmrldezgf6cwn3nzjmzcc6yyowkozgnewklvjnmuaautjxd4"
       },
       {
-        "author": "rspeh.bsky.social",
-        "text": "The \"Pro-life party \" starves born children.",
-        "likes": 1,
-        "uri": "at://did:plc:ra67hvqzxvmnx545rvdtkm6b/app.bsky.feed.post/3n3fkkgx2ik2y",
-        "cid": "bafyreichp7a6lpizdsewa6uuwgeurq6j76hqv42upwxdawtwccetfxunbe"
+        "author": "afamiglietti.org",
+        "text": "A few more",
+        "likes": 0,
+        "uri": "at://did:plc:gu5az3iedw32t4kmsqmtwvjn/app.bsky.feed.post/3n3kgnpqz4c2h",
+        "cid": "bafyreic2uiwuk7zfkdvfkhnopxf44hgv4klnwmubdy7dhnfqrr5d6g3nxi"
       }
     ]
   },
@@ -251,15 +340,15 @@
     "author": "aft.org",
     "created": "2026-11-30T15:35:19.841601756Z",
     "text": "The AFT has sued the Education Department for wrongfully blocking thousands of PSLF borrowers from the student loan forgiveness they deserve.\n\nRead this story of how one impacted borrower fought back after finding out his forgiveness date was pushed back nearly two years by the Trump administration.",
-    "likes": 30,
-    "reposts": 10,
+    "likes": 37,
+    "reposts": 18,
     "replies": 2,
     "url": "https://bsky.app/profile/aft.org/post/3n3k2o6mleu2w",
     "comments": [
       {
         "author": "aft.org",
         "text": "Learn more about what you should do if your loan forgiveness is affected and how the AFT can help \u2935\ufe0f\nwww.aft.org/pslf",
-        "likes": 4,
+        "likes": 5,
         "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3k2rjx33222",
         "cid": "bafyreihvnyearjl3ubyqbyf74qesirv64ma35esdduteqrpy6zafjbx5tm"
       },
@@ -269,6 +358,33 @@
         "likes": 0,
         "uri": "at://did:plc:263le3mwwohvamyuf3cioov6/app.bsky.feed.post/3n3k37golnc25",
         "cid": "bafyreihbsczknskt4nzoh7auqwdlt4oesmyhok7blcdyqsvclxt2yhkfzu"
+      }
+    ]
+  },
+  {
+    "source": "search: university provost",
+    "uri": "at://did:plc:jtzxnbwxwbywld23yvnyokzf/app.bsky.feed.post/3n3j7c2e7w22g",
+    "cid": "bafyreibylr55kmz5oddwawghjcl5uppkhf5jpmpsve2e73p6iz2g4lnrky",
+    "author": "shannonmattern.bsky.social",
+    "created": "2026-11-30T07:25:21.708Z",
+    "text": "Sharing screenshots from @mckenziewark.bsky.social's IG (for those who, like me, won't do X). \n\nSo much university trustee corruption \u2014\u00a0yet another recent example: www.newschoolfreepress.com/2026/04/15/a...",
+    "likes": 31,
+    "replies": 2,
+    "url": "https://bsky.app/profile/shannonmattern.bsky.social/post/3n3j7c2e7w22g",
+    "comments": [
+      {
+        "author": "arunadsouza.bsky.social",
+        "text": "Who holds boards of trustees to account? Why are there no consequences for making terrible decisons or double-dealing? Stories like this make me INSANE with rage.",
+        "likes": 4,
+        "uri": "at://did:plc:oyikr46fnivpf2ilv27novyu/app.bsky.feed.post/3n3jahdu3ks2s",
+        "cid": "bafyreibxebqbvvcewjbv6mghry3uczgrc5qysugbusjqvagupuhsufqiye"
+      },
+      {
+        "author": "organizer.bsky.social",
+        "text": "Oh my. I had forgotten about the College of Saint Rose.",
+        "likes": 1,
+        "uri": "at://did:plc:lguhf7m5zh3oworcs47hbvbu/app.bsky.feed.post/3n3jdwd2xvk2w",
+        "cid": "bafyreibkhbdbq4obn3br45siintoq5k4otr2xazeg2ur7tiyfxwms5vrvi"
       }
     ]
   },
@@ -301,69 +417,14 @@
     ]
   },
   {
-    "source": "search: university provost",
-    "uri": "at://did:plc:jtzxnbwxwbywld23yvnyokzf/app.bsky.feed.post/3n3j7c2e7w22g",
-    "cid": "bafyreibylr55kmz5oddwawghjcl5uppkhf5jpmpsve2e73p6iz2g4lnrky",
-    "author": "shannonmattern.bsky.social",
-    "created": "2026-11-30T07:25:21.708Z",
-    "text": "Sharing screenshots from @mckenziewark.bsky.social's IG (for those who, like me, won't do X). \n\nSo much university trustee corruption \u2014\u00a0yet another recent example: www.newschoolfreepress.com/2026/04/15/a...",
-    "likes": 28,
-    "replies": 2,
-    "url": "https://bsky.app/profile/shannonmattern.bsky.social/post/3n3j7c2e7w22g",
-    "comments": [
-      {
-        "author": "arunadsouza.bsky.social",
-        "text": "Who holds boards of trustees to account? Why are there no consequences for making terrible decisons or double-dealing? Stories like this make me INSANE with rage.",
-        "likes": 4,
-        "uri": "at://did:plc:oyikr46fnivpf2ilv27novyu/app.bsky.feed.post/3n3jahdu3ks2s",
-        "cid": "bafyreibxebqbvvcewjbv6mghry3uczgrc5qysugbusjqvagupuhsufqiye"
-      },
-      {
-        "author": "organizer.bsky.social",
-        "text": "Oh my. I had forgotten about the College of Saint Rose.",
-        "likes": 1,
-        "uri": "at://did:plc:lguhf7m5zh3oworcs47hbvbu/app.bsky.feed.post/3n3jdwd2xvk2w",
-        "cid": "bafyreibkhbdbq4obn3br45siintoq5k4otr2xazeg2ur7tiyfxwms5vrvi"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fiomcrjs2o",
-    "cid": "bafyreiapunyezerowvzwx4jgqfpuadqsnyfgod3i7g46zxbreirm5x4cm4",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-28T20:02:47.916Z",
-    "text": "Andrea was committed to serving our children and our communities. There was simply no leader\u2014or friend\u2014 like her anywhere in the country. May her memory be a blessing.\nbsky.app/profile/ufta...",
-    "likes": 16,
-    "reposts": 2,
-    "replies": 2,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fiomcrjs2o",
-    "comments": [
-      {
-        "author": "daviddarmofal.bsky.social",
-        "text": "I'm so sorry for your loss.",
-        "likes": 0,
-        "uri": "at://did:plc:zctue4vtjwztlygf2lu7ydtm/app.bsky.feed.post/3n3fj6hdwmc2o",
-        "cid": "bafyreidqnnccelsf2j4enpxlh5bfnib4thzifgoa3wasx7iudl6ucveqji"
-      },
-      {
-        "author": "cherieanne.bsky.social",
-        "text": "My sympathies",
-        "likes": 0,
-        "uri": "at://did:plc:g4uwibhhsxwkovwkpr6jeagf/app.bsky.feed.post/3n3fja5obks2w",
-        "cid": "bafyreigxludrsyqkj7ypgjlb5admwyr6a32js6wsy5mgvu4ypjqoebf7f4"
-      }
-    ]
-  },
-  {
     "source": "followed",
     "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3jzxmxijd2a",
     "cid": "bafyreiee7435275qigbc6oz6xevxe57hrm4or6bl3p2ekroewdyejicuxy",
     "author": "aft.org",
     "created": "2026-11-30T15:22:43.130370585Z",
     "text": "\ud83d\udcdd Sign the petition: Tell Google to stop forcing AI into classrooms!\n\nGoogle is giving schools a false choice\u2014either allow AI into classrooms or lose access to Google Search. It's a shameful abuse of Big Tech's power. \n\nTake action to stop Google from forcing its AI on our students and schools \u2935\ufe0f",
-    "likes": 12,
-    "reposts": 7,
+    "likes": 18,
+    "reposts": 10,
     "replies": 2,
     "url": "https://bsky.app/profile/aft.org/post/3n3jzxmxijd2a",
     "comments": [
@@ -384,27 +445,55 @@
     ]
   },
   {
+    "source": "followed",
+    "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3ing2jmuk2g",
+    "cid": "bafyreibayzk2xsq2my7r64dq3wg3ekockrr5kkui7qfn7tdd3zhgsrm5ly",
+    "author": "noisyastronomer.com",
+    "created": "2026-11-30T02:05:28.754Z",
+    "text": "I just used the term \"what the fuckonomics\" while reviewing household finances with spouse. \n\nApparently \"fuckonomics\" typically refers to how many fucks you have to give. I'm still at a deficit there most days.",
+    "likes": 12,
+    "reposts": 1,
+    "replies": 2,
+    "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3ing2jmuk2g",
+    "comments": [
+      {
+        "author": "drmag00.bsky.social",
+        "text": "The problems, near as I can tell, are that fucks have to be generated internally and that the world\u2019s expectations of our fucks emission rate is independent of our fucks generation rate.",
+        "likes": 1,
+        "uri": "at://did:plc:tc3dg6ytex4smff6r5p4wnbx/app.bsky.feed.post/3n3innjpjoc2t",
+        "cid": "bafyreicel2gikw3l6x25pxosxqmbrnby4albyi27gb7wtsna3cbe4uxvdy"
+      },
+      {
+        "author": "fizzixrat.bsky.social",
+        "text": "I think I used all mine up in 2019.",
+        "likes": 1,
+        "uri": "at://did:plc:6hzrzwos5724f2e4cpcbq4dh/app.bsky.feed.post/3n3innylm2c25",
+        "cid": "bafyreieqjvtoikww2tr37hgxb5baefwtdjp57pzt3yjeprbvlouiq5axpy"
+      }
+    ]
+  },
+  {
     "source": "search: shared governance",
     "uri": "at://did:plc:ccxl3ictrlvtrrgh5swvvg47/app.bsky.feed.post/3n3k3bhi6qk2j",
     "cid": "bafyreifq6cop2d46pw6xsz54m2pqnsr7sqdz2ortqp25mjipixa5fjln4e",
     "author": "lastnpcalex.agency",
     "created": "2026-11-30T15:46:06.690Z",
     "text": "spiritually, most of Bluesky hates the concept of shared governance",
-    "likes": 6,
+    "likes": 9,
     "replies": 2,
     "url": "https://bsky.app/profile/lastnpcalex.agency/post/3n3k3bhi6qk2j",
     "comments": [
       {
         "author": "snowjob.bsky.social",
         "text": "Everybody just wants philosopher tyrants who do exactly what *they* agree with",
-        "likes": 3,
+        "likes": 5,
         "uri": "at://did:plc:ldb5qllcnooe6hzcbnq2xkfv/app.bsky.feed.post/3n3k3lmk5zk25",
         "cid": "bafyreiavqyuwan7qh5alls7lsc4uvh4276dawcgh3yf4522rihmfmfhr6e"
       },
       {
         "author": "mara.x0f.nl",
         "text": "i don't think i do, at all, but i am somewhat particular who i share governance with. just too much trauma with being screwed over, one way or another. i find it very hard to trust random people i don't know",
-        "likes": 1,
+        "likes": 4,
         "uri": "at://did:plc:uv76n3a4zrgxzo45cgpemkve/app.bsky.feed.post/3n3k4kfyllk2i",
         "cid": "bafyreia432jgzwl7gstj6w73n4e4ltrfa3sjftz4avjhixbc664a6r2374"
       }
