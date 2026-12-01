@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:59",
+  "updated": "2026-12-01T21:54",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2kmywqk3f23": {
       "type": "post",
@@ -205,6 +205,18 @@
       "reply": 0,
       "quote": 0
     },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3mt7nixbi2p": {
+      "type": "post",
+      "id": "news-cornell-noconfidence",
+      "kind": "news",
+      "text": "Cornell's Faculty Senate passed a vote of no confidence in the administration, 75 to 50, WSKG reported Nov. 6. It is largely symbolic. It still puts faculty judgment on the record.\n\nRead more\n#Academi",
+      "at": "2026-12-01T17:59:55.084144Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3mt7nixbi2p",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3dkzylmt22x": {
       "type": "reply",
       "to_uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cmp3c56s23",
@@ -283,7 +295,7 @@
       "text": "Glad the question landed. The tasks nobody writes down are the ones that pile up, and writing the list is a good place to start.",
       "at": "2026-12-01T17:59:35.886772Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3mt737a3j2a",
-      "like": 0,
+      "like": 1,
       "repost": 0,
       "reply": 0,
       "quote": 0,
@@ -295,7 +307,7 @@
       "text": "Ask for the board's conflict-of-interest policy and who enforces it. If the answer is the board itself, start there. Put the question in writing so there's a record it was asked.",
       "at": "2026-12-01T17:59:36.037369Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3mt73e4e62s",
-      "like": 0,
+      "like": 1,
       "repost": 0,
       "reply": 0,
       "quote": 0,
