@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:24",
+  "updated": "2026-12-01T17:59",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2kmywqk3f23": {
       "type": "post",
@@ -277,6 +277,30 @@
       "quote": 0,
       "replied_to": "dr-g.myatproto.social"
     },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3mt737a3j2a": {
+      "type": "reply",
+      "to_uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3ibf7kll22f",
+      "text": "Glad the question landed. The tasks nobody writes down are the ones that pile up, and writing the list is a good place to start.",
+      "at": "2026-12-01T17:59:35.886772Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3mt737a3j2a",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "noisyastronomer.com"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3mt73e4e62s": {
+      "type": "reply",
+      "to_uri": "at://did:plc:oyikr46fnivpf2ilv27novyu/app.bsky.feed.post/3n3jahdu3ks2s",
+      "text": "Ask for the board's conflict-of-interest policy and who enforces it. If the answer is the board itself, start there. Put the question in writing so there's a record it was asked.",
+      "at": "2026-12-01T17:59:36.037369Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3mt73e4e62s",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "arunadsouza.bsky.social"
+    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3fod6lpu22o": {
       "type": "quote",
       "to_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3ct2etphb2a",
@@ -300,6 +324,18 @@
       "reply": 0,
       "quote": 0,
       "replied_to": "famiamioh.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3mt725qut2w": {
+      "type": "quote",
+      "to_uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3k27ecpzo2z",
+      "text": "When a syllabus transparency rule arrives, somebody has to do the posting and the reformatting. Ask who that is, how long it takes and whether the time is paid.",
+      "at": "2026-12-01T17:59:34.773996Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3mt725qut2w",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "insidehighered.com"
     }
   }
 }

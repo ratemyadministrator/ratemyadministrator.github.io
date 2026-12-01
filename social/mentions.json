@@ -33,7 +33,7 @@
     "at": "2026-11-29T22:30:15.572Z",
     "root_uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3iadvde5c2p",
     "root_cid": "bafyreibyomvjwpuy63d57buab5vm5kimq4teevlsx5vyl2f54km2c6qm24",
-    "answered": false,
+    "answered": true,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3ibf7kll22f"
   }
 ]

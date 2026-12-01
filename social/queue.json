@@ -164,18 +164,6 @@
     }
   },
   {
-    "id": "news-cornell-noconfidence",
-    "kind": "news",
-    "not_before": "2026-11-24",
-    "text": "Cornell's Faculty Senate passed a vote of no confidence in the administration, 75 to 50, WSKG reported Nov. 6. It is largely symbolic. It still puts faculty judgment on the record.\n\nRead more\n#AcademicSky #HigherEd",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://www.wrvo.org/2026-11-06/cornell-faculty-senate-pass-vote-of-no-confidence-in-administration"
-      }
-    ]
-  },
-  {
     "id": "kyr-effects-bargaining",
     "kind": "know-your-rights",
     "not_before": "2026-11-27",
