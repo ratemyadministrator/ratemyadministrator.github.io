@@ -1,14 +1,410 @@
 [
   {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kkudffed2j",
-    "cid": "bafyreianerek7qz7xavmsen6ipgk5vbdh33vu6oece6livr4etlsuwbcdy",
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3lgg3kyjw2j",
+    "cid": "bafyreibuc6cxnyynwo7bbifrk3jbxxp2koiygaaam67sdgsgxs7hkwagiu",
     "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T20:25:04.680513+00:00",
-    "text": "Nine years showing up for kids across a school district. Zero reasons given when they pushed me out. A public institution does not get to fire a whistleblower in the dark and call it personnel.",
+    "created": "2026-12-01T04:38:11.607217+00:00",
+    "text": "Sacramento City Unified is due in front of a state budget panel today. The county already rejected the revised budget, a 166.3 million dollar negative balance on paper. A school budget is a public record too. Publish the panel file and let the public read it.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3lgg3kyjw2j"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3lflxppyw2z",
+    "cid": "bafyreiesjmcecvruuyw3ofrsx7ebhrgq5kzqzr2ndjb5jx3aaedklis42e",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T04:23:35.101638+00:00",
+    "text": "California schools back off from hiring foreign teachers over visa fee uncertainty School district requests for H-1B visas had been on the rise in California until the Trump administration implemented a $100,000 fee for new applicants. Although two federal judges have temporarily blocked the\u2026",
+    "likes": 1,
+    "reposts": 1,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3lflxppyw2z"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3leu633yc2r",
+    "cid": "bafyreicz6qbtyaaqfxzuolm3d4ndscneahabjywad7gmaqkoyn6dhrir2e",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:10:17.772Z",
+    "text": "@sharemylesson.bsky.social's 12 Days of Sharing kicks off today\u2014an opportunity for educators to win a daily prize for themselves, their classroom or their students. It's one way we're giving back to the educators who give so much. Enter for free here \u2b07\ufe0f\nsharemylesson.com/12-days-shar...",
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3leu633yc2r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3letlkdac2r",
+    "cid": "bafyreiaemngydhpxy3kimvnvt5nk4gsvhx53jds55iwvhqpgwy4h33tbai",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:09:58.348Z",
+    "text": "ICE has no place at schools. Thank you @aftmass.bsky.social members and President Jessica Tang for speaking out on the importance of keeping students and schools safe.\nwww.newburyportnews.com/news/regiona...",
+    "likes": 19,
+    "reposts": 6,
+    "replies": 0,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3letlkdac2r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3let2neos2r",
+    "cid": "bafyreif336ply24b5ndkxp32o2nr3s5fqsrzochqfnjhepme6izuutqd54",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:09:40.622Z",
+    "text": "What a great story about the kind of leader @educationmn.bsky.social member @jakejohnsonmn.bsky.social was in the classroom and will be in Congress, as told by his former students\u2014many of whom helped power his winning campaign.\nminnesotareformer.com/2026/11/24/m...",
+    "likes": 11,
+    "reposts": 4,
+    "replies": 0,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3let2neos2r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3lesk7jk22r",
+    "cid": "bafyreiaphliklh3suavqt4otc3ufeuvkm6absebq3aep43auvmpqblxujm",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:09:23.391Z",
+    "text": "When it comes to staying healthy, Americans are navigating more than flu, COVID-19 and RSV. They also face a vaccine information landscape that is difficult to follow. Learn more from @sharemylesson.bsky.social on how to keep yourself & your loved ones safe. sharemylesson.com/blog/flu-cov...",
+    "likes": 6,
+    "reposts": 1,
+    "replies": 0,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3lesk7jk22r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3leqvnmas2r",
+    "cid": "bafyreidfcuy737r747oe4co464u5pi24afdy5slfojzjbs7zxqeo5ifehq",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:08:28.280Z",
+    "text": "Big Pharma would rather use all of its power to actively prevent lower drug costs than to figure out a way to provide affordable medicine to millions who rely on life-saving drugs. Americans deserve fair medicine costs. www.politico.com/news/2026/11...",
+    "likes": 14,
+    "reposts": 3,
+    "replies": 0,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3leqvnmas2r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3leq3ao622r",
+    "cid": "bafyreiewa7mekve3l7nqx4oujwajyp4gn4scnimsf3twa2wmjj7spw3tsm",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:08:00.592Z",
+    "text": "We are suing the Trump administration over its handling of the Public Service Loan Forgiveness program, fighting for the tens of thousands of borrowers who are being unlawfully blocked from the relief they\u2019ve earned. Stories like Yund\u2019s below show why. www.cnbc.com/2026/11/28/p...",
+    "likes": 32,
+    "reposts": 11,
+    "replies": 0,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3leq3ao622r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3lepmw2f22r",
+    "cid": "bafyreicaxeecqnwa6vexq4xnhracjxi5rhupqw6gs3klvd2qju244chweu",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:07:45.565Z",
+    "text": "States are struggling to recruit and retain educators, nurses, and first responders. A secure pension is one of the few things that keep people in public service. Those who\u2019ve spent careers in classrooms, hospitals, and courthouses deserve a secure retirement.  www.washingtonpost.com/opinions/202...",
+    "likes": 12,
+    "reposts": 4,
+    "replies": 1,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3lepmw2f22r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3leos5tx22r",
+    "cid": "bafyreietemqdzraj26zrfsdhxkfcotq4ziipbxvs3cphpwnypyhbqs3xum",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:07:17.509Z",
+    "text": "Stories like this where borrowers have discovered their forgiveness dates delayed by years and had their financial plans thrown into ruin is why the AFT sued the Education Department for mismanagement of PSLF. Borrowers deserve the relief they've worked hard toward.\nwww.cnbc.com/2026/11/28/p...",
+    "likes": 13,
+    "reposts": 3,
+    "replies": 0,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3leos5tx22r"
+  },
+  {
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3leljodr22r",
+    "cid": "bafyreih7udk4s7u6frbbp576kc352cjtmjiaspwgap3xruid22c3yg4xha",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-01T04:05:27.946Z",
+    "text": "This staggering visualization of healthcare costs from the @nytimes.com shows what millions of Americans already know: Health care is just too expensive, and lawmakers must find a way to address the high costs and the broken system. www.nytimes.com/2026/11/30/o...",
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3leljodr22r"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3leeqgxr727",
+    "cid": "bafyreic2tcv4r5c7n2q7vhapmponub6qwkb36lnn6iqduy64t6jnkf5ghy",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T04:01:37.801728+00:00",
+    "text": "They show up when you call 911. Here\u2019s what they say about their own health What will the next governor do about California\u2019s homeless crisis? It\u2019s hard to say because of Xavier Becerra\u2019s conviction that he should not promise miracles. Still, we\u2019re trying to read the tea leaves by talking\u2026",
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3leeqgxr727"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3ldlazt332o",
+    "cid": "bafyreie7vmgq3psmcngxubualjjyomu4wxm27dbsy7o5bbpc74l6kmxxqu",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T03:47:23.756954+00:00",
+    "text": "They admit the records exist. They just will not hand them over. MCOE now says 8,041,153 records match, partial now and the rest Feb 2 2027. A determination is not a delivery. Read the document, not the press line.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3ldlazt332o"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3lbnkzhl426",
+    "cid": "bafyreie7nvtgsvihguk72jrrhza2oryensd6ousku3medimod37vtqcvme",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T03:12:52.809591+00:00",
+    "text": "Every platform is rented. The email list is owned. The 209Connect newsletter carries the receipts every Tuesday. If the feeds go dark, the inbox still delivers.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3lbnkzhl426"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3l7wq7nb52n",
+    "cid": "bafyreign5e2lai5ard4miobniyzskgk2flqv6llol4cwsclq2ql6q6lue4",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T02:42:13.815946+00:00",
+    "text": "\ud83d\udcca TWO PAYCHECKS, ONE COUNTY, and the gap is on the public record. An Atwater Elementary teacher earns $86,000 to $91,000 a year. The Merced County superintendent earns $307,395. The classroom does the teaching and the office takes the bigger check.\n\n#209 #MercedCounty #PublicRecords",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3l7wq7nb52n"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3l67r6vax2o",
+    "cid": "bafyreidycopnv67vx5avsxanyjovzbsnqcp7epbd4uuikxqniyyva6qnk4",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T02:11:28.807017+00:00",
+    "text": "A consent calendar bundles routine items into one vote. Anyone can ask for an item to be pulled for discussion. If nobody does, it passes without a word. That's where most of the money moves.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3l67r6vax2o"
+  },
+  {
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3l5m53qyx2i",
+    "cid": "bafyreia3wyfbc2zafee6da72vvwu7lb3mw7h42hiqn6amteljtexgkbzty",
+    "author": "calmatters.org",
+    "created": "2026-12-01T02:00:31Z",
+    "text": "Opinion | Olympics history goes unnoticed in LA County neighborhood known more for its racist past\n\nThe first Olympic Village in the history of the modern Games was in View Park in 1932. Some L.A. County residents want official recognition.",
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3l5m53qyx2i"
+  },
+  {
+    "uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3l5ftydok23",
+    "cid": "bafyreihtyllapzgecn4oxa2qef2hl2ov2r37u7sf5ettkj2jjzvbszxzmq",
+    "author": "aaup.org",
+    "created": "2026-12-01T01:57:01.242Z",
+    "text": "\u201cThis administration wants every single person in this country whose status is not permanent to put themselves under house arrest, to live in fear until they can be flushed out at an unexpected moment & purged from the physical borders of the United States.\u201d \n\n\u2013 Kirsten Weld, Harvard AAUP President",
+    "likes": 34,
+    "reposts": 19,
+    "replies": 0,
+    "url": "https://bsky.app/profile/aaup.org/post/3n3l5ftydok23"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3l4zi2bhs2z",
+    "cid": "bafyreihwmgxhx2k6p2jkcoyqg7zuktfm7enhh2ax6uzmhjqyhnokp3wrii",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T01:50:04.096175+00:00",
+    "text": "A question isn't a claim. Ask it in public, answer it from the document. That's the difference between an audit and a rumor.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3l4zi2bhs2z"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3l3vghe6s2r",
+    "cid": "bafyreibycdivw3zoysav7yrhsgb3xbufagr66jpphwnvyyvlzhjfrjeiiy",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T01:29:55.091454+00:00",
+    "text": "I lost a 38,800-follower account to mass reporting. Rebuilt on the one thing nobody can report away: an email list. Every platform is rented. The list is owned.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3l3vghe6s2r"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3l3dp5uin2g",
+    "cid": "bafyreicwrqval4whopacmbv6syset4jbat2cddpfqogs767esnd6glp4ge",
+    "author": "insidehighered.com",
+    "created": "2026-12-01T01:20:01.569076674Z",
+    "text": "Debatable Ideas | The Time, Place and Manner of Censorship at Penn\n\nIt simply gives the administration the power to shut down virtually any campus activity and hope it won\u2019t be abused. https://bit.ly/4g1xMBH\n\n#EDUSky",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3l3dp5uin2g"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3l2nsa63b2r",
+    "cid": "bafyreibsu4imkpsgbvzowlf3llq4m3lzwv6ebk5behozjdcemmt5pdyyhu",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T01:07:45.657066+00:00",
+    "text": "A grand jury reads the county's homework and publishes what it finds. Its reports are public and name names. Start with the last report.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3l2nsa63b2r"
+  },
+  {
+    "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3kzyrtzlx2x",
+    "cid": "bafyreid5mooptqzbvintprvsp3n5qzm2p5pxqgizyoddjd26hes3fxp6ly",
+    "author": "aft.org",
+    "created": "2026-12-01T00:56:01.555386724Z",
+    "text": "It's flu, COVID, and RSV season - and we know LOTS of families have questions about vaccines and insurance. That's why we joined @sharemylesson.bsky.social to put together resources to keep you & your loved ones safe. \u2b07\ufe0f  https://sharemylesson.com/blog/flu-covid-rsv-vaccines-testing-treatment",
+    "likes": 9,
+    "reposts": 6,
+    "replies": 0,
+    "url": "https://bsky.app/profile/aft.org/post/3n3kzyrtzlx2x"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kzuu2esk2n",
+    "cid": "bafyreihlvvqoj2mhm5dldj7okwt4btkzs75na6j2qe3z7uqpwjb6xcwvyu",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T00:53:48.564058+00:00",
+    "text": "Merced County's budget is $1.12 billion. Every line is public. The question is who decides where it goes \u2014 and whether anyone reads the filings. I read them.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kzuu2esk2n"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kylagvrr2r",
+    "cid": "bafyreidghsvqdne573z5lmdrqbfzbiu7fc7j6ivsigiebtccdd4jl5becy",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T00:30:32.080596+00:00",
+    "text": "The superintendent endorsing Boyenga? His old committee gave her campaign $432.25. His wife Rebecca gave $500. Endorsement verified, money verified. Form 460s, filer 1485040.",
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kylagvrr2r"
+  },
+  {
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3kykt4wx225",
+    "cid": "bafyreifmmqbl3uniaf7cd46kqhokztj4eb3diwbjaswfl5ewj4wyd4y3ci",
+    "author": "calmatters.org",
+    "created": "2026-12-01T00:30:19Z",
+    "text": "Escuelas de California dan marcha atr\u00e1s en la contrataci\u00f3n de profesores extranjeros debido a la incertidumbre sobre las tasas de visado",
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3kykt4wx225"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3kxwmgm542w",
+    "cid": "bafyreihjdnmj2tqhxtkidzbnq7cm6iujvhawyww7gzqt33fenre3a45t2i",
+    "author": "insidehighered.com",
+    "created": "2026-12-01T00:19:01.279305139Z",
+    "text": "Opinion | The 4-Year Ph.D. Is a Design Choice\n\nPrograms where students finish on time build the timeline into everything, from the admissions decision on. By Kristine Bowman, Allison Eden and Nicholas D. Myers: https://bit.ly/3XhFCRi\n\n#EDUSky",
     "likes": 1,
     "reposts": 0,
     "replies": 1,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kkudffed2j"
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3kxwmgm542w"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kxehha7m2o",
+    "cid": "bafyreic272zbbtmwzt457p7hgfhspcre35xojqyhw7pb7ctjxlxjv7gw2y",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T00:08:50.888945+00:00",
+    "text": "X is paying Rebel Cole's legal bills. The same Cole who threatened to make me unemployable. His First Amendment case is stayed in the 11th Circuit. Meanwhile a Providence councilman just WON his X-funded free speech case. The money is real. The question is who it covers.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kxehha7m2o"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kxbam7u526",
+    "cid": "bafyreifhkut3c4asbq4h7aegotwjipzqmllddfaydkhqgh45t6uiwbamiu",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-12-01T00:07:03.242611+00:00",
+    "text": "Settlements in these firing cases total about $4 million. Shirinian alone: $1.9 million. Districts pay because the paper trail says what happened.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kxbam7u526"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kvy3v3iq2u",
+    "cid": "bafyreicpnp5u5wvg6css3emcmuiopow4zpzezhvmqdilmcozpak2xgxmrm",
+    "author": "davidsicairos.bsky.social",
+    "created": "2026-11-30T23:44:02.584626+00:00",
+    "text": "Texas AFT sued the Texas Education Agency January 6. Dismissed August 21. A filing is not a win, and a dismissal is not a finding. Read the docket, not the headline.",
+    "likes": 1,
+    "reposts": 1,
+    "replies": 0,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kvy3v3iq2u"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3kujk2uqa2g",
+    "cid": "bafyreifvygw2xr5pu3jypj4kx2rz7bgtszupziimtpg6e2aseq6psqrf2y",
+    "author": "insidehighered.com",
+    "created": "2026-11-30T23:18:01.365815787Z",
+    "text": "College Students Buying In to Creatine Craze, Study Finds https://bit.ly/4fB2j9k",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3kujk2uqa2g"
+  },
+  {
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3ktjsmr522q",
+    "cid": "bafyreige5cpeltjhezj2hpbky7lv6pjpb5m6fdwxjhzsft7scm5mjz4ute",
+    "author": "calmatters.org",
+    "created": "2026-11-30T23:00:16Z",
+    "text": "California emergency medical system workers are burnt out, struggling to balance their work and personal lives and aren\u2019t getting enough mentorship, according to a sweeping survey published today by UC Berkeley\u2019s Possibility Lab. cal.news/4B1PwVG\n\n\ud83d\udcf7 Jungho Kim ",
+    "likes": 8,
+    "reposts": 1,
+    "replies": 0,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3ktjsmr522q"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3krdmlhus2g",
+    "cid": "bafyreia2uygt7k3zd7ywuatffkt2d2glpzxzd5kwud7mq6cmoqe7xcb7ji",
+    "author": "insidehighered.com",
+    "created": "2026-11-30T22:21:01.455341856Z",
+    "text": "Lawyer for Michigan AD Candidate Calls for President\u2019s Removal https://bit.ly/4B62Icn",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3krdmlhus2g"
+  },
+  {
+    "uri": "at://did:plc:oriii4dh5lfqdgv55cneznkc/app.bsky.feed.post/3n3kr4f74v22x",
+    "cid": "bafyreih435xsperitgjsgbhn4rxzsmq7vqczcyiggnw2vesnelluwhsy3e",
+    "author": "ucaft.bsky.social",
+    "created": "2026-11-30T22:16:58.825Z",
+    "text": "UC-AFT is holding a special election for the first Vice President for Racial and Social Justice. Members can read the candidate statements and sign up for the Dec 4 Zoom forum. Voting begins next week.\n\nCandidate statements: tr.ee/qw7OEGybNt\nRSVP for Zoom forum: tr.ee/VE2tZfnWZK",
+    "likes": 3,
+    "reposts": 3,
+    "replies": 0,
+    "url": "https://bsky.app/profile/ucaft.bsky.social/post/3n3kr4f74v22x"
+  },
+  {
+    "uri": "at://did:plc:oxahz6hhtvdg7wbpsy6iausu/app.bsky.feed.post/3n3kq6zozwr2i",
+    "cid": "bafyreicl3nmfadrjw2tathpixy6tz2i3fo6hfhlww3ye42dl7w7dhuphou",
+    "author": "cfaunited.bsky.social",
+    "created": "2026-11-30T22:00:33.198173699Z",
+    "text": "As a Sikh American, CFA member, and contributor to Sikh Studies, she continues to expand the understanding of South Asian history and diaspora experiences through her academic work. It is through the collective work of our members that we can build a more just and inclusive university system. ",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/cfaunited.bsky.social/post/3n3kq6zozwr2i"
+  },
+  {
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3koiv3mvl2s",
+    "cid": "bafyreiggklcm5fxswq2fiqjilo4iyy3hqyc27dxfzhf7xkz5ug5keammsq",
+    "author": "calmatters.org",
+    "created": "2026-11-30T21:30:16Z",
+    "text": "With the new year comes a new governor. Will it also bring a new strategy to fight California\u2019s homelessness crisis? cal.news/3VhCFQ9\n\n\ud83d\udcf7 Loren Elliott",
+    "likes": 4,
+    "reposts": 1,
+    "replies": 1,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3koiv3mvl2s"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3knpfex6n2j",
+    "cid": "bafyreifutbfc2u3ebmvoxuexygwjjgizgxtipykkigvbxvxam43llcu7jm",
+    "author": "insidehighered.com",
+    "created": "2026-11-30T21:16:01.584382813Z",
+    "text": "Student Success | Making Career Readiness a Shared Responsibility\n\nMaryville College\u2019s career center director discusses how embedding career development into the curriculum can expand access and support student success. https://bit.ly/48R3ihX\n\n#EDUSky #AcademicSky #HigherEd",
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3knpfex6n2j"
   },
   {
     "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3kkqmlpql25",
@@ -27,32 +423,10 @@
     "author": "calmatters.org",
     "created": "2026-11-30T20:00:10Z",
     "text": "California\u2019s K-12 schools looking to fill teacher shortages with international employees say they are tentative about hiring from outside the U.S. due to the uncertain future of the required visa.  cal.news/4B6zTws \n\n\ud83d\udcf7 Alina Ta",
-    "likes": 1,
-    "reposts": 2,
+    "likes": 6,
+    "reposts": 5,
     "replies": 0,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3kjhrlmql24"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kjcni34f2a",
-    "cid": "bafyreibo5zshatsyx3dqmzc4jig7sddy7t5ebl4jxooiflxfbh3kxouvbe",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T19:57:17.965159+00:00",
-    "text": "X is paying Rebel Cole's legal bills. The same Cole who threatened to make me unemployable. His First Amendment case is stayed in the 11th Circuit. Meanwhile a Providence councilman just WON his X-funded free speech case. The money is real. The question is who it covers.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kjcni34f2a"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3khxkjip52o",
-    "cid": "bafyreifqdsgf3lokjsvb63pdi3sh6xbxiy4ybudaz3voher4pptc7hdu7y",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T19:33:11.557793+00:00",
-    "text": "The count is not final until certification on Nov 30. Until that day, every number is unofficial. The record closes Monday, not before.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3khxkjip52o"
   },
   {
     "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3khx7sa4n2z",
@@ -60,21 +434,10 @@
     "author": "insidehighered.com",
     "created": "2026-11-30T19:33:01.71402247Z",
     "text": "ICYMI | After two years of protracted litigation, Education Secretary Linda McMahon has agreed to private mediation with the \u201cRing Boys\u201d who alleged they were abused during her time as a World Wrestling Entertainment executive.\n\nRead the full story \u27a1\ufe0f https://bit.ly/4AWca1I",
-    "likes": 6,
+    "likes": 7,
     "reposts": 6,
     "replies": 0,
     "url": "https://bsky.app/profile/insidehighered.com/post/3n3khx7sa4n2z"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kg7eiop52n",
-    "cid": "bafyreibcbvklus7a5njuxbovuyk3q6nxnumcq6bdjrmi6i34v6rmjmcbai",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T19:01:45.824028+00:00",
-    "text": "One vendor took 33 payments totaling $52,880.73, and that was 81 percent of a campaign's spending. One report, one line, all public. Follow the payments and the story tells itself.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kg7eiop52n"
   },
   {
     "uri": "at://did:plc:oxahz6hhtvdg7wbpsy6iausu/app.bsky.feed.post/3n3kg5ih5wo2i",
@@ -88,17 +451,6 @@
     "url": "https://bsky.app/profile/cfaunited.bsky.social/post/3n3kg5ih5wo2i"
   },
   {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kephxxpj2j",
-    "cid": "bafyreidvq27tl7yhisyqwjzskjitvxy2zrjpaxic3m2qvizasm2rf6hv3q",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T18:34:59.226810+00:00",
-    "text": "X is paying Rebel Cole's legal bills. The same Cole who threatened to make me unemployable. His First Amendment case is stayed in the 11th Circuit. Meanwhile a Providence councilman just WON his X-funded free speech case. The money is real. The question is who it covers.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kephxxpj2j"
-  },
-  {
     "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3kdr5agab2l",
     "cid": "bafyreiglmtncuos3aw7nl2d244vaqzjofs2o3fwp3evrns5pigqjxxr6fu",
     "author": "insidehighered.com",
@@ -108,17 +460,6 @@
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/insidehighered.com/post/3n3kdr5agab2l"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3kdgi4eqz22",
-    "cid": "bafyreif6gn6bquuxo4yqcifwi7gw3cvffh4onnokzypnkziu64qcfilvaa",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T18:12:03.323713+00:00",
-    "text": "\u270a THE RECALL BAR IS ABOUT 13,730 VALID SIGNATURES, and the gather target is 17,500 because a cushion beats a challenge. The filing is barred until about April 2027, so the work now is names, not paperwork. #209Audit",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3kdgi4eqz22"
   },
   {
     "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3kb6tncif2e",
@@ -143,17 +484,6 @@
     "url": "https://bsky.app/profile/insidehighered.com/post/3n3kaqkggws25"
   },
   {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3ka5aq4kp22",
-    "cid": "bafyreigwba7hzifkdjmxzcjacgh56bi6cye57foyrcjhj7dwjp3f34p6ay",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T17:13:12.373736+00:00",
-    "text": "A Form 700 shows what a public official owns and who pays them, and it is due April 1. It shows ranges, not exact dollars. A blank is a signed statement, and the public gets to read it.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3ka5aq4kp22"
-  },
-  {
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3k7gonahs2z",
     "cid": "bafyreihqxltd4emn3wt6ovo3xnodxolyi7pffnoewmywk2rm7nreihjh7m",
     "author": "calmatters.org",
@@ -163,17 +493,6 @@
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3k7gonahs2z"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3k6hqa7qw2z",
-    "cid": "bafyreicd3brz7wum6e5qut3wd6wxluaxmlvgcqb3e5acuuolyvpv6jr2fe",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T16:43:16.068539+00:00",
-    "text": "X is paying Rebel Cole's legal bills. The same Cole who threatened to make me unemployable. His First Amendment case is stayed in the 11th Circuit. Meanwhile a Providence councilman just WON his X-funded free speech case. The money is real. The question is who it covers.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3k6hqa7qw2z"
   },
   {
     "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3k5mff6lu2v",
@@ -187,37 +506,15 @@
     "url": "https://bsky.app/profile/chronicle.com/post/3n3k5mff6lu2v"
   },
   {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3k52oa3lb27",
-    "cid": "bafyreid2po2iisoledjgtkbc4rsh3fublqplpxw33nmsadkmlwap33mqcu",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T16:18:03.003718+00:00",
-    "text": "Kilmar Abrego Garcia fought a mistaken deportation and arrived in Spain. A man the system tried to erase is standing in another country, free. The record of what happened to him is not closed.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3k52oa3lb27"
-  },
-  {
     "uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3k3qh4p3k2h",
     "cid": "bafyreidvqbnvmodkivwoiirckbhjpsyyoflhgiihe5ykf3wvjx5mblic5u",
     "author": "aaup.org",
     "created": "2026-11-30T15:54:29.628Z",
     "text": "\u201cHanging over this nightmare is one still-unanswered question: why? Who has benefited from this cruelty? Who has profited from the baseless accusations still being hurled around about me and my family? What has been gained by decimating the normal lives of two educators and their child?\u201d",
-    "likes": 16,
-    "reposts": 19,
-    "replies": 0,
+    "likes": 41,
+    "reposts": 25,
+    "replies": 1,
     "url": "https://bsky.app/profile/aaup.org/post/3n3k3qh4p3k2h"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3k3fv54pm27",
-    "cid": "bafyreidjwdbx67aofa6gvrqewrrm4y7rbatnyufr6gtoz2dpqhitqpblom",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T15:48:33.705250+00:00",
-    "text": "Agents broke a car window, arrested a man, and left a 1 year old alone in the car. That is not enforcement. That is terror, and the child is the part nobody gets to forget.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3k3fv54pm27"
   },
   {
     "uri": "at://did:plc:56dfye6os3rj65ehngoivxx2/app.bsky.feed.post/3n3k3cdjfok2e",
@@ -225,8 +522,8 @@
     "author": "byjoshmoody.bsky.social",
     "created": "2026-11-30T15:46:36.090Z",
     "text": "ICYMI: Just before Thanksgiving, Linda McMahon & co-defendants quietly agreed to enter settlement talks with the 'Ring Boys' who accused them of overlooking sexual abuse. (So far, only me & wrestling blogs seem to think this is news.)\n\nwww.insidehighered.com/news/governm...",
-    "likes": 6,
-    "reposts": 6,
+    "likes": 13,
+    "reposts": 11,
     "replies": 0,
     "url": "https://bsky.app/profile/byjoshmoody.bsky.social/post/3n3k3cdjfok2e"
   },
@@ -236,8 +533,8 @@
     "author": "aft.org",
     "created": "2026-11-30T15:35:19.841601756Z",
     "text": "The AFT has sued the Education Department for wrongfully blocking thousands of PSLF borrowers from the student loan forgiveness they deserve.\n\nRead this story of how one impacted borrower fought back after finding out his forgiveness date was pushed back nearly two years by the Trump administration.",
-    "likes": 37,
-    "reposts": 18,
+    "likes": 41,
+    "reposts": 19,
     "replies": 2,
     "url": "https://bsky.app/profile/aft.org/post/3n3k2o6mleu2w"
   },
@@ -280,8 +577,8 @@
     "author": "aft.org",
     "created": "2026-11-30T15:22:43.130370585Z",
     "text": "\ud83d\udcdd Sign the petition: Tell Google to stop forcing AI into classrooms!\n\nGoogle is giving schools a false choice\u2014either allow AI into classrooms or lose access to Google Search. It's a shameful abuse of Big Tech's power. \n\nTake action to stop Google from forcing its AI on our students and schools \u2935\ufe0f",
-    "likes": 18,
-    "reposts": 10,
+    "likes": 23,
+    "reposts": 11,
     "replies": 2,
     "url": "https://bsky.app/profile/aft.org/post/3n3jzxmxijd2a"
   },
@@ -297,37 +594,15 @@
     "url": "https://bsky.app/profile/apscuf.org/post/3n3jznsx3gk2z"
   },
   {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3jzfhsulm2z",
-    "cid": "bafyreifdfs5xvfi3zs6o2bk2naimru5yfl7jwoaneindllu2dwki7gu7jy",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T15:12:32.588070+00:00",
-    "text": "He posted my name on Sept 11. I was fired Sept 18. On Oct 28 he was charged with felony unlawful voting and identity theft. Next court date is Jan 13, 2027. The record keeps its own calendar.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3jzfhsulm2z"
-  },
-  {
     "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3jy7yeg6j25",
     "cid": "bafyreibjyoejemlfkabsl5yiokysjuenclbbjjeelq576jekou3dof2v34",
     "author": "aft.org",
     "created": "2026-11-30T14:51:36.044084094Z",
     "text": "Educators give all year, and this December, Share My Lesson is giving back!\n\nBeginning today, @sharemylesson.bsky.social's 12 Days of Sharing sweepstakes is awarding a new prize every weekday\u2014from cozy gifts and classroom tools to DonorsChoose credit.\n\nEntry is free for educators. Enter here \u2935\ufe0f",
-    "likes": 6,
+    "likes": 7,
     "reposts": 6,
     "replies": 0,
     "url": "https://bsky.app/profile/aft.org/post/3n3jy7yeg6j25"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3jxpzbisr2o",
-    "cid": "bafyreiborryp6tec4frbvnstxep4qv6wcq4lcex3ss3aohg4s5exiyx2ze",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T14:42:38.816357+00:00",
-    "text": "UC Merced enrolled 9,647 students, up 8 percent, and 42 percent of new undergrads come from the Central Valley. First generation students, R1 research, in our backyard. The Valley already builds excellence.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3jxpzbisr2o"
   },
   {
     "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3jwilqbxo2z",
@@ -350,39 +625,6 @@
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/chronicle.com/post/3n3jwhjwz6k2v"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3jw6k3de42u",
-    "cid": "bafyreibrjpbwu3wwpv35dbloexlcdiwmgpyh253ufz4ivefykk65smfjee",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T14:14:58.770817+00:00",
-    "text": "X is paying Rebel Cole's legal bills. The same Cole who threatened to make me unemployable. His First Amendment case is stayed in the 11th Circuit. Meanwhile a Providence councilman just WON his X-funded free speech case. The money is real. The question is who it covers.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3jw6k3de42u"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3jurs2nrt2z",
-    "cid": "bafyreic3bk75bqv5ncxr64hdvcgxtzps6sccopnreushznbvc6bbrhr2jm",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T13:49:57.284040+00:00",
-    "text": "Sanchez won October 28. X paid his fees. Same week, the professor who threatened me sued his university for HIS free speech \u2014 X paying his bills too.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3jurs2nrt2z"
-  },
-  {
-    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3juqg5gvt2u",
-    "cid": "bafyreialyrvn7h37jhlald6lprmstxekuwvryti7rsjuvxb5xvk7npeype",
-    "author": "davidsicairos.bsky.social",
-    "created": "2026-11-30T13:49:10.806114+00:00",
-    "text": "An agency has 10 days to answer a records request, one 14 day extension, in writing. Miss the clock and the record is late, and late is a decision. The CPRA clock is the public's clock.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3juqg5gvt2u"
   },
   {
     "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3jtmdpr322c",
@@ -445,8 +687,8 @@
     "author": "calmatters.org",
     "created": "2026-11-30T03:00:21Z",
     "text": "A DOJ report on how many Native Americans and Alaska Native people in California are missing or have been murdered was due in 2025. Now the state says this winter. cal.news/4zMNfNj\n\n\ud83d\udcf7 Miguel Gutierrez Jr. ",
-    "likes": 157,
-    "reposts": 32,
+    "likes": 160,
+    "reposts": 36,
     "replies": 1,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3iqi6jdi72t"
   },
@@ -456,7 +698,7 @@
     "author": "noisyastronomer.com",
     "created": "2026-11-30T02:25:06.151Z",
     "text": "oooo great read at the intersection of accessibility and astronomy",
-    "likes": 4,
+    "likes": 5,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3ioj5evnk2g"
@@ -693,39 +935,6 @@
     "url": "https://bsky.app/profile/calmatters.org/post/3n3fpb56k7t2n"
   },
   {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fipl36j22o",
-    "cid": "bafyreiaj7yxjqjweqnupbkrz4em7rum2qnmggalhuoxqb65wfrbfh2xzha",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-28T20:03:20.172Z",
-    "text": "The stories here are heartbreaking and infuriating. One child losing SNAP benefits is one too many. To think that millions of children and even more adults lost reliable access to food, as GOP policies drive up the cost of groceries, is simply unconscionable.\nwww.nytimes.com/2026/11/28/u...",
-    "likes": 56,
-    "reposts": 35,
-    "replies": 2,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fipl36j22o"
-  },
-  {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fiomcrjs2o",
-    "cid": "bafyreiapunyezerowvzwx4jgqfpuadqsnyfgod3i7g46zxbreirm5x4cm4",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-28T20:02:47.916Z",
-    "text": "Andrea was committed to serving our children and our communities. There was simply no leader\u2014or friend\u2014 like her anywhere in the country. May her memory be a blessing.\nbsky.app/profile/ufta...",
-    "likes": 16,
-    "reposts": 2,
-    "replies": 2,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fiomcrjs2o"
-  },
-  {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3fiof4hg22o",
-    "cid": "bafyreiaajey4jicphrk6tb34uixxtrdpbijtkkicl7wth6azqjkl43vrsy",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-28T20:02:40.369Z",
-    "text": "Being in LA\u2014- 2 earthquakes this am and everyone yawned \u2026",
-    "likes": 22,
-    "reposts": 4,
-    "replies": 3,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3fiof4hg22o"
-  },
-  {
     "uri": "at://did:plc:y7xqgguq6uiaor4rzlwbvslk/app.bsky.feed.post/3n3fefuki6s26",
     "cid": "bafyreierospmeryn3plhmdnbdl35x4f2wlkmgyoel7dkvcgwnnml7tqicy",
     "author": "mzinshteyn.bsky.social",
@@ -775,7 +984,7 @@
     "author": "compilererrors.bsky.social",
     "created": "2026-11-28T13:31:45.824Z",
     "text": "Rune 3.1 is out: Kubernetes errors shown word for word and copied in one click, a native macOS settings window, and fixes for live watch and log order.\n\napps.apple.com/us/app/runea...\ngithub.com/compilererro...\n\n#Kubernetes #k8s #macOS #DevOps #BuildInPublic",
-    "likes": 19,
+    "likes": 20,
     "reposts": 0,
     "replies": 3,
     "url": "https://bsky.app/profile/compilererrors.bsky.social/post/3n3estf4lc22x"
@@ -836,28 +1045,6 @@
     "url": "https://bsky.app/profile/calmatters.org/post/3n3dc57dr372d"
   },
   {
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3cy3vhbjr25",
-    "cid": "bafyreia2gzuxscp626nnyup4k32vg46gznddxflerjeaazcayedftybryu",
-    "author": "calmatters.org",
-    "created": "2026-11-27T20:00:40Z",
-    "text": "Pockets of unvaccinated communities have driven local outbreaks in the state, including two earlier this year in Shasta and Riverside counties as well as a regional outbreak in Sacramento and Placer counties. cal.news/4j3SNhf\n\n\ud83d\udcf7 Justin Sullivan",
-    "likes": 20,
-    "reposts": 7,
-    "replies": 2,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3cy3vhbjr25"
-  },
-  {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cunav7wc2o",
-    "cid": "bafyreicb4unlsgk7l7e2u6ru3gtrzdqb45nmsuayuh2y5bmq5qmr2yfmry",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-27T18:58:48.069Z",
-    "text": "Just heard-so tragic!! Andrea Stewart Cousins was a smart, strategic, caring legislator. She will be sorely missed.  nypost.com/2026/11/27/u...,",
-    "likes": 35,
-    "reposts": 10,
-    "replies": 3,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cunav7wc2o"
-  },
-  {
     "uri": "at://did:plc:2h3zlxlji5h3twlhmqo3oezz/app.bsky.feed.post/3n3crposubs2k",
     "cid": "bafyreidpspvi5bncikjyucyijpnhyfqs2gxkax3rgm7t7jo4b5ydt5gfs4",
     "author": "compilererrors.bsky.social",
@@ -869,17 +1056,6 @@
     "url": "https://bsky.app/profile/compilererrors.bsky.social/post/3n3crposubs2k"
   },
   {
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3cnztnmzc2a",
-    "cid": "bafyreid47fbpgq4xojd3g2c4lgahhzm4rqyt22szcuayft3w2tyb5qdknm",
-    "author": "calmatters.org",
-    "created": "2026-11-27T17:00:33Z",
-    "text": "Opinion | Philanthropy needs to support and work alongside nonprofit leaders who carry this work on their shoulders, especially when the community needs these organizations more than ever. cal.news/4tyjPAT \n\n\ud83d\udcdd Connie Chung Joe\n\ud83d\udcf8 Myung J. Chun",
-    "likes": 3,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3cnztnmzc2a"
-  },
-  {
     "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3cnx7ipkk2n",
     "cid": "bafyreigelwjp67esqznqmwhjamlwasfzgjmgrr7kaf6p6nhmfubrp6otbi",
     "author": "noisyastronomer.com",
@@ -889,50 +1065,6 @@
     "reposts": 1,
     "replies": 2,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3cnx7ipkk2n"
-  },
-  {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cmwa25gc23",
-    "cid": "bafyreib3kjhscrmm7bvolyepq4wqudaqxhjfvnrapamxpgol4lezbrezqy",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-27T16:40:39.237Z",
-    "text": "Devices down, eyes up, hands-on. Educators across California are seeing what happens when kids put their phones away: more engagement in the classroom, more face-to-face conversations and, in some schools, less bullying & fewer fights. www.latimes.com/california/s...",
-    "likes": 41,
-    "reposts": 18,
-    "replies": 1,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmwa25gc23"
-  },
-  {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cmuxzgys23",
-    "cid": "bafyreib7rsvzjwwlrxwdi7n5n2yw2wr22vcn5jtbqao3ozrec233lrl2qq",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-27T16:39:57.272Z",
-    "text": "Thousands of Americans provide care for family members or loved ones, and the cost of providing that care goes beyond just finances - it takes a toll on caregivers' mental & physical health too. We should be providing more support for these caregivers. www.kff.org/public-opini...",
-    "likes": 16,
-    "reposts": 5,
-    "replies": 0,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmuxzgys23"
-  },
-  {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cmsz3qjk23",
-    "cid": "bafyreibjl3crdwnaw6blglycnk3ecddtp2344yttbetmmcdpafexvyxezi",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-27T16:38:51.286Z",
-    "text": "This is a huge win for working people. With the passage of Prop 3, Vermont will:\n\u270aEstablish a state constitutional right for workers to organize or join a union\n\u270aProhibit laws that interfere with the right to collectively bargain\n\u270aProhibit right-to-work laws\nafscme.org/blog/vermont...",
-    "likes": 32,
-    "reposts": 13,
-    "replies": 1,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmsz3qjk23"
-  },
-  {
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cmquwqjs23",
-    "cid": "bafyreiexhyeyfuorazf6zdx3hocxqsdweygmybjy6omrwjkxexmxjbudyq",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-11-27T16:37:39.820Z",
-    "text": "As Americans travel to see loved ones for the holidays, ICE is creating acts of violence at airports. This horrific video shows masked agents dragging a father and daughter from a jet bridge. No one feels safer because of this. \nwww.cbsnews.com/video/unmark...",
-    "likes": 24,
-    "reposts": 11,
-    "replies": 0,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3cmquwqjs23"
   },
   {
     "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3chqmdndb2t",
@@ -977,27 +1109,5 @@
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/jmaerz.bsky.social/post/3n3bgyt5p7227"
-  },
-  {
-    "uri": "at://did:plc:ffrcey5mys6bhrdz34rxehnj/app.bsky.feed.post/3n3b4ybqlck25",
-    "cid": "bafyreif47hzc5t4wsejinp3c7cype4ts275dvissf73xym4xo4lk4pieha",
-    "author": "barkerpress.bsky.social",
-    "created": "2026-11-27T02:22:48.502Z",
-    "text": "Thanksgiving dinner \ud83c\udf57\ud83c\udf7d\ufe0f\n\n#Thanksgiving #Foodsky #Whatscookin #Mouthwatering #Food #FYP",
-    "likes": 6,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/barkerpress.bsky.social/post/3n3b4ybqlck25"
-  },
-  {
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3b3qaid2g2r",
-    "cid": "bafyreib7ebpmdr3y36gve3dtnl5kyh4skectrq3mvnqaqeanegajiq375u",
-    "author": "calmatters.org",
-    "created": "2026-11-27T02:00:24Z",
-    "text": "Starting next month, the U.S. Department of Housing and Urban Development plans to bar all families with a \u201cmixed\u201d immigration status from federally funded housing. The upheaval is expected to hit California harder than any other state. cal.news/4AlxzBq\n\n\ud83d\udcf8 Pablo Unzueta",
-    "likes": 49,
-    "reposts": 39,
-    "replies": 2,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3b3qaid2g2r"
   }
 ]
