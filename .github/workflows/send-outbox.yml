@@ -1,0 +1,26 @@
+name: Send outreach email
+
+# Sends queued emails from the private email_outbox table through Gmail, links unchanged.
+on:
+  schedule:
+    - cron: "17 14,16,18,20,22 * * 1-5"   # weekdays, about 6 AM to 2 PM Pacific
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: outbox
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send due emails
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python3 scripts/send_outbox.py
