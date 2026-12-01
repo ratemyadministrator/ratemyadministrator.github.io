@@ -8,7 +8,7 @@ Needs secrets SUPABASE_URL, SUPABASE_SECRET_KEY (service key; the table has no p
 GMAIL_APP_PASSWORD. Run by .github/workflows/send-outbox.yml. Prints counts only, never addresses,
 because Actions logs on a public repository are public.
 """
-import datetime, email.utils, json, os, re, smtplib, sys, urllib.request
+import datetime, email.utils, json, os, re, smtplib, sys, urllib.parse, urllib.request
 from email.message import EmailMessage
 
 ACCOUNT = "ratemyadministrators@gmail.com"
@@ -40,7 +40,7 @@ def main():
     if not pw:
         print("GMAIL_APP_PASSWORD not set; nothing sent.")
         return
-    now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    now = urllib.parse.quote(datetime.datetime.now(datetime.timezone.utc).isoformat())
     rows = rest("GET", f"email_outbox?select=*&sent_at=is.null&attempts=lt.3&send_after=lte.{now}"
                        f"&order=send_after.asc&limit={MAX_PER_RUN}") or []
     if not rows:
