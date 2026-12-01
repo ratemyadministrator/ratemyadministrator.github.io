@@ -162,5 +162,29 @@
       "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.graph.starterpack/3n3it5r7hgq2i",
       "cid": "bafyreibuwjwhinhx5l57i2awxloccmfp3ykv2hhlg3hdn2zgdbxqpjtoxe"
     }
+  },
+  {
+    "id": "news-cornell-noconfidence",
+    "kind": "news",
+    "not_before": "2026-11-24",
+    "text": "Cornell's Faculty Senate passed a vote of no confidence in the administration, 75 to 50, WSKG reported Nov. 6. It is largely symbolic. It still puts faculty judgment on the record.\n\nRead more\n#AcademicSky #HigherEd",
+    "links": [
+      {
+        "text": "Read more",
+        "url": "https://www.wrvo.org/2026-11-06/cornell-faculty-senate-pass-vote-of-no-confidence-in-administration"
+      }
+    ]
+  },
+  {
+    "id": "kyr-effects-bargaining",
+    "kind": "know-your-rights",
+    "not_before": "2026-11-27",
+    "text": "A decision may be management's to make, but its effects can still be bargainable. A California appeals court said so for CSU in January, while setting aside a PERB violation finding. Not legal advice; talk to your union.\n\nRead the case\n#HigherEd",
+    "links": [
+      {
+        "text": "Read the case",
+        "url": "https://law.justia.com/cases/california/court-of-appeal/2026/b340818.html"
+      }
+    ]
   }
 ]

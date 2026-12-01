@@ -23,7 +23,8 @@ import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.req
 API = "https://bsky.social/xrpc/"
 QUEUE, POSTED = "social/queue.json", "social/posted.json"
 FOLLOW, FOLLOWED = "social/follow.json", "social/followed.json"
-NO_FOLLOW = "social/no_follow.json"  # handles never to follow back (spam or bots)
+NO_FOLLOW = "social/no_follow.json"  # handles never to follow or engage with (spam, bots, hostile, Merced-area)
+LOCAL_BLOCK = re.compile(r"\bmerced", re.I)  # posts mentioning this are never offered for reposts or comments
 FOLLOWS_PER_RUN = 5
 CANDIDATES, REPOST, REPOSTED = "social/candidates.json", "social/repost.json", "social/reposted.json"
 REPOSTS_PER_RUN = 2
@@ -153,6 +154,7 @@ def follow_some(s):
     """Follow up to FOLLOWS_PER_RUN handles from social/follow.json (a list of handles)."""
     todo = json.load(open(FOLLOW)) if os.path.exists(FOLLOW) else []
     done = json.load(open(FOLLOWED)) if os.path.exists(FOLLOWED) else []
+    todo = [h for h in todo if h not in load(NO_FOLLOW)]
     for handle in todo[:FOLLOWS_PER_RUN]:
         entry = {"handle": handle, "at": datetime.datetime.now(datetime.timezone.utc).isoformat()}
         try:
@@ -167,6 +169,26 @@ def follow_some(s):
         todo.remove(handle)
     json.dump(todo, open(FOLLOW, "w"), indent=2)
     json.dump(done, open(FOLLOWED, "w"), indent=2)
+
+
+def unfollow_blocked(s):
+    """Unfollow any account we followed that has since been added to social/no_follow.json."""
+    blocked, done = set(load(NO_FOLLOW)), load(FOLLOWED)
+    changed = False
+    for entry in done:
+        if entry.get("result") != "followed" or entry["handle"] not in blocked:
+            continue
+        try:
+            uri = get("app.bsky.actor.getProfile", {"actor": entry["handle"]}, s["accessJwt"]).get("viewer", {}).get("following")
+            if uri:
+                call("com.atproto.repo.deleteRecord", {"repo": s["did"], "collection": "app.bsky.graph.follow",
+                     "rkey": uri.rsplit("/", 1)[1]}, s["accessJwt"])
+            entry["result"], changed = "unfollowed", True
+            print("unfollowed", entry["handle"])
+        except Exception as e:  # try again next run
+            print("unfollow failed", entry["handle"], e)
+    if changed:
+        json.dump(done, open(FOLLOWED, "w"), indent=2)
 
 
 def starter_pack(s):
@@ -230,9 +252,9 @@ def gather_candidates(s):
     so the daily operator can choose which ones to share."""
     since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=4)).isoformat()
     shared = {r["uri"] for r in load(REPOSTED)}
-    out = []
+    out, blocked = [], set(load(NO_FOLLOW))
     for f in load(FOLLOWED):
-        if f.get("result") != "followed":
+        if f.get("result") != "followed" or f["handle"] in blocked:
             continue
         try:
             feed = get("app.bsky.feed.getAuthorFeed",
@@ -244,6 +266,8 @@ def gather_candidates(s):
             post = item["post"]
             if item.get("reason") or post["uri"] in shared:
                 continue  # skip their reposts and anything already shared
+            if LOCAL_BLOCK.search(post["record"].get("text", "")):
+                continue
             created = post["record"].get("createdAt", "")
             if created < since:
                 continue
@@ -290,7 +314,8 @@ def gather_conversations(s, candidates):
                                      "url": f"https://bsky.app/profile/{post['author']['handle']}/post/{post['uri'].rsplit('/', 1)[1]}"}
     out = []
     for uri, c in sorted(pool.items(), key=lambda kv: (kv[1].get("replies", 0), kv[1].get("likes", 0)), reverse=True)[:25]:
-        if uri in already or c.get("created", "") < since:
+        blocked = set(load(NO_FOLLOW))
+        if uri in already or c.get("created", "") < since or c.get("author") in blocked or LOCAL_BLOCK.search(c.get("text", "")):
             continue
         try:
             thread = get("app.bsky.feed.getPostThread", {"uri": uri, "depth": 1, "parentHeight": 0}, s["accessJwt"])["thread"]
@@ -300,7 +325,7 @@ def gather_conversations(s, candidates):
         comments = []
         for r in thread.get("replies", []) or []:
             p = r.get("post")
-            if not p or p["author"]["did"] == s["did"]:
+            if not p or p["author"]["did"] == s["did"] or p["author"]["handle"] in blocked:
                 continue
             comments.append({"author": p["author"]["handle"], "text": p["record"].get("text", "")[:400],
                              "likes": p.get("likeCount", 0), "uri": p["uri"], "cid": p["cid"]})
@@ -364,7 +389,7 @@ def gather_mentions(s):
         return
     new = []
     for n in notes:
-        if n["reason"] not in ("reply", "mention", "quote") or n["uri"] in known:
+        if n["reason"] not in ("reply", "mention", "quote") or n["uri"] in known or n["author"]["handle"] in load(NO_FOLLOW):
             continue
         rec = n.get("record", {})
         root = (rec.get("reply") or {}).get("root") or {"uri": n["uri"], "cid": n["cid"]}
@@ -545,6 +570,7 @@ def main():
         record_engagement(s)
         return
     follow_some(s)
+    unfollow_blocked(s)
     starter_pack(s)
     repost_some(s)
     gather_mentions(s)

@@ -20,8 +20,9 @@
     "at": "2026-11-29T22:05:00.772Z",
     "root_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
     "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
-    "answered": false,
-    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3i7y2wjps2k"
+    "answered": true,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3i7y2wjps2k",
+    "skipped": "Merced-area account (Hard Rule 1); not replied to"
   },
   {
     "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3ibf7kll22f",
