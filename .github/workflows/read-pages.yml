@@ -1,0 +1,28 @@
+name: Read pages
+
+# Fetches public pages queued in the private fetch_queue table and, with the free Gemini key,
+# extracts names, titles and published emails. The daily Claude run queues pages and can start
+# this job on demand, then reads the results back.
+on:
+  schedule:
+    - cron: "29 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: read-pages
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read queued pages
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/read_pages.py

@@ -995,6 +995,8 @@ async function connect(){
   }
   SB = window.supabase.createClient(cfg.supabaseUrl, cfg.supabasePublishableKey, {auth:{persistSession:false, autoRefreshToken:false}});
   S.db = SB;
+  // Daily visit count: one number per day, nothing about the visitor. Once per browser tab session.
+  try { if(!navigator.webdriver && !sessionStorage.getItem("rma_v")){ sessionStorage.setItem("rma_v","1"); SB.rpc("bump_visit").then(()=>{}, ()=>{}); } } catch(e){}
   await refreshSummary();
   setInterval(() => { if(document.visibilityState==="visible") refreshSummary(); }, 60000);
 }

@@ -1,0 +1,42 @@
+name: Daily report
+
+# Emails the daily report to the project inbox with no AI involved. Runs after the morning Claude
+# run (5:23 AM Pacific), which leaves its notes in the private run_notes table.
+on:
+  schedule:
+    - cron: "47 14 * * *"   # 6:47 AM Pacific (7:47 AM during daylight time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bluesky          # shares the social/ files with the Bluesky job
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh Bluesky numbers
+        continue-on-error: true
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          STATS_ONLY: "true"
+        run: python3 scripts/bsky_post.py
+      - name: Save Bluesky numbers
+        continue-on-error: true
+        run: |
+          if ! git diff --quiet social/; then
+            git config user.name "ratemyadministrator"
+            git config user.email "ratemyadministrator@users.noreply.github.com"
+            git add social/ && git commit -m "Bluesky: refresh stats for daily report" && git push
+          fi
+      - name: Build and send report
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python3 scripts/daily_report.py
