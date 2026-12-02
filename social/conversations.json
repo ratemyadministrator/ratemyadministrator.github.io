@@ -1,5 +1,75 @@
 [
   {
+    "source": "followed",
+    "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3mgggyc6i2d",
+    "cid": "bafyreibpiwcdufk5bnepg7xfjzucragws3src7cslo24b3cwjoowenzlgq",
+    "author": "chronicle.com",
+    "created": "2026-12-01T14:11:04.564932658Z",
+    "text": "Opinion: David Bromwich argues that the academy\u2019s problem isn\u2019t simply \u201cindoctrination,\u201d but doctrine, or fields and departments where too many people agree too much, and dissent becomes professionally costly. https://chroni.cl/4jq63Mb",
+    "likes": 12,
+    "reposts": 3,
+    "replies": 30,
+    "url": "https://bsky.app/profile/chronicle.com/post/3n3mgggyc6i2d",
+    "comments": [
+      {
+        "author": "richterscale.bsky.social",
+        "text": "amazing how you keep on finding these tenured professors to speak out about how they can't speak out",
+        "likes": 138,
+        "uri": "at://did:plc:37fln5kiugju5notfnfvydjp/app.bsky.feed.post/3n3nce577ac2f",
+        "cid": "bafyreihzod4jdxpagt56gpqg3r7hlpdlqfotxmrlwta6c5vgoww3rwac2y"
+      },
+      {
+        "author": "asheeshks.org",
+        "text": "The Chronicle Against Higher Education",
+        "likes": 32,
+        "uri": "at://did:plc:giqs272oddlfxvauwah2apo3/app.bsky.feed.post/3n3nbl4tous2q",
+        "cid": "bafyreich5qd4z7d3n62twzku6bwej533knkzkfhanto4qktrsa374tgucy"
+      },
+      {
+        "author": "curiousaudio.us",
+        "text": "that's a pretty stupid opinion, thanks",
+        "likes": 31,
+        "uri": "at://did:plc:fi7drdcipidqkabs6mo2bn7c/app.bsky.feed.post/3n3ncca54xk2t",
+        "cid": "bafyreiaqtfvmzgewmirpe6rvuifpui66act6abfkz2kirubx3jw22ne5qe"
+      },
+      {
+        "author": "weedenkim.bsky.social",
+        "text": "I don't think it's a coincidence that most of the scholars writing these \"there's no dissent in academia\" pieces for the Chronicle are in fields that adhere most strongly to patronage models a/o are at a career stage where they rarely have to submit their work to double-blind review.",
+        "likes": 30,
+        "uri": "at://did:plc:vezvdmidyzefmsowhcqqcqjx/app.bsky.feed.post/3n3neq6bquk2j",
+        "cid": "bafyreia4coznq2rxscxo3qfambiyfgpqbortj4wekgtfh3dkou3pdroayq"
+      },
+      {
+        "author": "wamalot.bsky.social",
+        "text": "Yet another variant on this. \n\nwww.mcsweeneys.net/articles/wer...",
+        "likes": 17,
+        "uri": "at://did:plc:nye36ugn7ksjfjepc5s47b73/app.bsky.feed.post/3n3new7i4sk2y",
+        "cid": "bafyreiejsd3jxoprcfeyi5zqlgv3mgeeujpecwwph54zebtkl5fypjfv6m"
+      },
+      {
+        "author": "oxahath.bsky.social",
+        "text": "Counter point: There is strong agreement on many issues because they're true and the point of academia is to find the truth, not to be a debate club that values disagreement for its own sake.",
+        "likes": 11,
+        "uri": "at://did:plc:lfz3fron2rubm7346vsz27sg/app.bsky.feed.post/3n3nghykqac2q",
+        "cid": "bafyreigk2eduv6a5bcnpzo7e2qgjudvkj2gemtfon57hgls5z4fhgo2cey"
+      },
+      {
+        "author": "thegrayprofessor.bsky.social",
+        "text": "The paywall prevents me from reading what I'm sure is a seminally wrong-headed take on the health of higher education today.\n\nI'm good with that.\n\nGuess I'll just go and wash my beard.",
+        "likes": 10,
+        "uri": "at://did:plc:yixigqqkzd5dw7zekpembbhl/app.bsky.feed.post/3n3ndhbtzss22",
+        "cid": "bafyreic4s32j3mxczrkiyr2o2h6sjjeyyym6xvvyj5u5iwngexwhixmxxu"
+      },
+      {
+        "author": "peltast1.bsky.social",
+        "text": "\"somebody told me my opinions were stupid\"\n\n-- by any conservative professor",
+        "likes": 10,
+        "uri": "at://did:plc:kocgqc7wch6csrgqlrbd2kkt/app.bsky.feed.post/3n3nfw4wauc2q",
+        "cid": "bafyreiaswvt7cpagoljoguqd36pjsmzttwoxze7l6bcskw3yb3tcfdtl7a"
+      }
+    ]
+  },
+  {
     "source": "search: college dean",
     "uri": "at://did:plc:6srmlf7guiy534fkxhfmlubf/app.bsky.feed.post/3n3kdnpf5os2b",
     "cid": "bafyreif4foj7jeyjtz5nxga653v2xrjmqvynulva2lfnb5ph3g53x4p7ay",
@@ -53,18 +123,87 @@
         "cid": "bafyreice7voivcgb7hvxpwzq2luro4gxiigznfr2h6bvkaaihhflv3u3xa"
       },
       {
+        "author": "daus42.bsky.social",
+        "text": "Van Hollen is right! Stand up for it please.",
+        "likes": 1,
+        "uri": "at://did:plc:dmdv4znrqh6qbewibyipuyhy/app.bsky.feed.post/3n3mctog32k27",
+        "cid": "bafyreihifqddapish6klkoqjiuv5wuzl7h4yefeo4rtqoscmxcuquivunm"
+      },
+      {
         "author": "lilly8berry.bsky.social",
         "text": "Please find the courage to represent the people and vote for Van Hollen!\n\nWhatever Schumer is bribing you with, it's not worth selling out the people and Maryland!",
         "likes": 1,
         "uri": "at://did:plc:cwtuvb6qixhd6wd57f6bxa24/app.bsky.feed.post/3n3kjtz4lxk2y",
         "cid": "bafyreiehl3jlorxysxg7jjdbfg6lxjlnsueyrcgxou7u4hjwuupdfigbtm"
+      }
+    ]
+  },
+  {
+    "source": "search: college dean",
+    "uri": "at://did:plc:2xisupj43xdq7uvffzigis5p/app.bsky.feed.post/3n3nhtjgn5f2x",
+    "cid": "bafyreidf47fcygbfgldo3nkxprm3bwnd55gucns2jrbpyl7sanixxs2ptm",
+    "author": "admirablewomen.bsky.social",
+    "created": "2026-12-02T00:08:55.693Z",
+    "text": "DYK the 1st degree-granting women's medical school in the world was the Female Medical College of Pennsylvania, established in 1850?\n\nAnn Preston was in its first class & earned her MD at age 38. She went on to become the first woman to serve as dean of a medical school in the US. \ud83e\uddf5\n\n#WomenInSTEM",
+    "likes": 537,
+    "replies": 8,
+    "url": "https://bsky.app/profile/admirablewomen.bsky.social/post/3n3nhtjgn5f2x",
+    "comments": [
+      {
+        "author": "admirablewomen.bsky.social",
+        "text": "When the Philadelphia Medical Society banned women students from public teaching clinics in 1858, Preston organized wealthy female supporters to fund & establish the Woman's Hospital of Philadelphia in 1861. \n\nShe was born #OTD in 1813. #WomenInSTEM #MedSky",
+        "likes": 54,
+        "uri": "at://did:plc:2xisupj43xdq7uvffzigis5p/app.bsky.feed.post/3n3nhtrfcmn2e",
+        "cid": "bafyreibgvzhb2g3skifaniji4qgscwcdgnpj6bhdgscgm7xtzk7xi7x7uq"
       },
       {
-        "author": "daus42.bsky.social",
-        "text": "Van Hollen is right! Stand up for it please.",
+        "author": "george-1788pow.bsky.social",
+        "text": "She was a Quaker; pivotal in her studies: in the 1850s, Quakers were far more progressive toward women than mainstream US-society; the medical college was Quaker-founded. In the civil war, she fell ill from rheumatic fever, stress & exhaustion: Quaker physicians advocated mental health therapy.",
+        "likes": 9,
+        "uri": "at://did:plc:fondz7wg63ucbe6a4ewnz7wb/app.bsky.feed.post/3n3nmslx5ik2q",
+        "cid": "bafyreid5e2pnsl5wn3vqq2kb5zjxc3nfxh74oanlvbhhhb7ngb2v7odamu"
+      },
+      {
+        "author": "diaspora2022.bsky.social",
+        "text": "You made me recall Gertrude Stein (Radcliffe College, magna cum laude, Class of 1898).\n\nShe wasn't 1st woman to attend Johns Hopkins Medical School; she did not obtain an MD there (dropped out, 4th yr). And she studied, learned & flew her \ud83c\udff4\u200d\u2620\ufe0f all the same.\n\"Big & floppy & sandaled & not caring a damn\"",
+        "likes": 3,
+        "uri": "at://did:plc:fv2v6kxjc6hcxrjkrs5ka7py/app.bsky.feed.post/3n3njyjaun22l",
+        "cid": "bafyreigdg554vkz3iu5nnejfyrvoedqrnw3hc37l5oj5zhwbidufm2cgii"
+      },
+      {
+        "author": "ncl81.bsky.social",
+        "text": "I really enjoy Admirable Women.  I would like to see even more.  Thank you.",
+        "likes": 1,
+        "uri": "at://did:plc:xddsrpyhlrs2apfxtlrx5ypl/app.bsky.feed.post/3n3nstw52ss2a",
+        "cid": "bafyreibrkmusmintjrxwoman4qdbmtcmtsjocgsps52lf6cfzdnxvyt5pi"
+      },
+      {
+        "author": "skygersp.bsky.social",
+        "text": "She was also an abolitionist.",
+        "likes": 1,
+        "uri": "at://did:plc:2tqz6axxkv6hzilmbdb2jomz/app.bsky.feed.post/3n3nwt4mpi225",
+        "cid": "bafyreie4iqlo26ex3traaqoryitxyq7wm6k6g3vklfedmwawlslm3wameq"
+      },
+      {
+        "author": "sorceress2.bsky.social",
+        "text": "\u2764\ufe0f",
         "likes": 0,
-        "uri": "at://did:plc:dmdv4znrqh6qbewibyipuyhy/app.bsky.feed.post/3n3mctog32k27",
-        "cid": "bafyreihifqddapish6klkoqjiuv5wuzl7h4yefeo4rtqoscmxcuquivunm"
+        "uri": "at://did:plc:vkustvm2sxwqx6cmmxbxhxh4/app.bsky.feed.post/3n3nkxtaoms2f",
+        "cid": "bafyreifivwcakuz5icdhm75fd3b7h6a6nr7puyurjtcvzqsrz657ej2k6e"
+      },
+      {
+        "author": "foghornleghorn1357.bsky.social",
+        "text": "Now about that dress. kidding",
+        "likes": 0,
+        "uri": "at://did:plc:sxtizfs5bjywkj2meznfzjpn/app.bsky.feed.post/3n3nmgk4xek2f",
+        "cid": "bafyreia5t4q2vua6quq7wcwlitabsupxykterwqt23mxm3eosfor3xmlje"
+      },
+      {
+        "author": "jenwen2011.bsky.social",
+        "text": "\ud83d\udc4d\ud83e\udee1\ud83d\udd6f",
+        "likes": 0,
+        "uri": "at://did:plc:ozz5z2eh3wvav7sdxxeuhegl/app.bsky.feed.post/3n3nv2vucuc2j",
+        "cid": "bafyreigqud4s433ab2woqkbmvvmm3qnzmjnxle7nak2dzf2kgdgfewtz5q"
       }
     ]
   },
@@ -75,14 +214,14 @@
     "author": "tom.medsky.social",
     "created": "2026-12-01T14:40:17.263Z",
     "text": "According to glassdoor the average Neurologist makes $315k per year and an associate dean, which usually requires a PhD or similar degree, makes $188k.\n\nAs an aside, Rufo makes about $250k for being a dipshit online.",
-    "likes": 237,
+    "likes": 250,
     "replies": 6,
     "url": "https://bsky.app/profile/tom.medsky.social/post/3n3mi2oi5d227",
     "comments": [
       {
         "author": "tom.medsky.social",
         "text": "Dude has a master's degree from Harvard and can't do research.",
-        "likes": 40,
+        "likes": 43,
         "uri": "at://did:plc:c3roikkeki4hxu2gz7r5pljd/app.bsky.feed.post/3n3mio6c5is27",
         "cid": "bafyreigjeadvdhhevx5mtk2j7ifptqekyeafix2osiobdtnxgzb3lmg4gu"
       },
@@ -130,44 +269,44 @@
     "author": "wrigleyfield.bsky.social",
     "created": "2026-12-01T13:59:26.015Z",
     "text": "\u201cThe U of Minnesota is not a Silicon Valley startup. Its president is not a corporate founder, its faculty & students are not employees expected simply to execute management\u2019s vision, & its public mission cannot be reduced to an exercise in executive efficiency.\u201d\n\nFantastic on what\u2019s happening here",
-    "likes": 130,
+    "likes": 207,
     "replies": 6,
     "url": "https://bsky.app/profile/wrigleyfield.bsky.social/post/3n3mfrmrtks2l",
     "comments": [
       {
+        "author": "bcnjake.bsky.social",
+        "text": "And people wonder why I walk through the halls humming \u201cThere is power in a union\u2026\u201d",
+        "likes": 7,
+        "uri": "at://did:plc:pxg3td6symvrlvbajgj3j2cc/app.bsky.feed.post/3n3mg22qvr22l",
+        "cid": "bafyreiekrhucobl44yhtoisojetdmm5yxh4lvpp3tthxmp2p7c34234nja"
+      },
+      {
         "author": "greatmatrix.bsky.social",
         "text": "Christopher Newfield made this argument years ago \u2014 publics have borrowed corporate governance for decades while calling it belt-tightening. Shared governance isn't overhead; it's the actual product being sold off.",
-        "likes": 4,
+        "likes": 7,
         "uri": "at://did:plc:7k4vfws3kkxokmrg5co7n2b6/app.bsky.feed.post/3n3mgy562nn2b",
         "cid": "bafyreif2u7k6zyzn3ri3dyoqyboz4wsuswfh6pyi2vha3wn4r3h4wsf7fe"
       },
       {
         "author": "wrigleyfield.bsky.social",
         "text": "",
-        "likes": 3,
+        "likes": 4,
         "uri": "at://did:plc:vq77pge73tu6rdcciqz6jqbb/app.bsky.feed.post/3n3mpj5vnik2p",
         "cid": "bafyreibmmvoefsyl4kn6zejw65korjd6sesjlwkd5nto2l3hjdxi4ay3by"
       },
       {
-        "author": "bcnjake.bsky.social",
-        "text": "And people wonder why I walk through the halls humming \u201cThere is power in a union\u2026\u201d",
+        "author": "jmgilligan.org",
+        "text": "This sounds very similar to what we've been experiencing at @vanderbilt.edu for the last several years.",
         "likes": 3,
-        "uri": "at://did:plc:pxg3td6symvrlvbajgj3j2cc/app.bsky.feed.post/3n3mg22qvr22l",
-        "cid": "bafyreiekrhucobl44yhtoisojetdmm5yxh4lvpp3tthxmp2p7c34234nja"
+        "uri": "at://did:plc:5jqjqn3xhhbtapffazwrhb42/app.bsky.feed.post/3n3mp5soabk27",
+        "cid": "bafyreidhdxcilhhxw6egzh66tygbgnz6dfqjcjxlg64fqegymaip473jrq"
       },
       {
         "author": "annawagnerschliep.bsky.social",
         "text": "Is there any U employee who has been happy with this leadership? I admit, I'm newer, so this is the only U President I've experienced as a FTE, but this article sure sums it up and it hasn't been great.",
-        "likes": 1,
+        "likes": 2,
         "uri": "at://did:plc:nlp32xdhygvwsrdlswqbsk5x/app.bsky.feed.post/3n3mos2bphs2o",
         "cid": "bafyreie47jdepeze4dxa2rkquoseov3b3eissu4iukw2zmrobzqdcg2f3i"
-      },
-      {
-        "author": "jmgilligan.org",
-        "text": "This sounds very similar to what we've been experiencing at @vanderbilt.edu for the last several years.",
-        "likes": 1,
-        "uri": "at://did:plc:5jqjqn3xhhbtapffazwrhb42/app.bsky.feed.post/3n3mp5soabk27",
-        "cid": "bafyreidhdxcilhhxw6egzh66tygbgnz6dfqjcjxlg64fqegymaip473jrq"
       },
       {
         "author": "mcnater.com",
@@ -180,36 +319,43 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3i7q34tj72f",
-    "cid": "bafyreiay2kpeyeu3coba2zw2tmrxj5kkddw7grj6lqb3qrxxulxznp4wda",
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3nn23eqmu2d",
+    "cid": "bafyreibm26css7mb6gbqpxkxecx37uagyb46k7hwbzxexipkfcpolh2lsi",
     "author": "calmatters.org",
-    "created": "2026-11-29T22:00:32Z",
-    "text": "Pockets of unvaccinated communities have driven local outbreaks in the state, including two earlier this year in Shasta and Riverside counties as well as a regional outbreak in Sacramento and Placer counties. cal.news/4f0wSFh\n\n\ud83d\udcf7 Justin Sullivan",
-    "likes": 25,
-    "reposts": 11,
-    "replies": 3,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3i7q34tj72f",
+    "created": "2026-12-02T01:42:05Z",
+    "text": "As public skepticism and fear about AI companies mounts, Newsom says he wants to get the state ready to be tougher on AI regulation cal.news/4jMQ7Vs",
+    "likes": 6,
+    "reposts": 1,
+    "replies": 4,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3nn23eqmu2d",
     "comments": [
       {
-        "author": "big-steppa.bsky.social",
-        "text": "Shasta CA is its own state \ud83e\udd23\ud83e\udd23\ud83e\udd23\n\nIt\u2019s barely California \n\nIt\u2019s watered down rural Arkansas",
-        "likes": 3,
-        "uri": "at://did:plc:iqfdqthkrvhigvy2hht3hprz/app.bsky.feed.post/3n3iao7ek5k2t",
-        "cid": "bafyreibtd3w7yeg3pgbnmzn2zxoli5t2u26wsch2cs6hkjytjfxwiu6rpi"
-      },
-      {
-        "author": "tmv7o.bsky.social",
-        "text": "To not get your kids vaccinated is profoundly irresponsible and shows ignorance. It\u2019s like having your kids play ball on a busy freeway when an empty field is nearby.",
+        "author": "democracysos.bsky.social",
+        "text": "I'll believe that when I see it. He's owned by the tech bros.",
         "likes": 2,
-        "uri": "at://did:plc:g6grfweksoi27lbvfrvr73vg/app.bsky.feed.post/3n3ibk3ui4k2x",
-        "cid": "bafyreibeyel5j5bifilk2ake5hza2af43f27liaxxxt5f2ojag3quhwkba"
+        "uri": "at://did:plc:cxseftwskmcs3j6r2p4pjhp6/app.bsky.feed.post/3n3nnaiycc22r",
+        "cid": "bafyreiaxa3vksdmhwx4ji2hjgcq6aeaindnka3ck2be56lxcaqv3h2ntcm"
       },
       {
-        "author": "microbesinfo.bsky.social",
-        "text": "\ud83d\ude2e",
+        "author": "lownslowav8r.bsky.social",
+        "text": "But\u2026won\u2019t this piss off your billionaire buddies?",
+        "likes": 1,
+        "uri": "at://did:plc:k45pn6zumjcmvroiktwpcq4t/app.bsky.feed.post/3n3nnh4fimk25",
+        "cid": "bafyreiab6h3kuziqdldzjx2wrfj7srg3u3mqs3ubtzuh625gujax4bwqb4"
+      },
+      {
+        "author": "rft3ft.bsky.social",
+        "text": "",
         "likes": 0,
-        "uri": "at://did:plc:ce27x2xpuaoxdqhuagq55tkv/app.bsky.feed.post/3n3ij4kxwc22p",
-        "cid": "bafyreigbbvmmso5nqdgydt6gx2roqykwmhs6n5w56sxfnhoa4nyaanigoe"
+        "uri": "at://did:plc:reuadjkg7qo7rd52ojjhdbpn/app.bsky.feed.post/3n3nqghitoc2j",
+        "cid": "bafyreicgs4zgzirn6467uv5qs2y26zkspqedyhcsvqqmabyklogxl7vstu"
+      },
+      {
+        "author": "ogrelayers.bsky.social",
+        "text": "He didn't have to wait until the last moments of his governorship. Why weren't AI regulations being drafted months ago? Pretty transparent what's going on here.",
+        "likes": 0,
+        "uri": "at://did:plc:5dd7ntcmomcujd5izrybmxnj/app.bsky.feed.post/3n3nr25ondk2p",
+        "cid": "bafyreihar3mwmpyfvrfxmqs54de4pc56zalqcwh7mjp3tlpmiotm6h3o3y"
       }
     ]
   },
@@ -220,7 +366,7 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-12-01T04:08:28.280Z",
     "text": "Big Pharma would rather use all of its power to actively prevent lower drug costs than to figure out a way to provide affordable medicine to millions who rely on life-saving drugs. Americans deserve fair medicine costs. www.politico.com/news/2026/11...",
-    "likes": 23,
+    "likes": 24,
     "reposts": 8,
     "replies": 3,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3leqvnmas2r",
@@ -245,6 +391,41 @@
         "likes": 0,
         "uri": "at://did:plc:hyjb4szxyui5r4dqetx6aulk/app.bsky.feed.post/3n3llmmfphk2z",
         "cid": "bafyreifk7rzbuqp57t7zsaj22q5edwbjbnnpkxekqeeln6p466gkuxik6a"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3nizrvrks2p",
+    "cid": "bafyreiasd25tdzy73nhgfcvlonas43g7tzl3r7jmgcfg7wvu7qhgew5bjy",
+    "author": "calmatters.org",
+    "created": "2026-12-02T00:30:20Z",
+    "text": "California\u2019s homelessness crisis is now Becerra\u2019s problem. His approach may differ from Newsom\u2019s\n\nGov. Gavin Newsom made homelessness a priority, but his policies came with no long-term funds. What will Xavier Becerra do differently?",
+    "likes": 10,
+    "reposts": 3,
+    "replies": 3,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3nizrvrks2p",
+    "comments": [
+      {
+        "author": "kimoco.bsky.social",
+        "text": "Newsom wanted to disappear homeless people to make his rich donors happy, it was never his priority. Where is the new low income housing to get people off the streets? I will not totally blame Newsom, as we need federal $ that is vanished. But I do not see him advocating for that either.",
+        "likes": 1,
+        "uri": "at://did:plc:nj7iog6v4yov2e7tctmwq6n3/app.bsky.feed.post/3n3njjmvcos2h",
+        "cid": "bafyreihicfkgxyfqbiuf2qtgkw7wwggennlwvpuecu3evowyaa5yqbvtva"
+      },
+      {
+        "author": "mikeregister.bsky.social",
+        "text": "Given that the same oligarchs and corporations own both Newsom and Becerra I fully expect NOTHING to change.",
+        "likes": 0,
+        "uri": "at://did:plc:ldwnwogcidr6le762ebovtdu/app.bsky.feed.post/3n3njoi4roc2d",
+        "cid": "bafyreibaufgtgtu5akoljd54vzh4tseaihjlhc7yplpcchptbaeluzueau"
+      },
+      {
+        "author": "anarchist.bsky.social",
+        "text": "I\u2019m homeless and disabled in California and supposedly getting \u201chelp\u201d and that help actively makes it harder. So, thanks guys.",
+        "likes": 0,
+        "uri": "at://did:plc:kschiybntvfybvzdlddqs3ix/app.bsky.feed.post/3n3njlbhxg224",
+        "cid": "bafyreid2t2ztjefwti6avmtijx7t2nn7y75yvnrfubtt76oupbf5i3fovm"
       }
     ]
   },
@@ -359,41 +540,13 @@
     ]
   },
   {
-    "source": "followed",
-    "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3ing2jmuk2g",
-    "cid": "bafyreibayzk2xsq2my7r64dq3wg3ekockrr5kkui7qfn7tdd3zhgsrm5ly",
-    "author": "noisyastronomer.com",
-    "created": "2026-11-30T02:05:28.754Z",
-    "text": "I just used the term \"what the fuckonomics\" while reviewing household finances with spouse. \n\nApparently \"fuckonomics\" typically refers to how many fucks you have to give. I'm still at a deficit there most days.",
-    "likes": 12,
-    "reposts": 1,
-    "replies": 2,
-    "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3ing2jmuk2g",
-    "comments": [
-      {
-        "author": "drmag00.bsky.social",
-        "text": "The problems, near as I can tell, are that fucks have to be generated internally and that the world\u2019s expectations of our fucks emission rate is independent of our fucks generation rate.",
-        "likes": 1,
-        "uri": "at://did:plc:tc3dg6ytex4smff6r5p4wnbx/app.bsky.feed.post/3n3innjpjoc2t",
-        "cid": "bafyreicel2gikw3l6x25pxosxqmbrnby4albyi27gb7wtsna3cbe4uxvdy"
-      },
-      {
-        "author": "fizzixrat.bsky.social",
-        "text": "I think I used all mine up in 2019.",
-        "likes": 1,
-        "uri": "at://did:plc:6hzrzwos5724f2e4cpcbq4dh/app.bsky.feed.post/3n3innylm2c25",
-        "cid": "bafyreieqjvtoikww2tr37hgxb5baefwtdjp57pzt3yjeprbvlouiq5axpy"
-      }
-    ]
-  },
-  {
     "source": "search: shared governance",
     "uri": "at://did:plc:wlds5hbnayq3lxdw42a7gpbk/app.bsky.feed.post/3n3mkgxutkk2l",
     "cid": "bafyreicki2belz3vd2ukkdidmud3truea7qykvh2y3dyk4pr7tlkmbpxqa",
     "author": "cantb.bsky.social",
     "created": "2026-12-01T15:22:57.258Z",
     "text": "Faculty and academic staff, especially governance and labor groups, need to think about de-growth. I think it is, to some extent, inventible. The academic profession should be proactive in thinking about how to insist on managing it through shared governance. www.insidehighered.com/news/busines...",
-    "likes": 7,
+    "likes": 8,
     "replies": 2,
     "url": "https://bsky.app/profile/cantb.bsky.social/post/3n3mkgxutkk2l",
     "comments": [
@@ -420,7 +573,7 @@
     "author": "calmatters.org",
     "created": "2026-12-01T17:00:03Z",
     "text": "Opinion | Individual managers can encourage people to log off, but the pressure to stay visible is strong for every employee, and the safest move is always to reply to an email or text. A clear legal default changes that calculation for everyone all at once. cal.news/4fqa6Hd\n\n\ud83d\udcdd Amrit DePaulo",
-    "likes": 3,
+    "likes": 5,
     "reposts": 2,
     "replies": 2,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3mpumcb3j2z",

@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-01T21:54",
+  "updated": "2026-12-02T04:47",
   "items": {
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2kmywqk3f23": {
-      "type": "post",
-      "id": "trustees",
-      "kind": "site",
-      "text": "Board trustees are on Rate My Administrator too, for every California community college district plus the UC Regents and CSU Trustees.\n\nThey vote on budgets, contracts and presidents. Faculty and staf",
-      "at": "2026-11-18T03:38:16.318338Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n2kmywqk3f23",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0
-    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2n5jg7z2b2t": {
       "type": "post",
       "id": "solidarity-ventura",
@@ -214,6 +202,18 @@
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3mt7nixbi2p",
       "like": 0,
       "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3nadgcvio2e": {
+      "type": "post",
+      "id": "ed-askpay",
+      "kind": "editorial",
+      "text": "Funny how fast you become \"a problem\" in higher ed.\n\nAll it takes is one question: \"Is this time paid?\"\n\nAsking whether you'll be paid for your work is not insubordination. It's the most basic questio",
+      "at": "2026-12-01T21:54:40.411990Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3nadgcvio2e",
+      "like": 0,
+      "repost": 1,
       "reply": 0,
       "quote": 0
     },
