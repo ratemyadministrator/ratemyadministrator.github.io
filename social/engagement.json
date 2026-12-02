@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:55",
+  "updated": "2026-12-02T23:47",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2n5jg7z2b2t": {
       "type": "post",
@@ -224,6 +224,18 @@
       "text": "A starter pack for following higher-ed work: faculty and staff unions, faculty associations, and reporters who cover bargaining and governance. Who's missing?\n\n#AcademicSky #HigherEd",
       "at": "2026-12-02T17:57:20.802363Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3pdjxt32r2f",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3pqv6kjgr2a": {
+      "type": "post",
+      "id": "spotlight-hayward-2026",
+      "kind": "spotlight",
+      "text": "Celebrating excellent teaching: Shagun Kaur (Communication Studies, De Anza) and Sheila Smith (part-time faculty, Child Development, Solano) received California's 2025-26 Hayward Award for Excellence ",
+      "at": "2026-12-02T21:56:15.488146Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3pqv6kjgr2a",
       "like": 0,
       "repost": 0,
       "reply": 0,
