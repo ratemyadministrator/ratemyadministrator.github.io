@@ -9,13 +9,15 @@ Every extracted name and email is checked against the page text; anything not fo
 dropped, so Gemini can't invent contacts. Page text is untrusted: it is stored as data only.
 Needs SUPABASE_URL, SUPABASE_SECRET_KEY; GEMINI_API_KEY optional. Prints counts only.
 """
-import datetime as dt, html, json, os, re, urllib.error, urllib.parse, urllib.request
+import datetime as dt, html, json, os, re, time, urllib.error, urllib.parse, urllib.request
 
 MAX_PER_RUN = 20
 PAGE_CHARS = 60000      # sent to Gemini
 STORE_CHARS = 20000     # kept in fetch_queue.page_text
 UA = "Mozilla/5.0 (compatible; RateMyAdministratorBot/1.0; +https://ratemyadministrator.github.io)"
-MODELS = [os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"]
+MODELS = [m for m in dict.fromkeys([os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash", "gemini-flash-latest",
+          "gemini-2.5-flash-lite", "gemini-flash-lite-latest", "gemini-2.0-flash"])]
+MAX_ATTEMPTS = 4
 
 
 def rest(method, path, body=None):
@@ -74,20 +76,29 @@ def gemini(key, purpose, instructions, url, text):
               f"Source: {url}\n<page>\n{text[:PAGE_CHARS]}\n</page>")
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "responseSchema": SCHEMA}}
-    last = None
-    for model in MODELS:
-        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                     data=json.dumps(body).encode(), method="POST",
-                                     headers={"Content-Type": "application/json", "x-goog-api-key": key})
-        try:
-            with urllib.request.urlopen(req, timeout=120) as r:
-                out = json.loads(r.read())
-            return json.loads(out["candidates"][0]["content"]["parts"][0]["text"]).get("people", [])
-        except urllib.error.HTTPError as e:
-            last = f"gemini {model} HTTP {e.code}"
-            if e.code not in (404, 400):
-                break
-    raise RuntimeError(last)
+    errs = []
+    for rnd in range(2):                      # two passes over the models, with a pause between
+        for model in MODELS:
+            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                         data=json.dumps(body).encode(), method="POST",
+                                         headers={"Content-Type": "application/json", "x-goog-api-key": key})
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    out = json.loads(r.read())
+                return json.loads(out["candidates"][0]["content"]["parts"][0]["text"]).get("people", [])
+            except urllib.error.HTTPError as e:
+                detail = ""
+                try:
+                    detail = json.loads(e.read()).get("error", {}).get("message", "")[:80]
+                except Exception:
+                    pass
+                errs.append(f"{model} {e.code} {detail}".strip())
+                if e.code in (401, 403):
+                    raise RuntimeError("; ".join(errs))
+            except Exception as e:
+                errs.append(f"{model} {type(e).__name__}")
+        time.sleep(20)
+    raise RuntimeError("; ".join(errs[-6:]))
 
 
 def norm(s):
@@ -114,10 +125,11 @@ def verify(people, text):
 
 def main():
     key = os.environ.get("GEMINI_API_KEY", "").strip()
-    rows = rest("GET", f"fetch_queue?select=id,url,purpose,instructions&fetched_at=is.null&order=id&limit={MAX_PER_RUN}") or []
+    rows = rest("GET", "fetch_queue?select=id,url,purpose,instructions,attempts"
+                "&or=(fetched_at.is.null,and(status.eq.extract_error,attempts.lt.%d))&order=id&limit=%d" % (MAX_ATTEMPTS, MAX_PER_RUN)) or []
     counts = {"ok": 0, "fetch_error": 0, "extract_error": 0, "text_only": 0}
     for r in rows:
-        patch = {"fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(), "error": None}
+        patch = {"fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(), "error": None, "attempts": (r.get("attempts") or 0) + 1}
         try:
             text = page_text(fetch(r["url"]))
             patch["page_text"] = text[:STORE_CHARS]
@@ -135,7 +147,7 @@ def main():
                 patch["status"] = "ok"
                 counts["ok"] += 1
             except Exception as e:
-                patch.update(status="extract_error", error=str(e)[:200])
+                patch.update(status="extract_error", error=str(e)[:400])
                 counts["extract_error"] += 1
         rest("PATCH", f"fetch_queue?id=eq.{r['id']}", patch)
     print(f"{len(rows)} pages: " + ", ".join(f"{k} {v}" for k, v in counts.items() if v) + ("" if key else " (no Gemini key: text only)"))
