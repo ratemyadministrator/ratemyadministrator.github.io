@@ -579,6 +579,30 @@ GAP_HOURS = 1.5  # GitHub often starts scheduled runs 30-100 minutes late; a sho
 KIND_CAPS = {"solidarity": 7, "site": 2}  # at most one post of this kind per N days (unless "priority": true)
 
 
+def search_posts(s, queries):
+    """One-off research: search Bluesky posts for each query and save matches (public data) to
+    social/search_results.json for the operator to read. Never posts or follows."""
+    out, seen = [], set()
+    for q in queries:
+        for sort in ("latest", "top"):
+            try:
+                res = get("app.bsky.feed.searchPosts", {"q": q, "limit": 50, "sort": sort}, s["accessJwt"])
+            except Exception as e:
+                print("search failed", type(e).__name__)
+                continue
+            for p in res.get("posts", []):
+                if p["uri"] in seen:
+                    continue
+                seen.add(p["uri"])
+                rid = p["uri"].rsplit("/", 1)[-1]
+                out.append({"query": q, "author": p["author"]["handle"], "name": p["author"].get("displayName", ""),
+                            "text": p.get("record", {}).get("text", "")[:500], "at": p.get("record", {}).get("createdAt", "")[:10],
+                            "likes": p.get("likeCount", 0), "replies": p.get("replyCount", 0), "reposts": p.get("repostCount", 0),
+                            "url": f"https://bsky.app/profile/{p['author']['handle']}/post/{rid}"})
+    json.dump(out, open("social/search_results.json", "w"), indent=1, ensure_ascii=False)
+    print(f"search: {len(out)} posts for {len(queries)} queries")
+
+
 def pick_order(due, history, now):
     """Order due posts for variety: drop kinds over their cap, then prefer a kind other than the
     last one posted. Within that, keep queue order (oldest not_before first)."""
@@ -602,6 +626,9 @@ def main():
         print("Bluesky secrets not set; nothing to do.")
         return
     s = call("com.atproto.server.createSession", {"identifier": handle, "password": pw})
+    if os.environ.get("SEARCH", "").strip():
+        search_posts(s, [q.strip() for q in os.environ["SEARCH"].split("|") if q.strip()])
+        return
     if os.environ.get("STATS_ONLY", "").lower() == "true":  # fresh numbers for the daily report; no posting or following
         record_stats(s)
         record_engagement(s)

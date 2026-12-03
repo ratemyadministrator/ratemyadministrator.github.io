@@ -13,6 +13,10 @@ on:
         description: "Only refresh follower/engagement stats (no posting, following or reposting)"
         type: boolean
         default: false
+      search:
+        description: "Research only: search Bluesky posts for these queries (separate with |) and save to social/search_results.json"
+        type: string
+        default: ""
       post_id:
         description: "Publish this queued post id now (skips the date and once-a-day checks)"
         type: string
@@ -36,6 +40,7 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           STATS_ONLY: ${{ inputs.stats_only }}
           POST_ID: ${{ inputs.post_id }}
+          SEARCH: ${{ inputs.search }}
           NO_POST: ${{ github.event.schedule == '47 2 * * *' }}
         run: python3 scripts/bsky_post.py
       - name: Save queue changes
