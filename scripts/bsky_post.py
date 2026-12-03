@@ -532,10 +532,47 @@ def record_stats(s):
     if added:
         json.dump(todo + added, open(FOLLOW, "w"), indent=2)
         print("follow back queued:", added)
+    study_big_followers(s, new_followers)
     stats["history"] = stats["history"][-120:]
     stats["seen"] = list(seen)[-1000:]
     json.dump(stats, open(STATS, "w"), indent=2)
     print("followers", prof.get("followersCount", 0), "new", counts)
+
+
+BIG = "social/big_followers.json"
+BIG_MIN = 2000  # followers needed to count as a big account worth studying
+
+
+def study_big_followers(s, new_handles):
+    """For new followers with large audiences, save what they post and repost (public data), so the
+    daily run can write posts they are likely to share. Re-checks known big followers weekly."""
+    big = load(BIG) if os.path.exists(BIG) else {}
+    if isinstance(big, list):
+        big = {}
+    week_ago = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)).isoformat()
+    todo = list(dict.fromkeys(list(new_handles) + [h for h, v in big.items() if v.get("checked", "") < week_ago]))[:6]
+    for h in todo:
+        try:
+            prof = get("app.bsky.actor.getProfile", {"actor": h}, s["accessJwt"])
+            if prof.get("followersCount", 0) < BIG_MIN:
+                continue
+            feed = get("app.bsky.feed.getAuthorFeed", {"actor": h, "limit": 60, "filter": "posts_no_replies"}, s["accessJwt"])["feed"]
+            items = []
+            for f in feed:
+                post, rec = f["post"], f["post"].get("record", {})
+                rp = f.get("reason", {}).get("$type", "").endswith("reasonRepost")
+                items.append({"type": "repost" if rp else "post", "author": post["author"]["handle"],
+                              "text": rec.get("text", "")[:300], "likes": post.get("likeCount", 0),
+                              "reposts": post.get("repostCount", 0), "at": rec.get("createdAt", "")[:10],
+                              "has_link": bool(post.get("embed", {}).get("external")), "has_image": "images" in post.get("embed", {}).get("$type", "")})
+            big[h] = {"name": prof.get("displayName", ""), "followers": prof.get("followersCount", 0),
+                      "bio": (prof.get("description") or "")[:300], "checked": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                      "recent": items}
+            print(f"studied big follower ({prof.get('followersCount', 0)} followers)")
+        except Exception as e:
+            print("big follower study failed", type(e).__name__)
+    if big:
+        json.dump(big, open(BIG, "w"), indent=1)
 
 
 GAP_HOURS = 1.5  # GitHub often starts scheduled runs 30-100 minutes late; a short gap keeps both daily slots posting
