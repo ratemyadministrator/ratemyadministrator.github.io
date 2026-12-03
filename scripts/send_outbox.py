@@ -49,6 +49,11 @@ def broken_links(html):
     return bad
 
 
+def one_line(v):
+    """Header values from IMAP can be folded over several lines; headers we send must be one line."""
+    return " ".join(str(v or "").split())
+
+
 def find_original(imap, to_addr):
     """For in_reply_to='lookup': our first email to this address in Sent -> (Message-ID, subject)."""
     imap.select('"[Gmail]/Sent Mail"', readonly=True)
@@ -58,7 +63,7 @@ def find_original(imap, to_addr):
         h = email.message_from_bytes(msg[0][1])
         subj = str(email.header.make_header(email.header.decode_header(h.get("Subject", ""))))
         if h.get("Message-ID") and "daily report" not in subj.lower():
-            return h["Message-ID"].strip(), subj
+            return one_line(h["Message-ID"]), one_line(subj)
     return None, None
 
 
@@ -81,6 +86,7 @@ def main():
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
         smtp.login(ACCOUNT, pw)
         for r in rows:
+            r["subject"], r["in_reply_to"] = one_line(r["subject"]), one_line(r.get("in_reply_to")) or None
             bad = broken_links(r["html"])
             if bad:
                 rest("PATCH", f"email_outbox?id=eq.{r['id']}", {"attempts": 3, "error": "broken link: " + ", ".join(bad)[:400]})
