@@ -35,5 +35,17 @@
     "root_cid": "bafyreibyomvjwpuy63d57buab5vm5kimq4teevlsx5vyl2f54km2c6qm24",
     "answered": true,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3ibf7kll22f"
+  },
+  {
+    "uri": "at://did:plc:3ukfbpama7fxpr3uqrq3m7z3/app.bsky.feed.post/3n3ry2sne7r2d",
+    "cid": "bafyreifxovjybow5u2chjjtnnvlfebqo7xajm3rt3i3ycbsrma3tjvkxpa",
+    "reason": "reply",
+    "author": "polyarti.bsky.social",
+    "text": "Yes, and an unpaid evening never makes it onto a slide. The log gets teeth if the pilot plan says up front whose paid time covers checking: a course release, a stipend or named support staff. A blank there is a finding too.",
+    "at": "2026-12-03T19:10:00.078Z",
+    "root_uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3pfosjwes2b",
+    "root_cid": "bafyreifbji7ffasymbu6u2s35ykiepesqsgxqxhp43732omd75xtyhande",
+    "answered": false,
+    "url": "https://bsky.app/profile/polyarti.bsky.social/post/3n3ry2sne7r2d"
   }
 ]

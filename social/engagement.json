@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:03",
+  "updated": "2026-12-03T21:52",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2pnt7n4zn22": {
       "type": "post",
@@ -229,6 +229,18 @@
       "reply": 0,
       "quote": 0
     },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3rue2fh3y2e": {
+      "type": "post",
+      "id": "card-post-safely",
+      "kind": "site",
+      "text": "You don't need a work email, or any account, to post a review. A few habits still help protect you; here's how to post safely.\n\n#HigherEd #AcademicSky",
+      "at": "2026-12-03T18:03:34.131670Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rue2fh3y2e",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3dkzylmt22x": {
       "type": "reply",
       "to_uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cmp3c56s23",
@@ -332,7 +344,7 @@
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rucwvtej2k",
       "like": 0,
       "repost": 0,
-      "reply": 0,
+      "reply": 1,
       "quote": 0,
       "replied_to": "polyarti.bsky.social"
     },
@@ -342,7 +354,7 @@
       "text": "It shows up in small ways first. The decision arrives already made, then faculty get asked for feedback on the rollout. Asking people after the call is made isn't sharing anything.",
       "at": "2026-12-03T18:02:58.201713Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rucxhsne2f",
-      "like": 0,
+      "like": 1,
       "repost": 0,
       "reply": 0,
       "quote": 0,
