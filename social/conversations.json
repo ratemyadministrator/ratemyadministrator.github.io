@@ -1,82 +1,12 @@
 [
   {
-    "source": "followed",
-    "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3mgggyc6i2d",
-    "cid": "bafyreibpiwcdufk5bnepg7xfjzucragws3src7cslo24b3cwjoowenzlgq",
-    "author": "chronicle.com",
-    "created": "2026-12-01T14:11:04.564932658Z",
-    "text": "Opinion: David Bromwich argues that the academy\u2019s problem isn\u2019t simply \u201cindoctrination,\u201d but doctrine, or fields and departments where too many people agree too much, and dissent becomes professionally costly. https://chroni.cl/4jq63Mb",
-    "likes": 21,
-    "reposts": 7,
-    "replies": 59,
-    "url": "https://bsky.app/profile/chronicle.com/post/3n3mgggyc6i2d",
-    "comments": [
-      {
-        "author": "richterscale.bsky.social",
-        "text": "amazing how you keep on finding these tenured professors to speak out about how they can't speak out",
-        "likes": 291,
-        "uri": "at://did:plc:37fln5kiugju5notfnfvydjp/app.bsky.feed.post/3n3nce577ac2f",
-        "cid": "bafyreihzod4jdxpagt56gpqg3r7hlpdlqfotxmrlwta6c5vgoww3rwac2y"
-      },
-      {
-        "author": "weedenkim.bsky.social",
-        "text": "I don't think it's a coincidence that most of the scholars writing these \"there's no dissent in academia\" pieces for the Chronicle are in fields that adhere most strongly to patronage models a/o are at a career stage where they rarely have to submit their work to double-blind review.",
-        "likes": 108,
-        "uri": "at://did:plc:vezvdmidyzefmsowhcqqcqjx/app.bsky.feed.post/3n3neq6bquk2j",
-        "cid": "bafyreia4coznq2rxscxo3qfambiyfgpqbortj4wekgtfh3dkou3pdroayq"
-      },
-      {
-        "author": "wamalot.bsky.social",
-        "text": "Yet another variant on this. \n\nwww.mcsweeneys.net/articles/wer...",
-        "likes": 87,
-        "uri": "at://did:plc:nye36ugn7ksjfjepc5s47b73/app.bsky.feed.post/3n3new7i4sk2y",
-        "cid": "bafyreiejsd3jxoprcfeyi5zqlgv3mgeeujpecwwph54zebtkl5fypjfv6m"
-      },
-      {
-        "author": "asheeshks.org",
-        "text": "The Chronicle Against Higher Education",
-        "likes": 72,
-        "uri": "at://did:plc:giqs272oddlfxvauwah2apo3/app.bsky.feed.post/3n3nbl4tous2q",
-        "cid": "bafyreich5qd4z7d3n62twzku6bwej533knkzkfhanto4qktrsa374tgucy"
-      },
-      {
-        "author": "oxahath.bsky.social",
-        "text": "Counter point: There is strong agreement on many issues because they're true and the point of academia is to find the truth, not to be a debate club that values disagreement for its own sake.",
-        "likes": 50,
-        "uri": "at://did:plc:lfz3fron2rubm7346vsz27sg/app.bsky.feed.post/3n3nghykqac2q",
-        "cid": "bafyreigk2eduv6a5bcnpzo7e2qgjudvkj2gemtfon57hgls5z4fhgo2cey"
-      },
-      {
-        "author": "seltsamerweise.bsky.social",
-        "text": "You've decided to publish an asshole decrying professional expertise?\n\nFor example, within my field we thoroughly disproved race science. Anyone pushing for more race science today shouldn't be allowed in professional circles.\n\nSee how easy this is?",
-        "likes": 42,
-        "uri": "at://did:plc:nzbfbxumjisd2ky7oobex4l6/app.bsky.feed.post/3n3nemua5622z",
-        "cid": "bafyreibgwmhteztvjskdnalofukei2mtdzd3kbm243b6yqzlacxzu6ppxy"
-      },
-      {
-        "author": "kevinmkruse.bsky.social",
-        "text": "",
-        "likes": 41,
-        "uri": "at://did:plc:cnpe7qvcyjrhm6w7w7e4atur/app.bsky.feed.post/3n3ouxqfc7c25",
-        "cid": "bafyreiflq7kwjd47pildgpjeysg4ihkc6xkkz6v5zlsiw65qjbhgu3sbl4"
-      },
-      {
-        "author": "peltast1.bsky.social",
-        "text": "\"somebody told me my opinions were stupid\"\n\n-- by any conservative professor",
-        "likes": 34,
-        "uri": "at://did:plc:kocgqc7wch6csrgqlrbd2kkt/app.bsky.feed.post/3n3nfw4wauc2q",
-        "cid": "bafyreiaswvt7cpagoljoguqd36pjsmzttwoxze7l6bcskw3yb3tcfdtl7a"
-      }
-    ]
-  },
-  {
     "source": "search: college dean",
     "uri": "at://did:plc:2xisupj43xdq7uvffzigis5p/app.bsky.feed.post/3n3nhtjgn5f2x",
     "cid": "bafyreidf47fcygbfgldo3nkxprm3bwnd55gucns2jrbpyl7sanixxs2ptm",
     "author": "admirablewomen.bsky.social",
     "created": "2026-12-02T00:08:55.693Z",
     "text": "DYK the 1st degree-granting women's medical school in the world was the Female Medical College of Pennsylvania, established in 1850?\n\nAnn Preston was in its first class & earned her MD at age 38. She went on to become the first woman to serve as dean of a medical school in the US. \ud83e\uddf5\n\n#WomenInSTEM",
-    "likes": 865,
+    "likes": 872,
     "replies": 9,
     "url": "https://bsky.app/profile/admirablewomen.bsky.social/post/3n3nhtjgn5f2x",
     "comments": [
@@ -139,119 +69,58 @@
     ]
   },
   {
-    "source": "search: college dean",
-    "uri": "at://did:plc:c3roikkeki4hxu2gz7r5pljd/app.bsky.feed.post/3n3mi2oi5d227",
-    "cid": "bafyreigw52pjsvvzervx4o7blgec2vrwyrhybywfshjrggf6yka5js6g5q",
-    "author": "tom.medsky.social",
-    "created": "2026-12-01T14:40:17.263Z",
-    "text": "According to glassdoor the average Neurologist makes $315k per year and an associate dean, which usually requires a PhD or similar degree, makes $188k.\n\nAs an aside, Rufo makes about $250k for being a dipshit online.",
-    "likes": 322,
-    "replies": 7,
-    "url": "https://bsky.app/profile/tom.medsky.social/post/3n3mi2oi5d227",
-    "comments": [
-      {
-        "author": "tom.medsky.social",
-        "text": "Dude has a master's degree from Harvard and can't do research.",
-        "likes": 52,
-        "uri": "at://did:plc:c3roikkeki4hxu2gz7r5pljd/app.bsky.feed.post/3n3mio6c5is27",
-        "cid": "bafyreigjeadvdhhevx5mtk2j7ifptqekyeafix2osiobdtnxgzb3lmg4gu"
-      },
-      {
-        "author": "heherenow.bsky.social",
-        "text": "At some point we are going to stop treating disingenuous people as serious. Just a few more generations, right?",
-        "likes": 3,
-        "uri": "at://did:plc:tikddq57a4n5hcmwf4qau4cw/app.bsky.feed.post/3n3mjn2hefs2r",
-        "cid": "bafyreigzpo2bmktb3mwkzpl6x6jpjvvgxu4uh5jvi2i45glqyfcduwyhwu"
-      },
-      {
-        "author": "rortys-pancreas.bsky.social",
-        "text": "I\u2019m all for defunding administrative slop but Rufo like normal needs to stfu",
-        "likes": 2,
-        "uri": "at://did:plc:qxshgaeh54vajcgqkmpq7gn7/app.bsky.feed.post/3n3n3ezp7lc2e",
-        "cid": "bafyreic7jayzfahhh4sbseb4xzjaqo5kxii5kgfddold27zuaeutay7h7q"
-      },
-      {
-        "author": "bcpcurt.bsky.social",
-        "text": "Yeah, but he\u2019s at the top of his field",
-        "likes": 1,
-        "uri": "at://did:plc:w6ujsom6kb24zyi2q2o5fxfv/app.bsky.feed.post/3n3mqiaahnc2j",
-        "cid": "bafyreib67pmrjgoymb5n2y7fpna3shcipzlt7oqkfs2pggeur7kbzy66xy"
-      },
-      {
-        "author": "tomatosauce5775.bsky.social",
-        "text": "tbf, many deans' PhDs seem to be in not answering my fucking emails",
-        "likes": 1,
-        "uri": "at://did:plc:pobmvabnmnfi37kjrybxg2os/app.bsky.feed.post/3n3mq3c3d2k2c",
-        "cid": "bafyreiggmd6zez4pqaiip7rbn2ifryphy6ndhhthakcjxt5ol445vigrvu"
-      },
-      {
-        "author": "catebridget.bsky.social",
-        "text": "Rufo can eat shit, but it doesn\u2019t make sense why a dean would make 100k more than a full time professor (or 160k more than an adjunct). even in the specific case of promoting diversity and inclusion, who is the one doing the diversity and inclusion, if not the adult who is in contact with students?",
-        "likes": 0,
-        "uri": "at://did:plc:zijp3qm3i6lvpq5v34ck6tkq/app.bsky.feed.post/3n3p2eo3g7c2v",
-        "cid": "bafyreicxr732jyi3liozfpxl7eahnyunrka7y7yz7zlhhnpyfjtod2vgha"
-      },
-      {
-        "author": "scdemandred.bsky.social",
-        "text": "Hi, I\u2019m muting your account for unnecessarily sharing x the everything app ragebait screenshots on Bsky. Please consider leaving x altogether and encouraging everyone you know on urge to do the same. \u270c\ufe0f",
-        "likes": 0,
-        "uri": "at://did:plc:ufxsxjlzbp3t6sh76x5kjq5z/app.bsky.feed.post/3n3mpy6b2b22r",
-        "cid": "bafyreigyn556rtcol6pkvdybhcvdfkf4nmczygdg6egg4pclg5g7fpyp3y"
-      }
-    ]
-  },
-  {
-    "source": "search: shared governance",
-    "uri": "at://did:plc:vq77pge73tu6rdcciqz6jqbb/app.bsky.feed.post/3n3mfrmrtks2l",
-    "cid": "bafyreih7azlnkx5gwk74gxjkpdgio2ddzgtisuhgaxgtn6nqsrky6cfdda",
-    "author": "wrigleyfield.bsky.social",
-    "created": "2026-12-01T13:59:26.015Z",
-    "text": "\u201cThe U of Minnesota is not a Silicon Valley startup. Its president is not a corporate founder, its faculty & students are not employees expected simply to execute management\u2019s vision, & its public mission cannot be reduced to an exercise in executive efficiency.\u201d\n\nFantastic on what\u2019s happening here",
-    "likes": 257,
+    "source": "followed",
+    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3opegyngk24",
+    "cid": "bafyreig3bwdglczxygl2oetblokc3ieayqm7eaws6uwd5pjunqqlbfxnhi",
+    "author": "rweingarten.bsky.social",
+    "created": "2026-12-02T11:56:20.632Z",
+    "text": "We\u2019re approaching a moment when the development of AI is outpacing our ability to understand, control, or govern it. That\u2019s why I\u2019m calling for an immediate pause on development and deployment of frontier AI systems that pose potentially existential risk. randiweingarten.substack.com/p/we-must-ke...",
+    "likes": 152,
+    "reposts": 83,
     "replies": 6,
-    "url": "https://bsky.app/profile/wrigleyfield.bsky.social/post/3n3mfrmrtks2l",
+    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3opegyngk24",
     "comments": [
       {
-        "author": "wrigleyfield.bsky.social",
-        "text": "",
-        "likes": 12,
-        "uri": "at://did:plc:vq77pge73tu6rdcciqz6jqbb/app.bsky.feed.post/3n3mpj5vnik2p",
-        "cid": "bafyreibmmvoefsyl4kn6zejw65korjd6sesjlwkd5nto2l3hjdxi4ay3by"
+        "author": "rweingarten.bsky.social",
+        "text": "AFT represents professions that have a frontline role responding to the ways AI is affecting our society. And our union has taken action that recognizes the risks of AI and ensures humans remain in control\u2014including our \u201cdevices down, eyes up, hands-on\u201d plan to boost student learning in the AI era.",
+        "likes": 16,
+        "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3ophlylck24",
+        "cid": "bafyreibqyws4bstwhybpt3xzmxzgpimbskjpjuqbxavpjutdle3y3s2vhm"
       },
       {
-        "author": "greatmatrix.bsky.social",
-        "text": "Christopher Newfield made this argument years ago \u2014 publics have borrowed corporate governance for decades while calling it belt-tightening. Shared governance isn't overhead; it's the actual product being sold off.",
-        "likes": 8,
-        "uri": "at://did:plc:7k4vfws3kkxokmrg5co7n2b6/app.bsky.feed.post/3n3mgy562nn2b",
-        "cid": "bafyreif2u7k6zyzn3ri3dyoqyboz4wsuswfh6pyi2vha3wn4r3h4wsf7fe"
-      },
-      {
-        "author": "bcnjake.bsky.social",
-        "text": "And people wonder why I walk through the halls humming \u201cThere is power in a union\u2026\u201d",
-        "likes": 7,
-        "uri": "at://did:plc:pxg3td6symvrlvbajgj3j2cc/app.bsky.feed.post/3n3mg22qvr22l",
-        "cid": "bafyreiekrhucobl44yhtoisojetdmm5yxh4lvpp3tthxmp2p7c34234nja"
-      },
-      {
-        "author": "annawagnerschliep.bsky.social",
-        "text": "Is there any U employee who has been happy with this leadership? I admit, I'm newer, so this is the only U President I've experienced as a FTE, but this article sure sums it up and it hasn't been great.",
-        "likes": 3,
-        "uri": "at://did:plc:nlp32xdhygvwsrdlswqbsk5x/app.bsky.feed.post/3n3mos2bphs2o",
-        "cid": "bafyreie47jdepeze4dxa2rkquoseov3b3eissu4iukw2zmrobzqdcg2f3i"
-      },
-      {
-        "author": "jmgilligan.org",
-        "text": "This sounds very similar to what we've been experiencing at @vanderbilt.edu for the last several years.",
-        "likes": 3,
-        "uri": "at://did:plc:5jqjqn3xhhbtapffazwrhb42/app.bsky.feed.post/3n3mp5soabk27",
-        "cid": "bafyreidhdxcilhhxw6egzh66tygbgnz6dfqjcjxlg64fqegymaip473jrq"
-      },
-      {
-        "author": "mcnater.com",
-        "text": "dang I dont have a sub to read it",
+        "author": "maendaleo.bsky.social",
+        "text": "Agree totally.  But as always, human greed takes precedence!",
         "likes": 0,
-        "uri": "at://did:plc:2fetekynmtcpe53ecxtavq7s/app.bsky.feed.post/3n3mj3p6vlk2c",
-        "cid": "bafyreidgmjhztyfcu6byp6lcgmy3fudjhi4orh3ob3w6lbl3gfzuimb2pa"
+        "uri": "at://did:plc:zx3jfuk6mfrwha3u3xvcomg5/app.bsky.feed.post/3n3qsfpjtxs2y",
+        "cid": "bafyreic3rbvwrmx54c3eim24l45hvnobaxo2p2tgj3hztpf5mevhtrg65u"
+      },
+      {
+        "author": "neilturkewitz.bsky.social",
+        "text": "A \u201cpause\u201d on frontier AI development is irrelevant to the most pressing issues posed by AI in the realm of education. How about using your energy to reject AI models trained on creative works w/o the consent of authors? How about banning LLM use by students & faculty? You could do something here.",
+        "likes": 0,
+        "uri": "at://did:plc:rdcy7jvcfagp3nfbnaun3xfq/app.bsky.feed.post/3n3rsuihuoc2z",
+        "cid": "bafyreidyfuh4y2dlho5agihal3pkketnovqtzuuzvqthavea6jslrzghru"
+      },
+      {
+        "author": "coconutlizard.bsky.social",
+        "text": "Pause like Norway. Agree",
+        "likes": 0,
+        "uri": "at://did:plc:jj7tq42j6go443k2s5rwig7j/app.bsky.feed.post/3n3qd6psesk2n",
+        "cid": "bafyreib5ihn4mwrti4gvuqho42fisej5tgek4essqbjr67zpq6yjel6rhi"
+      },
+      {
+        "author": "daveishere.bsky.social",
+        "text": "you are a disgrace to public education- you are an epstein class boomer selling out your own union to fascist tech- how do u sleep u traitor?",
+        "likes": 0,
+        "uri": "at://did:plc:fzaw56mecdi2e3myk4kcwvyw/app.bsky.feed.post/3n3pabn4efs2i",
+        "cid": "bafyreid3oznuc2jgx5vfnsr4n6aaf5fe64656s75umw6fan2oqro6ujt7e"
+      },
+      {
+        "author": "bigbadbob666.bsky.social",
+        "text": "What is needed is a great big fuckoff switch to shut it all down if it gets to be out of control.",
+        "likes": 0,
+        "uri": "at://did:plc:f3r2yrq2mtwjfftrq4tuib6n/app.bsky.feed.post/3n3rg5szi7k2e",
+        "cid": "bafyreiexewg2qleb6wkzbtykiqiaanqipipfizjuf4monvrrnqo5zl3coy"
       }
     ]
   },
@@ -262,16 +131,23 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-02T22:59:53.456Z",
     "text": "The university I retired from just emailed me to let me know a department I worked with will have an interim chair because the current chair is becoming an interim dean over that college. This was sent by the interim president and cosigned by the interim provost, so obviously it's all very stable.\ud83e\udd23",
-    "likes": 40,
+    "likes": 42,
     "replies": 5,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3pugxhlfc2t",
     "comments": [
       {
         "author": "gaudipern.bsky.social",
         "text": "(I really had to resist the urge to reply back \"Do none of you have a real job? Has nobody discussed unionizing?\")",
-        "likes": 14,
+        "likes": 15,
         "uri": "at://did:plc:swpm6xlcgo5tbzlzs4vuzdbl/app.bsky.feed.post/3n3puqjy2ic2c",
         "cid": "bafyreih5vdypbqjvuvy2r3ahagmhtwsqarepaf34ewob75gqqjlrmpgfei"
+      },
+      {
+        "author": "coyotefred.bsky.social",
+        "text": "\"Your first payment may be in Kuatuus; please check the exchange rate against the USD before making any large purchases.\"",
+        "likes": 3,
+        "uri": "at://did:plc:ngjxo4ttejwjtf7enstkaop6/app.bsky.feed.post/3n3pulczfnc2g",
+        "cid": "bafyreidbnxwc6ycp4xjs573rllifr3hybxkvoryt6gnmxjv5nvuiwgbh24"
       },
       {
         "author": "jrawry.bsky.social",
@@ -279,13 +155,6 @@
         "likes": 2,
         "uri": "at://did:plc:uq5l6srxoogx25jiig4jzkk7/app.bsky.feed.post/3n3pw5bkkz22l",
         "cid": "bafyreifapblsygm2spf37pgjmbxgvlqdbro6oizliaeedftxgrhzs3jkqq"
-      },
-      {
-        "author": "coyotefred.bsky.social",
-        "text": "\"Your first payment may be in Kuatuus; please check the exchange rate against the USD before making any large purchases.\"",
-        "likes": 2,
-        "uri": "at://did:plc:ngjxo4ttejwjtf7enstkaop6/app.bsky.feed.post/3n3pulczfnc2g",
-        "cid": "bafyreidbnxwc6ycp4xjs573rllifr3hybxkvoryt6gnmxjv5nvuiwgbh24"
       },
       {
         "author": "dumbguy0.bsky.social",
@@ -300,6 +169,55 @@
         "likes": 1,
         "uri": "at://did:plc:jahpsjhn5d6er7suf4kb233y/app.bsky.feed.post/3n3puriejms2u",
         "cid": "bafyreic67wohyjcea2flvm2xcikdddrrt5brmcgoinjwimtw3wi7oi5efe"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3rqstwm6m2f",
+    "cid": "bafyreiemcwgkncnsq3nqh3hwkjltg73uvl4p7ttaeblyk6aajtvqhjhsau",
+    "author": "calmatters.org",
+    "created": "2026-12-03T17:00:16Z",
+    "text": "Opinoin | With the Olympics fast approaching, the prospect of removing the city\u2019s top law enforcement officer and launching a protracted search for a successor is a lot for a new mayor to take on. cal.news/4tFwr9A\n\n\ud83d\udcdd Jim Newton\n\ud83d\udcf7 Jae C. Hong, AP",
+    "likes": 1,
+    "reposts": 0,
+    "replies": 5,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3rqstwm6m2f",
+    "comments": [
+      {
+        "author": "netknave.bsky.social",
+        "text": "You could literally fire them and hire any random zoo animal to do his job.",
+        "likes": 0,
+        "uri": "at://did:plc:xb4ddwlgfmbckuje56vpciun/app.bsky.feed.post/3n3rsoufpys2t",
+        "cid": "bafyreifc2nc3s2o4ukrhf77nnpytnso2zz7x7225c6wjrnmzb5f3s6xnmu"
+      },
+      {
+        "author": "chingonatown.bsky.social",
+        "text": "Yes! Impending events shouldn't deter progress and accountability.  That would be a lazy excuse.",
+        "likes": 0,
+        "uri": "at://did:plc:pfbkmdrpvhei4mq3bowqslxk/app.bsky.feed.post/3n3rtkf7uzs2m",
+        "cid": "bafyreif54fesefrl5vtbryxjjaibqqvshs6cwkeu42kvcm4ube3ueyvmta"
+      },
+      {
+        "author": "joebin818.bsky.social",
+        "text": "Yes.",
+        "likes": 0,
+        "uri": "at://did:plc:j5dwh6od3dgk42hkuf4xmrkk/app.bsky.feed.post/3n3rtcav52c24",
+        "cid": "bafyreidpudfmbygzdux3nd7rvmbofrfb4zn5jenmolbds2okarctvsek6y"
+      },
+      {
+        "author": "erikmag.bsky.social",
+        "text": "Oh god these \u2018moderates love the corrupt and racist pigs\u2019 appeals \ud83d\ude44",
+        "likes": 0,
+        "uri": "at://did:plc:dxnxkrvj7x44t6bbjrz5mgzr/app.bsky.feed.post/3n3rr2l44222q",
+        "cid": "bafyreigqi27jev54woc4rm7vcvig4akadiw3snfqkqbbikkykvoskldama"
+      },
+      {
+        "author": "cameroni101.bsky.social",
+        "text": "So let's leave him in and let the abuses continue? Hard work is necessary, even if *shudder* we fire a cop!",
+        "likes": 0,
+        "uri": "at://did:plc:5ycntfo7iwtajcrvebedan3r/app.bsky.feed.post/3n3rqxzc6m22y",
+        "cid": "bafyreigr4f5iiywi7q72hekmw755fltct3tliygodjiqxwvxqni7pcltii"
       }
     ]
   },
@@ -430,83 +348,13 @@
     ]
   },
   {
-    "source": "followed",
-    "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3opegyngk24",
-    "cid": "bafyreig3bwdglczxygl2oetblokc3ieayqm7eaws6uwd5pjunqqlbfxnhi",
-    "author": "rweingarten.bsky.social",
-    "created": "2026-12-02T11:56:20.632Z",
-    "text": "We\u2019re approaching a moment when the development of AI is outpacing our ability to understand, control, or govern it. That\u2019s why I\u2019m calling for an immediate pause on development and deployment of frontier AI systems that pose potentially existential risk. randiweingarten.substack.com/p/we-must-ke...",
-    "likes": 122,
-    "reposts": 66,
-    "replies": 3,
-    "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3opegyngk24",
-    "comments": [
-      {
-        "author": "rweingarten.bsky.social",
-        "text": "AFT represents professions that have a frontline role responding to the ways AI is affecting our society. And our union has taken action that recognizes the risks of AI and ensures humans remain in control\u2014including our \u201cdevices down, eyes up, hands-on\u201d plan to boost student learning in the AI era.",
-        "likes": 13,
-        "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3ophlylck24",
-        "cid": "bafyreibqyws4bstwhybpt3xzmxzgpimbskjpjuqbxavpjutdle3y3s2vhm"
-      },
-      {
-        "author": "coconutlizard.bsky.social",
-        "text": "Pause like Norway. Agree",
-        "likes": 0,
-        "uri": "at://did:plc:jj7tq42j6go443k2s5rwig7j/app.bsky.feed.post/3n3qd6psesk2n",
-        "cid": "bafyreib5ihn4mwrti4gvuqho42fisej5tgek4essqbjr67zpq6yjel6rhi"
-      },
-      {
-        "author": "daveishere.bsky.social",
-        "text": "you are a disgrace to public education- you are an epstein class boomer selling out your own union to fascist tech- how do u sleep u traitor?",
-        "likes": 0,
-        "uri": "at://did:plc:fzaw56mecdi2e3myk4kcwvyw/app.bsky.feed.post/3n3pabn4efs2i",
-        "cid": "bafyreid3oznuc2jgx5vfnsr4n6aaf5fe64656s75umw6fan2oqro6ujt7e"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3pfosjwes2b",
-    "cid": "bafyreifbji7ffasymbu6u2s35ykiepesqsgxqxhp43732omd75xtyhande",
-    "author": "aaup.org",
-    "created": "2026-12-02T18:35:50.594Z",
-    "text": "Today, the AAUP\u2019s Committee on Technology & Higher Ed released a new report warning that the rapid top-down deployment of AI is degrading quality education, increasing faculty workloads, & undermining academic freedom & shared governance.\n\n1\n\nwww.aaup.org/news/new-rep...",
-    "likes": 114,
-    "reposts": 65,
-    "replies": 3,
-    "url": "https://bsky.app/profile/aaup.org/post/3n3pfosjwes2b",
-    "comments": [
-      {
-        "author": "aaup.org",
-        "text": "AI is not merely an imposed new tech development; it is a labor issue, a shared governance issue, a civil rights issue, a public accountability issue, an environmental issue, &, critically, a source of financial risk driven by speculative investment.\n\n2",
-        "likes": 40,
-        "uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3pfzrdqws2b",
-        "cid": "bafyreibpl7axct3ivjndopoikmnxwfbgzdsh2ldr4c4hvj75ydq3irmtli"
-      },
-      {
-        "author": "tmzinnen.bsky.social",
-        "text": "A Tragic Trifecta.",
-        "likes": 0,
-        "uri": "at://did:plc:ph5urcriy4wjgxn7tzr7un4t/app.bsky.feed.post/3n3pgjuuock2s",
-        "cid": "bafyreifpacbi2bfrlirso6cza5jdia7qkjseystcphmdfe7bcvlucqo27m"
-      },
-      {
-        "author": "polyarti.bsky.social",
-        "text": "Top-down AI rollouts have a talent for saving time on the slide and adding it to someone's evening. A fair condition for any campus pilot: faculty log the hours spent checking and fixing, and that number decides whether it continues.",
-        "likes": 0,
-        "uri": "at://did:plc:3ukfbpama7fxpr3uqrq3m7z3/app.bsky.feed.post/3n3phu3rpij2p",
-        "cid": "bafyreid5ljykynhwox5bil7aiqoici7gdfbpgwci7d6l5lndn5onfi42wy"
-      }
-    ]
-  },
-  {
     "source": "search: shared governance",
     "uri": "at://did:plc:twqucin7jqhlteuk37lqltr7/app.bsky.feed.post/3n3pazbmlik2t",
     "cid": "bafyreiayqbrspkyv5ohhg3juj6z6ht22lnk56xl3zz67up266kzg7edmeu",
     "author": "monicamedhist.bsky.social",
     "created": "2026-12-02T17:12:13.249Z",
     "text": "\"Artificial intelligence is not merely a technological development, warns a new AAUP report\u2014it is a labor issue, a shared governance issue, a civil rights issue, a public accountability issue, an environmental issue, and, critically, a source of financial risk driven by speculative investment.\"",
-    "likes": 64,
+    "likes": 67,
     "replies": 3,
     "url": "https://bsky.app/profile/monicamedhist.bsky.social/post/3n3pazbmlik2t",
     "comments": [
@@ -520,7 +368,7 @@
       {
         "author": "isbi.bsky.social",
         "text": "One should add: the question of social stability and human well-being as well.",
-        "likes": 5,
+        "likes": 6,
         "uri": "at://did:plc:na6se7tx2h3dilvz5tkwtqcq/app.bsky.feed.post/3n3pb4pi3ll2g",
         "cid": "bafyreigaldk7pzcjb2nknh5ec5lrnfaocz5fkzfjw7fvz7vdikgjf3eoay"
       },
@@ -540,7 +388,7 @@
     "author": "rweingarten.bsky.social",
     "created": "2026-12-02T12:26:56.345Z",
     "text": "\"After this president took office, business has plummeted.\" The fear and chaos that Trump's extreme deportation machine has created is hurting businesses, eliminating jobs, and costing the economy billions of dollars.\nwww.npr.org/2026/12/01/n...",
-    "likes": 27,
+    "likes": 28,
     "reposts": 16,
     "replies": 3,
     "url": "https://bsky.app/profile/rweingarten.bsky.social/post/3n3or35o6v224",
@@ -558,6 +406,41 @@
         "likes": 0,
         "uri": "at://did:plc:vxzkl5fqnh7bkovap4knujvp/app.bsky.feed.post/3n3osddryac2d",
         "cid": "bafyreih2ogvic47ak5y7umd37nx4ayqopnbg5ip3tnyddqjcytyjaoabke"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3q6jxpibe2b",
+    "cid": "bafyreihrufecjf3wuw57pizxl4zt4rzrh4phec6irhe73lsuunnywblh5u",
+    "author": "calmatters.org",
+    "created": "2026-12-03T02:00:31Z",
+    "text": "Viral moments in ICE's California surge capture conflicts between protesters, agents\n\nCalifornia officials are calling for investigations into immigration agents after several incidents showed officers using force against protesters and detainees.",
+    "likes": 24,
+    "reposts": 15,
+    "replies": 3,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3q6jxpibe2b",
+    "comments": [
+      {
+        "author": "davidsicairos.bsky.social",
+        "text": "An investigation is only as good as its ending: publish the findings, name the agents and agencies involved, and say what changes. If force against protesters and detainees is on video, the public record should say what happens next.",
+        "likes": 0,
+        "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3q77jvmn22g",
+        "cid": "bafyreihs7buthbfu6jfh6np4pikmri2j2deasjqdfcxzo4ryiguk36qvra"
+      },
+      {
+        "author": "shelophtro.bsky.social",
+        "text": "ICE agents are fascist collaborators \ud83d\ude4f\ud83c\uddfa\ud83c\uddf8",
+        "likes": 0,
+        "uri": "at://did:plc:jafhyatpqgdeg3m7m4gf4qo6/app.bsky.feed.post/3n3qepldcjc2k",
+        "cid": "bafyreiadry2qf7va7rleya6dpanzj37ka5mmn3pnkskx3ruez2wppvnxwi"
+      },
+      {
+        "author": "chrisnjfl.bsky.social",
+        "text": "Why aren't local police stopping these illegal, violent kidnappings??",
+        "likes": 0,
+        "uri": "at://did:plc:acvw5v5pq6hva57oeqxaqu6f/app.bsky.feed.post/3n3qdmcbuw22r",
+        "cid": "bafyreih2cgdg24c6a5gwvgtq2l7mtbbazjivtgdybikmvemab7mzgnpywi"
       }
     ]
   },
@@ -598,47 +481,12 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3q6jxpibe2b",
-    "cid": "bafyreihrufecjf3wuw57pizxl4zt4rzrh4phec6irhe73lsuunnywblh5u",
-    "author": "calmatters.org",
-    "created": "2026-12-03T02:00:31Z",
-    "text": "Viral moments in ICE's California surge capture conflicts between protesters, agents\n\nCalifornia officials are calling for investigations into immigration agents after several incidents showed officers using force against protesters and detainees.",
-    "likes": 18,
-    "reposts": 11,
-    "replies": 3,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3q6jxpibe2b",
-    "comments": [
-      {
-        "author": "davidsicairos.bsky.social",
-        "text": "An investigation is only as good as its ending: publish the findings, name the agents and agencies involved, and say what changes. If force against protesters and detainees is on video, the public record should say what happens next.",
-        "likes": 0,
-        "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3q77jvmn22g",
-        "cid": "bafyreihs7buthbfu6jfh6np4pikmri2j2deasjqdfcxzo4ryiguk36qvra"
-      },
-      {
-        "author": "shelophtro.bsky.social",
-        "text": "ICE agents are fascist collaborators \ud83d\ude4f\ud83c\uddfa\ud83c\uddf8",
-        "likes": 0,
-        "uri": "at://did:plc:jafhyatpqgdeg3m7m4gf4qo6/app.bsky.feed.post/3n3qepldcjc2k",
-        "cid": "bafyreiadry2qf7va7rleya6dpanzj37ka5mmn3pnkskx3ruez2wppvnxwi"
-      },
-      {
-        "author": "chrisnjfl.bsky.social",
-        "text": "Why aren't local police stopping these illegal, violent kidnappings??",
-        "likes": 0,
-        "uri": "at://did:plc:acvw5v5pq6hva57oeqxaqu6f/app.bsky.feed.post/3n3qdmcbuw22r",
-        "cid": "bafyreih2cgdg24c6a5gwvgtq2l7mtbbazjivtgdybikmvemab7mzgnpywi"
-      }
-    ]
-  },
-  {
-    "source": "followed",
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3pziqniel2z",
     "cid": "bafyreie7cebeqrsrze5icuxlxhfvb5uusxlzcoykge6qcncppn33ckmwle",
     "author": "calmatters.org",
     "created": "2026-12-03T00:30:21Z",
     "text": "With Becerra in the wings, Newsom moves to speed up new AI safety rules\n\nAs public skepticism and fear about AI companies mounts, Newsom says he wants to get the state ready to be tougher on AI regulation",
-    "likes": 15,
+    "likes": 18,
     "reposts": 4,
     "replies": 3,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3pziqniel2z",
@@ -646,7 +494,7 @@
       {
         "author": "wichitawstraw.bsky.social",
         "text": "Much more likely he is trying to put in watered down regulations and then declare mission accomplished.",
-        "likes": 1,
+        "likes": 2,
         "uri": "at://did:plc:4wjpp5n572v5txwpmc44w54c/app.bsky.feed.post/3n3q2w2bzj22m",
         "cid": "bafyreietlnkg2isryodyz6im7e6c3pcp43ojsm4o25qrczlofcn6qjzpcu"
       },
@@ -681,7 +529,7 @@
       {
         "author": "rweingarten.bsky.social",
         "text": "Tell Google to stop forcing AI into classrooms! go.aft.org/googleaipetition",
-        "likes": 19,
+        "likes": 20,
         "uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3oqwdbcic24",
         "cid": "bafyreidgcelp363h7gllu7qvvgysgevtz6iach6pbqrkowzwtxtdzjihqq"
       },
@@ -701,8 +549,8 @@
     "author": "calmatters.org",
     "created": "2026-12-02T02:00:34Z",
     "text": "Opinion | Californians need to disconnect from work after hours. Will lawmakers give them the right?\n\nAs burnout grows, California workers should be protected if they ignore their boss' non-emergency emails, texts and phone calls afterhours.",
-    "likes": 22,
-    "reposts": 4,
+    "likes": 23,
+    "reposts": 5,
     "replies": 2,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3no357o3j2z",
     "comments": [
@@ -729,7 +577,7 @@
     "author": "calmatters.org",
     "created": "2026-12-02T20:00:15Z",
     "text": "California is suing two Berkshire Hathaway subsidiaries, Pilot Travel Centers and Tartan Oil, alleging they manipulated the market and cost Californians hundreds of millions of dollars at the pump. cal.news/4jQUXkx \n\n\ud83d\udcf7 Justin Sullivan",
-    "likes": 15,
+    "likes": 17,
     "reposts": 6,
     "replies": 2,
     "url": "https://bsky.app/profile/calmatters.org/post/3n3pkfqkk5w2z",
@@ -752,28 +600,56 @@
   },
   {
     "source": "search: shared governance",
-    "uri": "at://did:plc:wlds5hbnayq3lxdw42a7gpbk/app.bsky.feed.post/3n3mkgxutkk2l",
-    "cid": "bafyreicki2belz3vd2ukkdidmud3truea7qykvh2y3dyk4pr7tlkmbpxqa",
-    "author": "cantb.bsky.social",
-    "created": "2026-12-01T15:22:57.258Z",
-    "text": "Faculty and academic staff, especially governance and labor groups, need to think about de-growth. I think it is, to some extent, inventible. The academic profession should be proactive in thinking about how to insist on managing it through shared governance. www.insidehighered.com/news/busines...",
-    "likes": 8,
+    "uri": "at://did:plc:e6ambhi4grhbfsmlcpfktnkd/app.bsky.feed.post/3n3pqrtuwy22t",
+    "cid": "bafyreid2i4glri6pwcf32urvaz5ewz7ngyak23ew324tvjaf4a2h24swfm",
+    "author": "andrew.sharpe.scot",
+    "created": "2026-12-02T21:54:23.833Z",
+    "text": "What can Scotland learn from France about local governance reform? The two models turn out closer than they look. I take a look in my latest substack.\n\nThey're always free \ud83d\udc47\n\nyesinpictures.substack.com/p/how-france...",
+    "likes": 15,
     "replies": 2,
-    "url": "https://bsky.app/profile/cantb.bsky.social/post/3n3mkgxutkk2l",
+    "url": "https://bsky.app/profile/andrew.sharpe.scot/post/3n3pqrtuwy22t",
     "comments": [
       {
-        "author": "cantb.bsky.social",
-        "text": "This is how I ended an essay for the Chronicle in May on the future of public research universities. I think the idea applies broadly and that we do ourselves a disservice if we don't work from a place of where things are right now. www.chronicle.com/article/the-...",
-        "likes": 4,
-        "uri": "at://did:plc:wlds5hbnayq3lxdw42a7gpbk/app.bsky.feed.post/3n3mkq5vbuk2l",
-        "cid": "bafyreichc32pezbp2eezvf56qonnamjah27c4tycmx7r4lnrl7cs2grkpy"
+        "author": "felixsylvestris.bsky.social",
+        "text": "For local government to be strong and effective we need majority local public involvement. This begins in educating our citizens of the benefits and advantages of having and using this political power and knowledge\nPublic schools already heavily implement this in their studies....",
+        "likes": 2,
+        "uri": "at://did:plc:vsyg5rpdfvuwsqqqzi3mjjq2/app.bsky.feed.post/3n3rkdwcjnk2e",
+        "cid": "bafyreibhek3uvlonjn73jo3ppvvs44mryl3oire67zqb7fpfogrxrox64y"
       },
       {
-        "author": "jonbecker.bsky.social",
-        "text": "This feels like an emerging theme on Bluesky this morning. Yelling \"No good! Very bad!...\" is not a sufficient policy agenda.",
+        "author": "melissamary2012.bsky.social",
+        "text": "Interesting! It works well in France, we do need more at very local level.",
+        "likes": 1,
+        "uri": "at://did:plc:ebycl43iuwtj35zuckrzwuis/app.bsky.feed.post/3n3pteai4vs26",
+        "cid": "bafyreiefax62xjksqyi6lg7yfgjooiowbd6cfxxbgd4awfny52zfz43guq"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:7tohx5b2cwgddnawmvghryf5/app.bsky.feed.post/3n3rcyc4vys2t",
+    "cid": "bafyreihskilayotyksnzcfjuqf7vjiwbntfrb5qym3sjvgnx7qyv5lqiwm",
+    "author": "drdrtsai.bsky.social",
+    "created": "2026-12-03T12:52:47.192Z",
+    "text": "hahahahahahahaha\njournals.sagepub.com/doi/10.1177/...",
+    "likes": 5,
+    "reposts": 1,
+    "replies": 2,
+    "url": "https://bsky.app/profile/drdrtsai.bsky.social/post/3n3rcyc4vys2t",
+    "comments": [
+      {
+        "author": "drdrtsai.bsky.social",
+        "text": "N=12",
         "likes": 2,
-        "uri": "at://did:plc:363cn3qkdwze3yu73yqybmms/app.bsky.feed.post/3n3mkkkitjsiv",
-        "cid": "bafyreiftmqminlzj2pfrt3zvdnagqljwqtfgsh5obwo7djoeurztwa4lci"
+        "uri": "at://did:plc:7tohx5b2cwgddnawmvghryf5/app.bsky.feed.post/3n3rcza7lo22t",
+        "cid": "bafyreidsk7j4ozrymki4k2qx57zed56gno5dcuqfpz6sjdfgi5qwoao24i"
+      },
+      {
+        "author": "michaeldgreen.phd",
+        "text": "Is the world-class research in the room with us!??",
+        "likes": 1,
+        "uri": "at://did:plc:hvgaskp4s26fokk4o5keywxr/app.bsky.feed.post/3n3rm2bf22k2u",
+        "cid": "bafyreid3ywcghqbsgr3airbpuaivrrgptephl3iyux2v6kcptp6ufqd7k4"
       }
     ]
   }

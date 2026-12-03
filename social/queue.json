@@ -139,20 +139,6 @@
     "kind": "editorial"
   },
   {
-    "id": "card-post-safely",
-    "kind": "site",
-    "not_before": "2026-11-26",
-    "text": "You don't need a work email, or any account, to post a review. A few habits still help protect you; here's how to post safely.\n\n#HigherEd #AcademicSky",
-    "links": [
-      {
-        "text": "how to post safely",
-        "url": "https://ratemyadministrator.github.io/guides/how-to-post-safely/"
-      }
-    ],
-    "image": "social/images/rma-post-safely.png",
-    "alt": "Card: HOW IT WORKS. Rate an administrator without using your work email. No account, no verification email landing in your work inbox. Faculty, staff, students and community members can all post. Footer: ratemyadministrator.github.io, @ratemyadmin.bsky.social"
-  },
-  {
     "id": "card-directory-stat",
     "kind": "site",
     "not_before": "2026-11-27",

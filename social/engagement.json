@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:49",
+  "updated": "2026-12-03T18:03",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2pnt7n4zn22": {
       "type": "post",
@@ -324,6 +324,42 @@
       "quote": 0,
       "replied_to": "arunadsouza.bsky.social"
     },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3rucwvtej2k": {
+      "type": "reply",
+      "to_uri": "at://did:plc:3ukfbpama7fxpr3uqrq3m7z3/app.bsky.feed.post/3n3phu3rpij2p",
+      "text": "Log the hours, then ask who pays for them. If checking and fixing the output lands on someone's evening and nobody counts it, the savings on the slide are just unpaid work.",
+      "at": "2026-12-03T18:02:57.870617Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rucwvtej2k",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "polyarti.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3rucxhsne2f": {
+      "type": "reply",
+      "to_uri": "at://did:plc:7k4vfws3kkxokmrg5co7n2b6/app.bsky.feed.post/3n3mgy562nn2b",
+      "text": "It shows up in small ways first. The decision arrives already made, then faculty get asked for feedback on the rollout. Asking people after the call is made isn't sharing anything.",
+      "at": "2026-12-03T18:02:58.201713Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rucxhsne2f",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "greatmatrix.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3rucxqm3g2a": {
+      "type": "reply",
+      "to_uri": "at://did:plc:363cn3qkdwze3yu73yqybmms/app.bsky.feed.post/3n3mkkkitjsiv",
+      "text": "Agreed that no alone won't carry it. A start: ask to see the numbers before any cut is proposed, and get faculty in the room while there are still options on the table.",
+      "at": "2026-12-03T18:02:58.789680Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rucxqm3g2a",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "jonbecker.bsky.social"
+    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3fod6lpu22o": {
       "type": "quote",
       "to_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3ct2etphb2a",
@@ -359,6 +395,18 @@
       "reply": 0,
       "quote": 0,
       "replied_to": "insidehighered.com"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3rucvlgtc2w": {
+      "type": "quote",
+      "to_uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3pfosjwes2b",
+      "text": "Workload is the part to watch. If a new tool adds checking and fixing, someone should be counting those hours and paying for them.",
+      "at": "2026-12-03T18:02:56.550319Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rucvlgtc2w",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "aaup.org"
     }
   }
 }
