@@ -1,1 +1,610 @@
-{"phranicholas.bsky.social": {"checked": ""}}
+{
+ "phranicholas.bsky.social": {
+  "name": "Some Random Monk",
+  "followers": 40276,
+  "bio": "Educator. Community builder. \u2638\ufe0f monk. Tragically woke. Race traitor. Tends not to reply to DMs.",
+  "checked": "2026-12-03T21:55:26.661240+00:00",
+  "recent": [
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Momento mori",
+    "likes": 2,
+    "reposts": 1,
+    "at": "2026-12-03",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Many thanks @50501voice.bsky.social for inclusion in your latest Defend Democracy48 Starter Pack \ud83d\ude4f\ud83d\ude0a More disappointed than I expected about the \ud83c\uddea\ud83c\uddf8 elections...\ud83d\ude25 bsky.app/profile/did:...",
+    "likes": 2,
+    "reposts": 1,
+    "at": "2026-12-01",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Doing my bit to #OrangeTheWorld though International Day for the Elimination of Violence against Women\u2640\ufe0f takes the campaign deeper #NoExcuse \ud83d\ude4f On this occasion I have dropped a new vlog with 8 comparisons between #Dharma #Buddha and the Ocean. Comes with #guidedmeditation\ud83e\uddd8\nyoutu.be/YS7g_U3f7fA?...",
+    "likes": 11,
+    "reposts": 2,
+    "at": "2026-11-23",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Heartfelt thanks to everyone for being an antidote to my nausea for two years now! \ud83c\udf89 So grateful for the BlueSky community. I appreciate every like, comment, and share. Let's keep connecting! \ud83d\ude0a\n\n#40K #40000Followers #Milestone #ThankYou  #FollowBack #FollowForFollow #Connect  #Followers",
+    "likes": 23,
+    "reposts": 3,
+    "at": "2026-11-22",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Thanks so much to Counter Rotate @jtlesq.bsky.social for inclusion in your latest Starter Pack. If there is a final battle between good and evil, I'm on the side rooting for evil to lose!  \ud83e\udd17 bsky.app/profile/did:...",
+    "likes": 4,
+    "reposts": 1,
+    "at": "2026-11-22",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Thank you @community4rokhanna.bsky.social for inclusion in your latest starter pack \ud83d\ude0a May Dems sort out their differences and step up to the plate soon \ud83e\udee0 bsky.app/profile/did:...",
+    "likes": 6,
+    "reposts": 0,
+    "at": "2026-11-13",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Good night BlueSky. Tomorrow is another day\u2026",
+    "likes": 40,
+    "reposts": 4,
+    "at": "2026-11-08",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Thank you so much for the inclusion in Uriel Shockley's \n@urielshockley.bsky.social most recent list/starter pack - I'll try to grow up and get citizenship in time to vote myself in the next General Election, as they are a little touchy about voting beforehand \ud83d\ude1a bsky.app/profile/did:...",
+    "likes": 5,
+    "reposts": 0,
+    "at": "2026-11-06",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Even for someone at quite a remove from worldly entanglement, I've been thinking for months of talking to someone about symptoms of #depression and all of a sudden, this morning, inexplicably, the mood suddenly lifted. Weird that...\ud83e\udd17",
+    "likes": 37,
+    "reposts": 4,
+    "at": "2026-11-05",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "They even dedicated one to PM.Narendra Modi \ud83e\udee2",
+    "likes": 5,
+    "reposts": 1,
+    "at": "2026-11-04",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Many thanks to @grassroots4tran.bsky.social for including me in the latest Derek Tran Starter Pack \ud83c\udf86\ud83c\udf89 bsky.app/profile/did:...",
+    "likes": 2,
+    "reposts": 0,
+    "at": "2026-11-04",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "kaitlinkallee.bsky.social",
+    "text": "",
+    "likes": 4005,
+    "reposts": 769,
+    "at": "2026-11-03",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #Halloween \ud83c\udf83 for those who celebrate (from somewhere beneath Mount Sumeru)! \ud83d\udc7b",
+    "likes": 15,
+    "reposts": 1,
+    "at": "2026-11-01",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Was sorry \ud83e\udd72 to hear the bad place was throttling publicity for #MeidasTouch new book #WTFAmerica, so I've posted the relevant page of bookfinder.com source page for places less likely to be captured or for those who want to look beyond Amazon www.bookfinder.com/search/?isbn...",
+    "likes": 20,
+    "reposts": 4,
+    "at": "2026-10-24",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "duchessofdis.bsky.social",
+    "text": "",
+    "likes": 1407,
+    "reposts": 207,
+    "at": "2026-10-24",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "A nice infographic of the progression of 'self-sacrifice' in Buddhism that came out of the A.I. in the wrong aspect ratio but was too nice to waste...\ud83e\udd17 #buddhism #generosity",
+    "likes": 6,
+    "reposts": 1,
+    "at": "2026-10-24",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #GlobalDignityDay inspiring youth better to understand their self-worth \ud83d\ude4f On this occasion I have dropped a new vlog on ambivalent attitudes to #hope in #Buddhism with #guidedmeditation\ud83e\uddd8\u200d\u2642\ufe0fespecially in the face of #climatecrisis #palliativecare and #politicalpersecution  youtu.be/J-WokX6XYgI?",
+    "likes": 10,
+    "reposts": 0,
+    "at": "2026-10-21",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Golden hour at yesterday's #LongBeach #SoCal 25th Annual interreligious pet blessing with 350 creatures, 220 people and 10 religions with thanks to community organizers Justin Rudd and #LBC female title holders #Buddhist #compassion www.facebook.com/media/set/?v...",
+    "likes": 14,
+    "reposts": 1,
+    "at": "2026-10-20",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Fixed the original meme to avoid passive inaction. Importantly, don\u2019t stop trying \ud83d\ude09",
+    "likes": 27,
+    "reposts": 6,
+    "at": "2026-10-16",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Grateful and flattered to be included in @ctrlaltresist.com new \"The $20M propaganda receipt\" starter pack go.bsky.app/AhtpGKm",
+    "likes": 6,
+    "reposts": 1,
+    "at": "2026-10-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "quiltersblock.bsky.social",
+    "text": "",
+    "likes": 7438,
+    "reposts": 3639,
+    "at": "2026-10-05",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Honored to be included in Elly Space's Fourth Starter Pack. Thank you  @ellyspace.bsky.social \ud83c\udf83 go.bsky.app/MBT5VrX",
+    "likes": 5,
+    "reposts": 0,
+    "at": "2026-10-04",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Flattered and excited to be included in Don's 79th Weekly Starter Pack \ud83d\ude0a Thank you @donshifs.bsky.social \ud83c\udf89 go.bsky.app/8B65QT8",
+    "likes": 8,
+    "reposts": 1,
+    "at": "2026-10-03",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Honored to be included in the latest Stoic starter pack from @wctayloe.bsky.social although I will attempt 'cheery and uplifting' given the chance and prevailing vibe...\ud83d\ude09 go.bsky.app/NDCPB7y",
+    "likes": 12,
+    "reposts": 1,
+    "at": "2026-09-24",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "rns.org",
+    "text": "(RNS) \u2014\u00a0The practice of sitting in silence, paying attention to the breath and focusing on the present moment has become pervasive across all the Jewish religious movements.",
+    "likes": 20,
+    "reposts": 8,
+    "at": "2026-09-20",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Shana Tova! Wishing all celebrating a sweet, healthy, and joyous New Year ahead. \ud83c\udf4e\ud83c\udf6f For Buddhists interested in the Jewish New Year, Emily Stern offers a powerful parallel through a mindfulness-Inspired #RoshHashanah Seder ritualwell.org/ritual/buddh...",
+    "likes": 20,
+    "reposts": 3,
+    "at": "2026-09-13",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Joined Hundreds of Buddhist monks at University of the West #losangeles celebrating 50 years of Dhamma service  by Venerables Piyananda and Seelawimala #SoCal \u2638\ufe0f",
+    "likes": 19,
+    "reposts": 3,
+    "at": "2026-09-07",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "jazzrat2000.bsky.social",
+    "text": "",
+    "likes": 84,
+    "reposts": 64,
+    "at": "2026-09-03",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Sorry for the rather fanciful AI picture that reimagines hungry ghosts [preta] as floating fish with long tongues \u2638\ufe0fNonetheless my latest livestream examines various events connected with the #Sturgeon #fullmoon -this one being #UllambanaFestival Enjoy! #SturgeonMoon youtu.be/gXJz_7_9-9E?...",
+    "likes": 11,
+    "reposts": 2,
+    "at": "2026-08-29",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy National Park Service #NPSFoundersDay \ud83c\udfde\ufe0f In other news I have uploaded the #IBAA Dharma Study Circle panel lectures from credentialed \u2638\ufe0fteachers (interspersed with #Buddhist chanting in various ancient languages) from 3 denominations held at #Azusa #SoCal on August 22 youtu.be/36o3luhOqes?...",
+    "likes": 11,
+    "reposts": 1,
+    "at": "2026-08-26",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Brooke Schedneck of Rhodes College repatriates some of her Thai Buddhist research to the U.S.",
+    "likes": 12,
+    "reposts": 2,
+    "at": "2026-08-25",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "For #SoCal #Buddhists the rare free chance to hear teachings from credentialed speakers from 3 different \u2638\ufe0f 'y\u0101nas' @Main Chapel DMCCA, 865 E Monrovia Pl, #Azusa CA 91702 between 3.00 and 5.00pm on Saturday August 22nd 2026. I'll be the moderator \ud83d\ude09 www.eventbrite.com/e/ibaa-month...",
+    "likes": 9,
+    "reposts": 2,
+    "at": "2026-08-18",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Thanks Charles Rock @charlesrock.bsky.social for inclusion in your latest eclectic #StarterPack! \ud83d\udc9a go.bsky.app/REaZYNq",
+    "likes": 4,
+    "reposts": 1,
+    "at": "2026-08-13",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy start of #ObonFestival for those who celebrate! Please enjoy my latest #vlog that summarizes the #Abhidhamma succinctly and incorporates a\ud83e\uddd8\u200d\u2642\ufe0f #30minutemeditation #buddhist #dharmatalk #tipitaka #buddha #abhidharma #wellbeing #buddhistpsychology #dhammakaya #relaxation youtu.be/95BXgYq5EfU?...",
+    "likes": 3,
+    "reposts": 1,
+    "at": "2026-08-13",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #InternationalYouthDay May the #UN and #YouthPower have a bright future! Please enjoy my latest #meditation track which helps meditators to unlock their inner space \ud83d\ude0c to allow the mind to go deeper\ud83e\uddd8\u200d\u2642\ufe0f #wellbeing #guidedmeditation #30minutemeditation #lovingkindness youtu.be/RlXPjx5qFFg?...",
+    "likes": 7,
+    "reposts": 3,
+    "at": "2026-08-12",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #PresidentialJokeDay \ud83d\ude35\u200d\ud83d\udcab Don't get me started! On a less serious note, please enjoy my latest #meditation track which helps meditators settle their mind toward \ud83d\ude0c inner silence at the center\ud83e\uddd8\u200d\u2642\ufe0f #wellbeing #guidedmeditation #30minutemeditation #relaxation #dhammakaya youtu.be/4lcHxCHEdqk?...",
+    "likes": 11,
+    "reposts": 1,
+    "at": "2026-08-11",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "In the spirit of #InternationalVloggingDay please enjoy the upload of my latest #meditation track which helps meditators find their cozy, soft spot \ud83d\ude0cby letting the mind rest naturally in lightness at the center\ud83e\uddd8\u200d\u2642\ufe0f #wellbeing #guidedmeditation #30minutemeditation #relaxation youtu.be/W7OPYCe-8sA?...",
+    "likes": 6,
+    "reposts": 3,
+    "at": "2026-08-10",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #NationalWellnessMonth! My latest #meditation track offers a sparse and loosely-structured style of guidance. It helps meditators find seamless continuity between the inner and outer worlds, engaging with #kindness from within\ud83e\uddd8\u200d\u2642\ufe0f #wellbeing #guidedmeditation #dhammakaya youtu.be/WykxoaEpTvE?.",
+    "likes": 10,
+    "reposts": 3,
+    "at": "2026-08-09",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "PreChristian Buddhism in Europe\u2026suggested reading for the KS3 kids",
+    "likes": 25,
+    "reposts": 8,
+    "at": "2026-08-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #HappinessHappens month \ud83d\ude00 Sharing a #meditation I led for the Grounds Dedication Ceremony before an audience of 200 at the open-air Grounds Dedication of the new #Dhammakaya Meditation Hall \ud83e\uddd8\u200d\u2642\ufe0f at #Azusa #SoCal on 2 August 2026. Pictured scattering jewels with brethen!  youtu.be/NAJBoDG5D2U?.",
+    "likes": 16,
+    "reposts": 6,
+    "at": "2026-08-04",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Fun fact for #Buddhists: Abhijeet Dipke,  leader of the successful Cockroach \ud83e\udeb3 Janta protests apparently drew inspiration from B.R. Ambedkhar's (1891-1956) biography and caste struggle www.dw.com/en/india-new...",
+    "likes": 11,
+    "reposts": 0,
+    "at": "2026-07-28",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Thanks Donald @watchingevil.bsky.social for the inclusion! \ud83d\udc9a\n go.bsky.app/4oeLb8T",
+    "likes": 10,
+    "reposts": 6,
+    "at": "2026-07-28",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "#SoCal lifestyle \ud83e\uddd8\u200d\u2642\ufe0fBoon News clip featuring Long Beach Outdoor Candlelight Meditation on July, 18 2026 with 70 participants. #Meditation #InnerPeace #BeachMeditation #Mindfulness #PeacePointMeditation #LongBeach #BelmontBeach #StressRelief #MentalWellness #PeaceForTheWorld\nyoutu.be/pdWeqsLQiSE?...",
+    "likes": 12,
+    "reposts": 4,
+    "at": "2026-07-22",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy National #BeSomeoneDay an invitation to take ten seconds to make a (positive) difference in a child's life \ud83e\uddd8\u200d\u2642\ufe0f I'm dropping an unreleased scriptural teaching with #meditation summarizing #Buddhist monastic training principles #Buddhism #dharmatalk #dhammakaya #tipitaka \u2638\ufe0f youtu.be/91ASs9FOu-s",
+    "likes": 10,
+    "reposts": 2,
+    "at": "2026-07-21",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Can\u2019t find the scriptural reference for that one\u2026anyone? \ud83e\udd37\u200d\u2640\ufe0f",
+    "likes": 19,
+    "reposts": 1,
+    "at": "2026-07-16",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Apart from meditation \ud83e\uddd8\u200d\u2640\ufe0f  perhaps...",
+    "likes": 41,
+    "reposts": 12,
+    "at": "2026-07-16",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "archaeohawke.bsky.social",
+    "text": "This head of the #Buddha was created over 1,500 years ago, in Gandhara, a region centred in parts of ancient India, primarily located in what is now northwestern Pakistan, and eastern Afghanistan.\n \nHead of the Buddha, Gandhara (Asia), 4th \u2013 5th century (301 \u2013 500 CE). See Alt. \ud83d\udc40",
+    "likes": 184,
+    "reposts": 46,
+    "at": "2026-07-11",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #NationalWorkaholicsDay for those who celebrate (guilty here)! I'm belatedly dropping June 30th's #StrawberryMoon and other #FullMoon -related phenomena with #meditationQA in front of a live #SoCal audience #solstice #wellbeing #SpiritualQuestions #MeditationQuestions youtu.be/1dsHuCsXGmU?...",
+    "likes": 16,
+    "reposts": 3,
+    "at": "2026-07-06",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Well, Happy #4thOfJuly for those who celebrate. Personally not a fan of fireworks \ud83c\udf89or flag-waving \ud83d\udea9... however, I did drop a Spanish version of my 'refuge in times of uncertainty' #meditation for those who might require #solace #wellbeing #InnerPeace or all of the above \ud83e\uddd8\u200d\u2642\ufe0f youtu.be/OkQ1EuSpBp4?...",
+    "likes": 12,
+    "reposts": 2,
+    "at": "2026-07-05",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Before June ends, Happy #ImmigrantHeritageMonth! - celebrating the resourcefulness, vibrant cultures, and rich histories immigrant families bring to our communities.",
+    "likes": 30,
+    "reposts": 6,
+    "at": "2026-06-30",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy Summer #Solstice to those who celebrate. Happy #FathersDay to all the father-figures in your life!",
+    "likes": 31,
+    "reposts": 8,
+    "at": "2026-06-21",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "The famous \"Take My Hand\" mural honoring abolitionist Harriet Tubman @ her Museum & Education Center in Cambridge, MD. Happy Juneteenth everyone!",
+    "likes": 98,
+    "reposts": 26,
+    "at": "2026-06-19",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "klingley.bsky.social",
+    "text": "Not sure this is a MBOTD because the donors are unknown, but let's give them credit nonetheless for sponsoring one of the most beautiful sculptures of (I'm guessing) the 530s. I'm writing about it because the Buddha, carved nearly in the round, is accompanied by two bodhisattvas in intaglio:",
+    "likes": 84,
+    "reposts": 18,
+    "at": "2026-06-18",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Joined the Nordic Conference on Religious Education from 8-11 June 2026 in #Helsinki \ud83c\uddeb\ud83c\uddee 120 delegates here seen resting from paper presentations on #superdiversity and #existential #resilience by visiting the National #OrthodoxChistian \u2626\ufe0f Cathedral #NCRE #AcademicSky",
+    "likes": 15,
+    "reposts": 1,
+    "at": "2026-06-11",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "npr.org",
+    "text": "The National Museum of Korea is home to the Room of Quiet Contemplation, which features two of South Korea's most treasured artworks: gilt-bronze bodhisattva statues from the 6th and 7th centuries. n.pr/4eeEGBZ",
+    "likes": 139,
+    "reposts": 19,
+    "at": "2026-06-11",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Something you don't see every day...",
+    "likes": 69,
+    "reposts": 8,
+    "at": "2026-06-03",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Thank you to Prof. Neal Golub for 'understanding the assignment' while presenting the connection between #meditation and #worldpeace at a public talk recently on Vesak Day 2026 at #Azusa #SoCal before an audience of 460 including more than 100 monks and nuns #wellbeing youtu.be/8068DlXdGvE?...",
+    "likes": 41,
+    "reposts": 4,
+    "at": "2026-06-01",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy Vesak Day for Buddhist celebrants around the world \ud83d\ude0aOur temple had a good turnout of 460 for an outdoor ceremony last night from which I share the #meditation segment #vesak2026 #wesak  #buddhism #unitednations #vesak #guidedmeditation #10minutemeditation  youtu.be/2fCsxn1HzYY?...",
+    "likes": 26,
+    "reposts": 5,
+    "at": "2026-06-01",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Happy #Fakesgiving for those who celebrate\ud83e\uddd8\u200d\u2642\ufe0fJust dropped a sparse & gentle #SarahBlondinStyle version of #guidedmeditation to help reconnect with our 'immovable center' as an #innerrefuge in times of uncertainty\ud83d\ude0a #wellbeing #lovingkindness #deeprelaxation #emotionalhealing youtu.be/aD7hov_IiDo?...",
+    "likes": 20,
+    "reposts": 5,
+    "at": "2026-05-30",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Unless you can't sleep, in which case meditate before going to bed... #wellbeing #insomnia",
+    "likes": 31,
+    "reposts": 5,
+    "at": "2026-05-30",
+    "has_link": false,
+    "has_image": true
+   }
+  ]
+ }
+}
