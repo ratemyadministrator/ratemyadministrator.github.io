@@ -1,5 +1,30 @@
 [
   {
+    "id": "news-aaup-ai-report",
+    "kind": "news",
+    "not_before": "2026-12-03",
+    "text": "A new AAUP committee report warns that rushed, top-down AI rollouts are adding to faculty workloads and undercutting academic freedom and shared governance.\n\nWho on your campus was asked before the tool arrived?\n\nAAUP's announcement #AcademicSky",
+    "links": [
+      {
+        "text": "AAUP's announcement",
+        "url": "https://bsky.app/profile/aaup.org/post/3n3pfosjwes2b"
+      }
+    ]
+  },
+  {
+    "id": "solidarity-cfa-strike-date",
+    "kind": "solidarity",
+    "priority": true,
+    "not_before": "2026-12-03",
+    "text": "CFA says its Board of Directors voted unanimously to hold an indefinite strike across the CSU starting February 1, 2027.\n\nWe stand with CSU faculty, librarians, counselors and coaches.\n\n#FacultyUnion #HigherEd",
+    "links": [
+      {
+        "text": "CFA says",
+        "url": "https://bsky.app/profile/cfaunited.bsky.social/post/3n3qfa4j5kc2x"
+      }
+    ]
+  },
+  {
     "id": "ed-noticeless",
     "not_before": "2026-11-27",
     "text": "A class you've built and taught for years, reassigned with no notice and no explanation.\n\nAdministrators call it \"scheduling flexibility.\" Faculty call it a message.\n\nNotice and reasons cost nothing. Their absence tells you everything.\n\nhttps://ratemyadministrator.github.io/\n\n#AcademicSky #Adjunct",
