@@ -576,7 +576,7 @@ def study_big_followers(s, new_handles):
 
 
 GAP_HOURS = 1.5  # GitHub often starts scheduled runs 30-100 minutes late; a short gap keeps both daily slots posting
-KIND_CAPS = {"solidarity": 3}  # at most one post of this kind per N days (unless "priority": true)
+KIND_CAPS = {"solidarity": 7, "site": 2}  # at most one post of this kind per N days (unless "priority": true)
 
 
 def pick_order(due, history, now):

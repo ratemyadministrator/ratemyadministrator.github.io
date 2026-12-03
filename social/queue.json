@@ -13,10 +13,10 @@
  },
  {
   "id": "solidarity-cfa-strike-date",
-  "kind": "solidarity",
+  "kind": "news",
   "priority": true,
   "not_before": "2026-12-03",
-  "text": "CFA says its Board of Directors voted unanimously to hold an indefinite strike across the CSU starting February 1, 2027.\n\nWe stand with CSU faculty, librarians, counselors and coaches.\n\n#FacultyUnion #HigherEd",
+  "text": "CSU faculty strike set: CFA says its Board of Directors voted unanimously to call an indefinite strike across the CSU starting February 1, 2027.\n\nFaculty, librarians, counselors and coaches would walk out unless a deal is reached first.\n\n#HigherEd #CSU",
   "links": [
    {
     "text": "CFA says",
@@ -105,20 +105,8 @@
  {
   "id": "union-contract",
   "not_before": "2026-12-11",
-  "text": "Every protection faculty rely on, from workload limits to paid extra duties to due process before discipline, exists because someone bargained for it.\n\nYour contract is your union's work. Read it. Know it. Use it.\n\nhttps://ratemyadministrator.github.io/\n\n#FacultyUnion #HigherEd",
-  "kind": "solidarity"
- },
- {
-  "id": "union-join",
-  "not_before": "2026-12-13",
-  "text": "If you're faculty or staff and not in your union, this is your sign.\n\nAdministrators negotiate as a team. Workers who stand alone negotiate alone.\n\nGo to a meeting. Ask a question. Bring a coworker.\n\nhttps://ratemyadministrator.github.io/\n\n#FacultyUnion #HigherEd",
-  "kind": "solidarity"
- },
- {
-  "id": "union-thanks",
-  "not_before": "2026-12-15",
-  "text": "To the union reps who answer the late-night texts, sit in on the disciplinary meetings, and file the grievances nobody else will:\n\nThank you. Colleges run on faculty and staff. Faculty and staff are protected by people like you.\n\nhttps://ratemyadministrator.github.io/\n\n#FacultyUnion #AcademicSky",
-  "kind": "solidarity"
+  "text": "Every protection faculty rely on, from workload limits to paid extra duties to due process before discipline, exists because someone bargained for it.\n\nRead your contract. Know what it says about workload, extra duties and discipline before you need it.\n\n#FacultyUnion #HigherEd",
+  "kind": "know-your-rights"
  },
  {
   "id": "ed-neverfaculty",
@@ -178,5 +166,41 @@
   "text": "Today is #HumanRightsDay. Article 23 of the Universal Declaration of Human Rights: everyone has the right to just and favourable conditions of work, and equal pay for equal work.\n\nThat includes faculty and staff handed \"just one more\" unpaid task. Dignity at work is a human right. #AcademicSky",
   "image": "social/images/human-rights-day-article23.jpg",
   "alt": "Graphic for Human Rights Day, December 10. Headline: Article 23. Quotes from the Universal Declaration of Human Rights, 1948: Everyone has the right to work, to free choice of employment, to just and favourable conditions of work. Everyone, without any discrimination, has the right to equal pay for equal work. Footer: Dignity at work includes the people who keep colleges running."
+ },
+ {
+  "id": "site-two-way-1",
+  "kind": "site",
+  "not_before": "2026-12-04",
+  "text": "Students have rated professors online for more than 25 years. Faculty get evaluated, observed and reviewed all the time.\n\nThe deans and VPs who supervise them? Rarely rated by anyone below them. That gap is why Rate My Administrator exists.",
+  "links": [
+   {
+    "text": "Rate My Administrator",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "site-two-way-2",
+  "kind": "site",
+  "not_before": "2026-12-07",
+  "text": "Accountability in higher ed mostly flows one way: down.\n\nFaculty get student evals, peer observations and tenure review. Administrators mostly answer to the person above them.\n\nFeedback should run both ways. Now it can, anonymously.",
+  "links": [
+   {
+    "text": "Now it can",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "site-two-way-3",
+  "kind": "site",
+  "not_before": "2026-12-11",
+  "text": "If your students can rate you, you should be able to rate your dean.\n\nSame idea, pointed up the ladder: anonymous, no account, and focused on conduct, like respect, workload, shared governance and following the contract.",
+  "links": [
+   {
+    "text": "rate your dean",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
  }
 ]
