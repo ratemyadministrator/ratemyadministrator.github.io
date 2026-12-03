@@ -313,5 +313,18 @@
     "kind": "editorial",
     "posted_at": "2026-12-03T21:52:51.816504Z",
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3sb5zohwh2s"
+  },
+  {
+    "id": "news-miami-eval-committee",
+    "kind": "news",
+    "text": "In 2023, Miami University's board suspended the faculty committee that evaluated its deans and provost, citing union bargaining. Faculty voted 473 to 79 to bring it back.\n\nIf evaluating administrators needs the board's permission, it isn't really accountability. #HigherEd",
+    "links": [
+      {
+        "text": "suspended the faculty committee",
+        "url": "https://www.miamistudent.net/article/2023/11/board-of-trustees-suspends-the-all-university-faculty-committee-for-evaluation-of-administration"
+      }
+    ],
+    "posted_at": "2026-12-03T22:26:19.681480Z",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3sczumfeu2f"
   }
 ]
