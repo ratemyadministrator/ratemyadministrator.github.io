@@ -195,7 +195,9 @@ def page(title, desc, path, body, jsonld=None, intro=True):
 <link rel="canonical" href="{SITE}{path}"><meta name="theme-color" content="#0b1326">
 <link rel="icon" href="/icons/favicon-32.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}/icons/icon-512.png">
+<meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}/media/share-card.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image"><meta name="robots" content="max-image-preview:large">
 <style>{CSS}</style>{ld}</head><body>
 <header><a href="/">RATE MY<b>ADMINISTRATOR</b></a></header><main>
 {INTRO if intro else ""}{body}
