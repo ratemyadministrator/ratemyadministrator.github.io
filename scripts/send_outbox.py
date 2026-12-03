@@ -8,7 +8,7 @@ Needs secrets SUPABASE_URL, SUPABASE_SECRET_KEY (service key; the table has no p
 GMAIL_APP_PASSWORD. Run by .github/workflows/send-outbox.yml. Prints counts only, never addresses,
 because Actions logs on a public repository are public.
 """
-import datetime, email.utils, json, os, re, smtplib, sys, urllib.parse, urllib.request
+import datetime, email, email.header, email.utils, imaplib, json, os, re, smtplib, sys, urllib.error, urllib.parse, urllib.request
 from email.message import EmailMessage
 
 ACCOUNT = "ratemyadministrators@gmail.com"
@@ -35,6 +35,33 @@ def plain(html):
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
+def broken_links(html):
+    """Our own site links must resolve before an email goes out."""
+    bad = []
+    for url in set(re.findall(r'https://ratemyadministrator\.github\.io[^"\'<>\s]*', html)):
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=20).close()
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                bad.append(url)
+        except Exception:
+            pass
+    return bad
+
+
+def find_original(imap, to_addr):
+    """For in_reply_to='lookup': our first email to this address in Sent -> (Message-ID, subject)."""
+    imap.select('"[Gmail]/Sent Mail"', readonly=True)
+    _, data = imap.search(None, "TO", f'"{to_addr}"')
+    for num in (data[0].split() if data and data[0] else []):
+        _, msg = imap.fetch(num, "(BODY.PEEK[HEADER.FIELDS (MESSAGE-ID SUBJECT TO)])")
+        h = email.message_from_bytes(msg[0][1])
+        subj = str(email.header.make_header(email.header.decode_header(h.get("Subject", ""))))
+        if h.get("Message-ID") and "daily report" not in subj.lower():
+            return h["Message-ID"].strip(), subj
+    return None, None
+
+
 def main():
     pw = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "")
     if not pw:
@@ -47,9 +74,28 @@ def main():
         print("Outbox empty.")
         return
     sent = failed = 0
+    imap = None
+    if any(r.get("in_reply_to") == "lookup" for r in rows):
+        imap = imaplib.IMAP4_SSL("imap.gmail.com")
+        imap.login(ACCOUNT, pw)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
         smtp.login(ACCOUNT, pw)
         for r in rows:
+            bad = broken_links(r["html"])
+            if bad:
+                rest("PATCH", f"email_outbox?id=eq.{r['id']}", {"attempts": 3, "error": "broken link: " + ", ".join(bad)[:400]})
+                failed += 1
+                continue
+            if r.get("in_reply_to") == "lookup":
+                mid0, subj0 = find_original(imap, r["to_email"])
+                if not mid0:
+                    rest("PATCH", f"email_outbox?id=eq.{r['id']}", {"attempts": 3, "error": "original email not found in Sent"})
+                    failed += 1
+                    continue
+                r["in_reply_to"] = mid0
+                if not r["subject"] or r["subject"] in ("Re:", "Re: (original)"):
+                    r["subject"] = subj0 if subj0.lower().startswith("re:") else "Re: " + subj0
+                rest("PATCH", f"email_outbox?id=eq.{r['id']}", {"in_reply_to": mid0, "subject": r["subject"]})
             msg = EmailMessage()
             msg["From"], msg["To"], msg["Subject"] = FROM, r["to_email"], r["subject"]
             msg["Date"] = email.utils.formatdate(localtime=False)
@@ -68,6 +114,8 @@ def main():
             except Exception as e:
                 rest("PATCH", f"email_outbox?id=eq.{r['id']}", {"attempts": r["attempts"] + 1, "error": str(e)[:500]})
                 failed += 1
+    if imap:
+        imap.logout()
     print(f"sent {sent}, failed {failed}")
     if failed and not sent:
         sys.exit(1)
