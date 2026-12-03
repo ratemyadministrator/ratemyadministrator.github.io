@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:54",
+  "updated": "2026-12-03T16:49",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2pnt7n4zn22": {
       "type": "post",
@@ -155,7 +155,7 @@
       "like": 0,
       "repost": 0,
       "reply": 0,
-      "quote": 1
+      "quote": 0
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3k7wlykdi2j": {
       "type": "post",
@@ -310,8 +310,7 @@
       "like": 1,
       "repost": 0,
       "reply": 0,
-      "quote": 0,
-      "replied_to": "noisyastronomer.com"
+      "quote": 0
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3mt73e4e62s": {
       "type": "reply",
