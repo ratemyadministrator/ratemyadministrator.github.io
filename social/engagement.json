@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:25",
+  "updated": "2026-12-04T02:04",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2pnt7n4zn22": {
       "type": "post",
@@ -248,6 +248,18 @@
       "text": "A class you've built and taught for years, reassigned with no notice and no explanation.\n\nAdministrators call it \"scheduling flexibility.\" Faculty call it a message.\n\nNotice and reasons cost nothing. ",
       "at": "2026-12-03T21:52:51.816504Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3sb5zohwh2s",
+      "like": 1,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3sczumfeu2f": {
+      "type": "post",
+      "id": "news-miami-eval-committee",
+      "kind": "news",
+      "text": "In 2023, Miami University's board suspended the faculty committee that evaluated its deans and provost, citing union bargaining. Faculty voted 473 to 79 to bring it back.\n\nIf evaluating administrators",
+      "at": "2026-12-03T22:26:19.681480Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3sczumfeu2f",
       "like": 0,
       "repost": 0,
       "reply": 0,

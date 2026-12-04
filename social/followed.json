@@ -117,7 +117,7 @@
   {
     "handle": "rweingarten.bsky.social",
     "at": "2026-11-19T03:38:56.011740+00:00",
-    "result": "followed"
+    "result": "unfollowed"
   },
   {
     "handle": "apscuf.org",
@@ -332,7 +332,7 @@
   {
     "handle": "moreperfectunion.bsky.social",
     "at": "2026-12-03T22:25:31.333688+00:00",
-    "result": "followed"
+    "result": "unfollowed"
   },
   {
     "handle": "polyarti.bsky.social",
@@ -372,6 +372,81 @@
   {
     "handle": "thrasherxy.bsky.social",
     "at": "2026-12-03T22:25:35.025385+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "thefire.org",
+    "at": "2026-12-04T02:03:50.353070+00:00",
+    "result": "skipped: HTTP Error 400: Bad Request"
+  },
+  {
+    "handle": "heterodoxacademy.org",
+    "at": "2026-12-04T02:03:50.651077+00:00",
+    "result": "skipped: HTTP Error 400: Bad Request"
+  },
+  {
+    "handle": "reason.com",
+    "at": "2026-12-04T02:03:51.234828+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "cato.org",
+    "at": "2026-12-04T02:03:51.622257+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "aei.org",
+    "at": "2026-12-04T02:03:52.026414+00:00",
+    "result": "skipped: HTTP Error 400: Bad Request"
+  },
+  {
+    "handle": "educationnext.org",
+    "at": "2026-12-04T02:03:53.964051+00:00",
+    "result": "skipped: HTTP Error 400: Bad Request"
+  },
+  {
+    "handle": "brookings.edu",
+    "at": "2026-12-04T02:03:55.180815+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "apnews.com",
+    "at": "2026-12-04T02:03:55.495071+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "the74million.org",
+    "at": "2026-12-04T02:03:55.751757+00:00",
+    "result": "skipped: HTTP Error 400: Bad Request"
+  },
+  {
+    "handle": "hechingerreport.org",
+    "at": "2026-12-04T02:03:56.603989+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "jillbarshay.bsky.social",
+    "at": "2026-12-04T02:03:56.864893+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "edsource.org",
+    "at": "2026-12-04T02:03:57.101733+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "highereddive.com",
+    "at": "2026-12-04T02:03:57.402987+00:00",
+    "result": "skipped: HTTP Error 400: Bad Request"
+  },
+  {
+    "handle": "robertkelchen.com",
+    "at": "2026-12-04T02:03:57.896691+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "washingtonmonthly.com",
+    "at": "2026-12-04T02:03:58.151153+00:00",
     "result": "followed"
   }
 ]
