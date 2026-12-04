@@ -13,6 +13,10 @@ on:
         description: "Only refresh follower/engagement stats (no posting, following or reposting)"
         type: boolean
         default: false
+      no_post:
+        description: "Run follows, unfollows, reposts and replies but publish no post"
+        type: boolean
+        default: false
       search:
         description: "Research only: search Bluesky posts for these queries (separate with |) and save to social/search_results.json"
         type: string
@@ -41,7 +45,7 @@ jobs:
           STATS_ONLY: ${{ inputs.stats_only }}
           POST_ID: ${{ inputs.post_id }}
           SEARCH: ${{ inputs.search }}
-          NO_POST: ${{ github.event.schedule == '47 2 * * *' }}
+          NO_POST: ${{ github.event.schedule == '47 2 * * *' || inputs.no_post == true }}
         run: python3 scripts/bsky_post.py
       - name: Save queue changes
         run: |
