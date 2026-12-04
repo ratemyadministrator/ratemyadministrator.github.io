@@ -285,7 +285,8 @@ def gather_candidates(s):
 CONVERSATIONS = "social/conversations.json"
 SEARCH_TERMS = ["adjunct faculty", "faculty union", "shared governance", "faculty senate", "college administrators",
                 "college classified staff", "unpaid committee work", "#AcademicSky faculty", "#HigherEd faculty",
-                "#Adjunct", "#FacultyUnion", "college dean", "university provost"]
+                "#Adjunct", "#FacultyUnion", "college dean", "university provost",
+                "administrative bloat", "administrator pay", "academic freedom", "professor fired"]
 MIN_COMMENTS = 2  # only join conversations that already have at least this many comments (Andy, 2026-11-28)
 
 
