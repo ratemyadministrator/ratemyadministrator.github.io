@@ -119,5 +119,38 @@
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3rucxqm3g2a",
     "at": "2026-12-03T18:02:58.789680Z",
     "result": "replied"
+  },
+  {
+    "to_uri": "at://did:plc:3ukfbpama7fxpr3uqrq3m7z3/app.bsky.feed.post/3n3ry2sne7r2d",
+    "to_cid": "bafyreifxovjybow5u2chjjtnnvlfebqo7xajm3rt3i3ycbsrma3tjvkxpa",
+    "root_uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3pfosjwes2b",
+    "root_cid": "bafyreifbji7ffasymbu6u2s35ykiepesqsgxqxhp43732omd75xtyhande",
+    "text": "Right. And put a name in that blank, not just a pot of money. \"Support staff will help\" usually turns into whoever is still around after five.",
+    "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3ubppsx2h2k",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3ubppsx2h2k",
+    "at": "2026-12-04T17:08:04.925760Z",
+    "result": "replied"
+  },
+  {
+    "to_uri": "at://did:plc:swpm6xlcgo5tbzlzs4vuzdbl/app.bsky.feed.post/3n3pugxhlfc2t",
+    "to_cid": "bafyreid42rfci3vzkqbx5gutbn56am6mv6u3qscyvrod4qkuea6qbyjzyi",
+    "root_uri": "at://did:plc:swpm6xlcgo5tbzlzs4vuzdbl/app.bsky.feed.post/3n3pugxhlfc2t",
+    "root_cid": "bafyreid42rfci3vzkqbx5gutbn56am6mv6u3qscyvrod4qkuea6qbyjzyi",
+    "text": "The unionizing question above is a fair one. Every interim in that chain usually means someone further down doing two jobs, and the second one rarely comes with a pay line.",
+    "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3ubppxol72a",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3ubppxol72a",
+    "at": "2026-12-04T17:08:05.076706Z",
+    "result": "replied"
+  },
+  {
+    "to_uri": "at://did:plc:na6se7tx2h3dilvz5tkwtqcq/app.bsky.feed.post/3n3pb4pi3ll2g",
+    "to_cid": "bafyreigaldk7pzcjb2nknh5ec5lrnfaocz5fkzfjw7fvz7vdikgjf3eoay",
+    "root_uri": "at://did:plc:twqucin7jqhlteuk37lqltr7/app.bsky.feed.post/3n3pazbmlik2t",
+    "root_cid": "bafyreiayqbrspkyv5ohhg3juj6z6ht22lnk56xl3zz67up266kzg7edmeu",
+    "text": "Well-being is where it lands first at work. A new tool shows up, the checking and fixing gets added to somebody's day, and nobody asks whose hours that comes out of.",
+    "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3ubpq42z32g",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3ubpq42z32g",
+    "at": "2026-12-04T17:08:05.230957Z",
+    "result": "replied"
   }
 ]

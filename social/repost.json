@@ -1,15 +1,1 @@
-[
- {
-  "uri": "at://did:plc:oriii4dh5lfqdgv55cneznkc/app.bsky.feed.post/3n3rwvuz7pk2w",
-  "cid": "bafyreihihnwroarw4flxrhnzmzuuswy6wivfyxyz767en7dqpsv4zqurhe",
-  "author": "ucaft.bsky.social",
-  "url": "https://bsky.app/profile/ucaft.bsky.social/post/3n3rwvuz7pk2w"
- },
- {
-  "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3rzfr4qn223",
-  "cid": "bafyreic3usxe3uxpfxznoj6rh3d2h3pfiimm77t7bqpwkx5rpbogxchsta",
-  "author": "insidehighered.com",
-  "url": "https://bsky.app/profile/insidehighered.com/post/3n3rzfr4qn223",
-  "text": "When workload is unmanageable, people reach for shortcuts. A policy about the tool doesn't fix the workload."
- }
-]
+[]

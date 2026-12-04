@@ -45,7 +45,7 @@
     "at": "2026-12-03T19:10:00.078Z",
     "root_uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3pfosjwes2b",
     "root_cid": "bafyreifbji7ffasymbu6u2s35ykiepesqsgxqxhp43732omd75xtyhande",
-    "answered": false,
+    "answered": true,
     "url": "https://bsky.app/profile/polyarti.bsky.social/post/3n3ry2sne7r2d"
   }
 ]
