@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-04T02:04",
+  "updated": "2026-12-04T04:00",
   "items": {
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2pnt7n4zn22": {
-      "type": "post",
-      "id": "solidarity-cfa-vote",
-      "kind": "solidarity",
-      "text": "Solidarity with CSU faculty in the California Faculty Association, voting through Friday on strike authorization. Their fight: pay that keeps up with inflation, workload, job security, AI protections ",
-      "at": "2026-11-20T03:36:16.688688Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n2pnt7n4zn22",
-      "like": 1,
-      "repost": 1,
-      "reply": 0,
-      "quote": 0
-    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n2s66ua7w623": {
       "type": "post",
       "id": "ed-governance",
