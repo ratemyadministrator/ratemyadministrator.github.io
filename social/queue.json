@@ -1,219 +1,234 @@
 [
-  {
-    "id": "news-aaup-ai-report",
-    "kind": "news",
-    "not_before": "2026-12-03",
-    "text": "A new AAUP committee report warns that rushed, top-down AI rollouts are adding to faculty workloads and undercutting academic freedom and shared governance.\n\nWho on your campus was asked before the tool arrived?\n\nAAUP's announcement #AcademicSky",
-    "links": [
-      {
-        "text": "AAUP's announcement",
-        "url": "https://bsky.app/profile/aaup.org/post/3n3pfosjwes2b"
-      }
-    ]
-  },
-  {
-    "id": "solidarity-cfa-strike-date",
-    "kind": "news",
-    "priority": true,
-    "not_before": "2026-12-03",
-    "text": "CSU faculty strike set: CFA says its Board of Directors voted unanimously to call an indefinite strike across the CSU starting February 1, 2027.\n\nFaculty, librarians, counselors and coaches would walk out unless a deal is reached first.\n\n#HigherEd #CSU",
-    "links": [
-      {
-        "text": "CFA says",
-        "url": "https://bsky.app/profile/cfaunited.bsky.social/post/3n3qfa4j5kc2x"
-      }
-    ]
-  },
-  {
-    "id": "win-wiu-librarians",
-    "kind": "win",
-    "not_before": "2026-11-27",
-    "text": "Contracts work: an arbitrator ruled Western Illinois University's layoffs of faculty librarians violated the union contract and ordered reinstatement with full back pay. Read more\n\nKnow your contract. Use your grievance process. #FacultyUnion",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://www.aft.org/node/101854"
-      }
-    ]
-  },
-  {
-    "id": "question-one-thing",
-    "kind": "question",
-    "not_before": "2026-11-28",
-    "text": "Faculty and staff: what's one thing your dean or VP could do tomorrow that would make your job meaningfully better?\n\nNo names needed. Replies open. #AcademicSky #HigherEd"
-  },
-  {
-    "id": "ed-verbalwarning",
-    "not_before": "2026-11-29",
-    "text": "A \"verbal warning\" that arrives in writing, citing a policy broad enough to cover anything.\n\nWhen discipline follows advocacy, the policy isn't the point. The advocacy is.\n\nIf you've seen this pattern, you're not imagining it.\n\nhttps://ratemyadministrator.github.io/\n\n#FacultyUnion #AcademicSky",
-    "kind": "editorial"
-  },
-  {
-    "id": "spotlight-classified-2026",
-    "kind": "spotlight",
-    "not_before": "2026-11-29",
-    "text": "Colleges run on classified professionals. Congratulations to Dr. Lusyna Kim-Narvaez of Mission College, a 2026 California Community Colleges Classified Employee of the Year. Read more\n#HigherEd #ClassifiedStaff",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://missioncollege.edu/news/mission-college-celebrates-dr-lusyna-kim-narvaez-as-2026-classified-employee-of-the-year-recipient.html"
-      }
-    ]
-  },
-  {
-    "id": "win-psu-reinstated",
-    "kind": "win",
-    "not_before": "2026-11-30",
-    "text": "Portland State laid off non-tenure-track faculty. Their union, PSU-AAUP, grieved it, and an arbitrator found the layoffs broke the contract. After pressure to comply, PSU agreed in January to reinstate them. Read more\n#FacultyUnion",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://www.opb.org/article/2026/01/15/portland-state-university-reinstate-laid-off-faculty/"
-      }
-    ]
-  },
-  {
-    "id": "ed-grievance",
-    "not_before": "2026-12-01",
-    "text": "Grievance processes move slowly. The harm they're meant to fix doesn't wait.\n\nBy the time a grievance is heard, the semester is over, the class is gone, and the message has been received by everyone watching.\n\nDocument everything. Talk to your union early.\n\nhttps://ratemyadministrator.github.io/",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-newtrustees",
-    "not_before": "2026-12-03",
-    "text": "New trustees are being seated at community colleges across California this month.\n\nTrustees hire and evaluate presidents. They rarely hear from faculty and staff directly.\n\nTell them how leadership is really going, anonymously:\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty #HigherEd",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-leaving",
-    "not_before": "2026-12-05",
-    "text": "The faculty colleges lose aren't the ones who don't care. They're the ones who cared, asked questions, got labeled difficult, and finally decided their talent was worth more somewhere else.\n\nBad administration has a cost. It's measured in resignations.\n\nhttps://ratemyadministrator.github.io/",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-events",
-    "not_before": "2026-12-07",
-    "text": "\"It's been on the calendar for months. You should have planned for it.\"\n\nPlanning ahead doesn't make unpaid work paid. Knowing about it early just means you knew early you'd be working for free.\n\nRequired events are work. Work gets paid.\n\nhttps://ratemyadministrator.github.io/\n\n#HigherEd",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-flex",
-    "not_before": "2026-12-09",
-    "text": "Mandatory training, outside your contract hours.\n\n\"Just count it as flex.\"\n\nYour flex hours are already met. Now it's simply unpaid time with a different label.\n\nRelabeling work doesn't make it free. Does your administration ask, or just assign?\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty",
-    "kind": "editorial"
-  },
-  {
-    "id": "union-contract",
-    "not_before": "2026-12-11",
-    "text": "Every protection faculty rely on, from workload limits to paid extra duties to due process before discipline, exists because someone bargained for it.\n\nRead your contract. Know what it says about workload, extra duties and discipline before you need it.\n\n#FacultyUnion #HigherEd",
-    "kind": "know-your-rights"
-  },
-  {
-    "id": "ed-neverfaculty",
-    "not_before": "2026-12-17",
-    "text": "Too many academic deans have never taught a college course, never served on a senate, never carried a full load.\n\nThen they evaluate faculty, set schedules, and decide what \"reasonable workload\" means.\n\nLeading academics should require having done the work.\n\nhttps://ratemyadministrator.github.io/",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-yesdeans",
-    "not_before": "2026-12-19",
-    "text": "Some presidents don't hire deans to lead. They hire them to agree.\n\nA dean with no independent judgment can't advocate for faculty, push back on bad decisions, or tell the president no.\n\nLoyalty upward isn't leadership. Rate yours:\nhttps://ratemyadministrator.github.io/\n\n#HigherEd #AcademicSky",
-    "kind": "editorial"
-  },
-  {
-    "id": "card-directory-stat",
-    "kind": "site",
-    "not_before": "2026-11-27",
-    "text": "Find your college and see who's listed, including many of the directors and managers staff report to.\n\nhttps://ratemyadministrator.github.io/\n\n#HigherEd #ClassifiedStaff",
-    "image": "social/images/rma-directory-stat.png",
-    "alt": "Card: DIRECTORY UPDATE. 5,000+ college administrators and trustees listed. Deans, VPs, presidents, chancellors and board members. Rate how they treat people and how they run things. Footer: ratemyadministrator.github.io, @ratemyadmin.bsky.social"
-  },
-  {
-    "id": "kyr-effects-bargaining",
-    "kind": "know-your-rights",
-    "not_before": "2026-11-27",
-    "text": "A decision may be management's to make, but its effects can still be bargainable. A California appeals court said so for CSU in January, while setting aside a PERB violation finding. Not legal advice; talk to your union.\n\nRead the case\n#HigherEd",
-    "links": [
-      {
-        "text": "Read the case",
-        "url": "https://law.justia.com/cases/california/court-of-appeal/2026/b340818.html"
-      }
-    ]
-  },
-  {
-    "id": "win-perb-ucb-review-file",
-    "kind": "win",
-    "not_before": "2026-12-01",
-    "text": "A win at UC Berkeley: UC admitted it interfered with labor rights by barring an employee, in writing, from sharing their own merit review file. In October, the state labor board upheld remedies, including rescinding the policy and notifying faculty. Read more\n#HigherEd",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://perb.ca.gov/news/october-2026-board-decisions-summary/"
-      }
-    ]
-  },
-  {
-    "id": "question-calendar",
-    "kind": "question",
-    "not_before": "2026-12-01",
-    "text": "Faculty and staff: what were you told to \"plan for\" this fall because it was on the calendar, even though nobody was paying for your time?\n\nName the task, not the person. #AcademicSky #HigherEd"
-  },
-  {
-    "id": "human-rights-day-article23",
-    "kind": "editorial",
-    "not_before": "2026-12-10",
-    "priority": true,
-    "text": "Today is #HumanRightsDay. Article 23 of the Universal Declaration of Human Rights: everyone has the right to just and favourable conditions of work, and equal pay for equal work.\n\nThat includes faculty and staff handed \"just one more\" unpaid task. Dignity at work is a human right. #AcademicSky",
-    "image": "social/images/human-rights-day-article23.jpg",
-    "alt": "Graphic for Human Rights Day, December 10. Headline: Article 23. Quotes from the Universal Declaration of Human Rights, 1948: Everyone has the right to work, to free choice of employment, to just and favourable conditions of work. Everyone, without any discrimination, has the right to equal pay for equal work. Footer: Dignity at work includes the people who keep colleges running."
-  },
-  {
-    "id": "site-two-way-1",
-    "kind": "site",
-    "not_before": "2026-12-04",
-    "text": "Students have rated professors online for more than 25 years. Faculty get evaluated, observed and reviewed all the time.\n\nThe deans and VPs who supervise them? Rarely rated by anyone below them. That gap is why Rate My Administrator exists.",
-    "links": [
-      {
-        "text": "Rate My Administrator",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
-    "id": "site-two-way-2",
-    "kind": "site",
-    "not_before": "2026-12-07",
-    "text": "Accountability in higher ed mostly flows one way: down.\n\nFaculty get student evals, peer observations and tenure review. Administrators mostly answer to the person above them.\n\nFeedback should run both ways. Now it can, anonymously.",
-    "links": [
-      {
-        "text": "Now it can",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
-    "id": "site-two-way-3",
-    "kind": "site",
-    "not_before": "2026-12-11",
-    "text": "If your students can rate you, you should be able to rate your dean.\n\nSame idea, pointed up the ladder: anonymous, no account, and focused on conduct, like respect, workload, shared governance and following the contract.",
-    "links": [
-      {
-        "text": "rate your dean",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
-    "id": "news-krug-csula-verdict",
-    "kind": "win",
-    "not_before": "2026-12-04",
-    "priority": true,
-    "text": "Cal State LA biology professor Patrick Krug won his retaliation lawsuit against the CSU trustees. A Los Angeles jury ruled for him in July; the judge entered judgment in November, more than 100 days after the verdict.\n\n#HigherEd #AcademicSky",
-    "links": [
-      {
-        "text": "won his retaliation lawsuit",
-        "url": "https://mynewsla.com/courts/2026/11/14/judgment-issued-in-csla-professors-retaliation-suit-100-days-after-verdict/"
-      }
-    ]
-  }
+ {
+  "id": "news-aaup-ai-report",
+  "kind": "news",
+  "not_before": "2026-12-03",
+  "text": "A new AAUP committee report warns that rushed, top-down AI rollouts are adding to faculty workloads and undercutting academic freedom and shared governance.\n\nWho on your campus was asked before the tool arrived?\n\nAAUP's announcement #AcademicSky",
+  "links": [
+   {
+    "text": "AAUP's announcement",
+    "url": "https://bsky.app/profile/aaup.org/post/3n3pfosjwes2b"
+   }
+  ]
+ },
+ {
+  "id": "solidarity-cfa-strike-date",
+  "kind": "news",
+  "priority": true,
+  "not_before": "2026-12-03",
+  "text": "CSU faculty strike set: CFA says its Board of Directors voted unanimously to call an indefinite strike across the CSU starting February 1, 2027.\n\nFaculty, librarians, counselors and coaches would walk out unless a deal is reached first.\n\n#HigherEd #CSU",
+  "links": [
+   {
+    "text": "CFA says",
+    "url": "https://bsky.app/profile/cfaunited.bsky.social/post/3n3qfa4j5kc2x"
+   }
+  ]
+ },
+ {
+  "id": "win-wiu-librarians",
+  "kind": "win",
+  "not_before": "2026-11-27",
+  "text": "Contracts work: an arbitrator ruled Western Illinois University's layoffs of faculty librarians violated the union contract and ordered reinstatement with full back pay. Read more\n\nKnow your contract. Use your grievance process. #FacultyUnion",
+  "links": [
+   {
+    "text": "Read more",
+    "url": "https://www.aft.org/node/101854"
+   }
+  ]
+ },
+ {
+  "id": "question-one-thing",
+  "kind": "question",
+  "not_before": "2026-11-28",
+  "text": "Faculty and staff: what's one thing your dean or VP could do tomorrow that would make your job meaningfully better?\n\nNo names needed. Replies open. #AcademicSky #HigherEd"
+ },
+ {
+  "id": "ed-verbalwarning",
+  "not_before": "2026-11-29",
+  "text": "A \"verbal warning\" that arrives in writing, citing a policy broad enough to cover anything.\n\nWhen discipline follows advocacy, the policy isn't the point. The advocacy is.\n\nIf you've seen this pattern, you're not imagining it.\n\nhttps://ratemyadministrator.github.io/\n\n#FacultyUnion #AcademicSky",
+  "kind": "editorial"
+ },
+ {
+  "id": "spotlight-classified-2026",
+  "kind": "spotlight",
+  "not_before": "2026-11-29",
+  "text": "Colleges run on classified professionals. Congratulations to Dr. Lusyna Kim-Narvaez of Mission College, a 2026 California Community Colleges Classified Employee of the Year. Read more\n#HigherEd #ClassifiedStaff",
+  "links": [
+   {
+    "text": "Read more",
+    "url": "https://missioncollege.edu/news/mission-college-celebrates-dr-lusyna-kim-narvaez-as-2026-classified-employee-of-the-year-recipient.html"
+   }
+  ]
+ },
+ {
+  "id": "win-psu-reinstated",
+  "kind": "win",
+  "not_before": "2026-11-30",
+  "text": "Portland State laid off non-tenure-track faculty. Their union, PSU-AAUP, grieved it, and an arbitrator found the layoffs broke the contract. After pressure to comply, PSU agreed in January to reinstate them. Read more\n#FacultyUnion",
+  "links": [
+   {
+    "text": "Read more",
+    "url": "https://www.opb.org/article/2026/01/15/portland-state-university-reinstate-laid-off-faculty/"
+   }
+  ]
+ },
+ {
+  "id": "ed-grievance",
+  "not_before": "2026-12-01",
+  "text": "Grievance processes move slowly. The harm they're meant to fix doesn't wait.\n\nBy the time a grievance is heard, the semester is over, the class is gone, and the message has been received by everyone watching.\n\nDocument everything. Talk to your union early.\n\nhttps://ratemyadministrator.github.io/",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-newtrustees",
+  "not_before": "2026-12-03",
+  "text": "New trustees are being seated at community colleges across California this month.\n\nTrustees hire and evaluate presidents. They rarely hear from faculty and staff directly.\n\nTell them how leadership is really going, anonymously:\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty #HigherEd",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-leaving",
+  "not_before": "2026-12-05",
+  "text": "The faculty colleges lose aren't the ones who don't care. They're the ones who cared, asked questions, got labeled difficult, and finally decided their talent was worth more somewhere else.\n\nBad administration has a cost. It's measured in resignations.\n\nhttps://ratemyadministrator.github.io/",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-events",
+  "not_before": "2026-12-07",
+  "text": "\"It's been on the calendar for months. You should have planned for it.\"\n\nPlanning ahead doesn't make unpaid work paid. Knowing about it early just means you knew early you'd be working for free.\n\nRequired events are work. Work gets paid.\n\nhttps://ratemyadministrator.github.io/\n\n#HigherEd",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-flex",
+  "not_before": "2026-12-09",
+  "text": "Mandatory training, outside your contract hours.\n\n\"Just count it as flex.\"\n\nYour flex hours are already met. Now it's simply unpaid time with a different label.\n\nRelabeling work doesn't make it free. Does your administration ask, or just assign?\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty",
+  "kind": "editorial"
+ },
+ {
+  "id": "union-contract",
+  "not_before": "2026-12-11",
+  "text": "Every protection faculty rely on, from workload limits to paid extra duties to due process before discipline, exists because someone bargained for it.\n\nRead your contract. Know what it says about workload, extra duties and discipline before you need it.\n\n#FacultyUnion #HigherEd",
+  "kind": "know-your-rights"
+ },
+ {
+  "id": "ed-neverfaculty",
+  "not_before": "2026-12-17",
+  "text": "Too many academic deans have never taught a college course, never served on a senate, never carried a full load.\n\nThen they evaluate faculty, set schedules, and decide what \"reasonable workload\" means.\n\nLeading academics should require having done the work.\n\nhttps://ratemyadministrator.github.io/",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-yesdeans",
+  "not_before": "2026-12-19",
+  "text": "Some presidents don't hire deans to lead. They hire them to agree.\n\nA dean with no independent judgment can't advocate for faculty, push back on bad decisions, or tell the president no.\n\nLoyalty upward isn't leadership. Rate yours:\nhttps://ratemyadministrator.github.io/\n\n#HigherEd #AcademicSky",
+  "kind": "editorial"
+ },
+ {
+  "id": "card-directory-stat",
+  "kind": "site",
+  "not_before": "2026-11-27",
+  "text": "Find your college and see who's listed, including many of the directors and managers staff report to.\n\nhttps://ratemyadministrator.github.io/\n\n#HigherEd #ClassifiedStaff",
+  "image": "social/images/rma-directory-stat.png",
+  "alt": "Card: DIRECTORY UPDATE. 5,000+ college administrators and trustees listed. Deans, VPs, presidents, chancellors and board members. Rate how they treat people and how they run things. Footer: ratemyadministrator.github.io, @ratemyadmin.bsky.social"
+ },
+ {
+  "id": "kyr-effects-bargaining",
+  "kind": "know-your-rights",
+  "not_before": "2026-11-27",
+  "text": "A decision may be management's to make, but its effects can still be bargainable. A California appeals court said so for CSU in January, while setting aside a PERB violation finding. Not legal advice; talk to your union.\n\nRead the case\n#HigherEd",
+  "links": [
+   {
+    "text": "Read the case",
+    "url": "https://law.justia.com/cases/california/court-of-appeal/2026/b340818.html"
+   }
+  ]
+ },
+ {
+  "id": "win-perb-ucb-review-file",
+  "kind": "win",
+  "not_before": "2026-12-01",
+  "text": "A win at UC Berkeley: UC admitted it interfered with labor rights by barring an employee, in writing, from sharing their own merit review file. In October, the state labor board upheld remedies, including rescinding the policy and notifying faculty. Read more\n#HigherEd",
+  "links": [
+   {
+    "text": "Read more",
+    "url": "https://perb.ca.gov/news/october-2026-board-decisions-summary/"
+   }
+  ]
+ },
+ {
+  "id": "question-calendar",
+  "kind": "question",
+  "not_before": "2026-12-01",
+  "text": "Faculty and staff: what were you told to \"plan for\" this fall because it was on the calendar, even though nobody was paying for your time?\n\nName the task, not the person. #AcademicSky #HigherEd"
+ },
+ {
+  "id": "human-rights-day-article23",
+  "kind": "editorial",
+  "not_before": "2026-12-10",
+  "priority": true,
+  "text": "Today is #HumanRightsDay. Article 23 of the Universal Declaration of Human Rights: everyone has the right to just and favourable conditions of work, and equal pay for equal work.\n\nThat includes faculty and staff handed \"just one more\" unpaid task. Dignity at work is a human right. #AcademicSky",
+  "image": "social/images/human-rights-day-article23.jpg",
+  "alt": "Graphic for Human Rights Day, December 10. Headline: Article 23. Quotes from the Universal Declaration of Human Rights, 1948: Everyone has the right to work, to free choice of employment, to just and favourable conditions of work. Everyone, without any discrimination, has the right to equal pay for equal work. Footer: Dignity at work includes the people who keep colleges running."
+ },
+ {
+  "id": "site-two-way-1",
+  "kind": "site",
+  "not_before": "2026-12-04",
+  "text": "Students have rated professors online for more than 25 years. Faculty get evaluated, observed and reviewed all the time.\n\nThe deans and VPs who supervise them? Rarely rated by anyone below them. That gap is why Rate My Administrator exists.",
+  "links": [
+   {
+    "text": "Rate My Administrator",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "site-two-way-2",
+  "kind": "site",
+  "not_before": "2026-12-07",
+  "text": "Accountability in higher ed mostly flows one way: down.\n\nFaculty get student evals, peer observations and tenure review. Administrators mostly answer to the person above them.\n\nFeedback should run both ways. Now it can, anonymously.",
+  "links": [
+   {
+    "text": "Now it can",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "site-two-way-3",
+  "kind": "site",
+  "not_before": "2026-12-11",
+  "text": "If your students can rate you, you should be able to rate your dean.\n\nSame idea, pointed up the ladder: anonymous, no account, and focused on conduct, like respect, workload, shared governance and following the contract.",
+  "links": [
+   {
+    "text": "rate your dean",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "news-krug-csula-verdict",
+  "kind": "win",
+  "not_before": "2026-12-04",
+  "priority": true,
+  "text": "Cal State LA biology professor Patrick Krug won his retaliation lawsuit against the CSU trustees. A Los Angeles jury ruled for him in July; the judge entered judgment in November, more than 100 days after the verdict.\n\n#HigherEd #AcademicSky",
+  "links": [
+   {
+    "text": "won his retaliation lawsuit",
+    "url": "https://mynewsla.com/courts/2026/11/14/judgment-issued-in-csla-professors-retaliation-suit-100-days-after-verdict/"
+   }
+  ]
+ },
+ {
+  "id": "article-who-evaluates-your-dean",
+  "kind": "site",
+  "not_before": "2026-12-05",
+  "priority": true,
+  "text": "Faculty get evaluated every term. Who evaluates the dean?\n\nAt Michigan and George Mason, faculty rate their leaders every year. At Miami University, the board suspended that review in 2023.\n\nHow it works where it exists, and where it doesn't:",
+  "links": [
+   {
+    "text": "How it works where it exists, and where it doesn't",
+    "url": "https://ratemyadministrator.github.io/guides/who-evaluates-your-dean/"
+   }
+  ],
+  "image": "media/guides/who-evaluates-your-dean.jpg",
+  "alt": "Who evaluates your dean? University of Michigan: faculty rate leaders every year. George Mason University: annual faculty scorecards. Miami University (Ohio): board suspended it in 2023. Many colleges: no regular faculty review."
+ }
 ]

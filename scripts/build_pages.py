@@ -116,6 +116,52 @@ GUIDES = [
 <a class="btn" href="/">Rate an administrator</a>"""),
 ]
 
+
+ARTICLE_STYLE = '<style>.byline{color:#9aa0b8;font-size:14px;margin:-6px 0 16px}.hero{width:100%;height:auto;border-radius:14px;margin:6px 0 18px}.src{font-size:14px;color:#9aa0b8}.src li{margin:4px 0}</style>'
+
+GUIDES.append((
+    "who-evaluates-your-dean",
+    "Who Evaluates Your Dean? How Some Universities Let Faculty Rate Administrators | Rate My Administrator",
+    "Faculty are evaluated constantly. At Michigan and George Mason, faculty also rate their president, provost and deans every year. At Miami University, the board suspended that review in 2023.",
+    ARTICLE_STYLE + """<h1>Who evaluates your dean?</h1>
+<p class="byline">Rate My Administrator · December 4, 2026</p>
+<img class="hero" src="/media/guides/who-evaluates-your-dean.jpg" width="1200" height="675" alt="Who evaluates your dean? University of Michigan: faculty rate leaders every year. George Mason University: annual faculty scorecards. Miami University (Ohio): board suspended it in 2023. Many colleges: no regular faculty review.">
+<p>Faculty are some of the most evaluated workers anywhere. Students fill out course evaluations every term. Colleagues observe classes. Tenure and promotion files run to hundreds of pages, and post-tenure review follows.</p>
+<p>The people who supervise them are a different story. Deans, provosts and presidents are usually reviewed by the person or board above them. Whether the faculty and staff who work under them get a say depends entirely on where they work.</p>
+<h2>Where faculty do get a say</h2>
+<p><b>University of Michigan.</b> Since the 2004–05 academic year, the Faculty Senate's Administration Evaluation Committee has surveyed faculty every year about the president, the Flint and Dearborn chancellors, provosts, deans and department chairs. The numerical results are posted publicly. In 2025, 8,729 faculty were invited and 2,099 responded. One of the standard questions asks whether each leader "consults the faculty adequately before making important decisions."</p>
+<p><b>George Mason University.</b> Mason's Faculty Senate runs a Faculty Evaluation of Administrators, administered alongside a university survey by Gallup. Its Faculty Matters Committee publishes scorecards for the president, the provost and the deans. The survey goes back at least to 2013–14.</p>
+<p><b>University of Montana.</b> Montana's Faculty Senate procedures call for a formal faculty review of the president, the provost and each faculty member's academic dean, with results discussed with the administrators who were reviewed.</p>
+<h2>Where it was taken away</h2>
+<p><b>Miami University (Ohio).</b> Miami had an All-University Faculty Committee for the Evaluation of Administrators, written into the rules that set up its University Senate, charged with reviewing the provost and the academic deans, among others. On September 28, 2023, as the university and the new faculty union bargained a first contract, the Board of Trustees suspended the committee, citing potential conflicts with bargaining. The faculty assembly met that December and sent the question to a vote; a Miami faculty member reported the result publicly as 473 to 79 for reinstating the committee. The university said the vote would not automatically restore it. Miami's first union contracts were ratified in April 2025.</p>
+<h2>Why it matters</h2>
+<p>A review that runs only upward, to the board, tells leaders what the board thinks. It does not tell them what the people doing the teaching, advising and maintenance work experience every day: whether decisions arrive already made, whether extra work is asked for or simply assigned, whether concerns are heard or punished.</p>
+<p>Where formal faculty evaluation exists, it is a governance tool that faculty senates built and still have to defend. Where it doesn't exist, or exists but stays confidential, faculty and staff have little record of how they are led.</p>
+<h2>What you can do</h2>
+<ul>
+<li>Find out whether your senate or union has an evaluation of administrators, and whether its results are shared.</li>
+<li>If there isn't one, the Michigan, Mason and Montana models are public and can be adapted into a senate resolution.</li>
+<li>In the meantime, you can rate your college's administrators anonymously on <a href="/">Rate My Administrator</a>. No account is needed, and ratings focus on conduct: respect, communication, workload, shared governance and following the contract.</li>
+</ul>
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://aec.umich.edu/" rel="noopener">University of Michigan Administration Evaluation Committee</a></li>
+<li><a href="https://facultysenate.gmu.edu/wp-content/uploads/2026/04/FMC_Annual_Report_AY2025-2026_FINAL.pdf" rel="noopener">George Mason Faculty Senate, Faculty Matters Committee annual report 2025–26</a></li>
+<li><a href="https://www.umt.edu/faculty-senate/procedures/procedure-102.40.pdf" rel="noopener">University of Montana Faculty Senate procedure 102.40</a></li>
+<li><a href="https://www.miamistudent.net/article/2023/11/board-of-trustees-suspends-the-all-university-faculty-committee-for-evaluation-of-administration" rel="noopener">The Miami Student: Board of Trustees suspends faculty committee responsible for evaluating administrators</a></li>
+<li><a href="https://www.miamistudent.net/article/2023/12/faculty-assembly-meets-to-discuss-future-of-administrator-review-committee" rel="noopener">The Miami Student: Faculty assembly meets to discuss future of administrator review committee</a></li>
+<li><a href="https://bsky.app/profile/reuning.bsky.social/post/3kh5jldq7yo2y" rel="noopener">Vote result as reported by a Miami faculty member on Bluesky</a></li>
+<li><a href="https://miamioh.edu/academic-affairs/labor-union-relations/ttt-tcpl/updates/2025/04/bargaining-update-april-3.html" rel="noopener">Miami University: trustees ratify initial faculty agreements, April 2025</a></li>
+</ul>""",
+    {"@context": "https://schema.org", "@type": "NewsArticle",
+     "headline": "Who evaluates your dean?",
+     "image": ["https://ratemyadministrator.github.io/media/guides/who-evaluates-your-dean.jpg"],
+     "datePublished": "2026-12-04", "dateModified": "2026-12-04",
+     "author": {"@type": "Organization", "name": "Rate My Administrator", "url": "https://ratemyadministrator.github.io/"},
+     "publisher": {"@type": "Organization", "name": "Rate My Administrator", "logo": {"@type": "ImageObject", "url": "https://ratemyadministrator.github.io/icons/icon-512.png"}}},
+    False,
+    "/media/guides/who-evaluates-your-dean.jpg"))
+
 def config():
     src = open(os.path.join(ROOT, "config.js")).read()
     url = re.search(r'supabaseUrl:\s*"([^"]+)"', src).group(1)
@@ -187,7 +233,8 @@ INTRO = """<div class="intro">Anonymously rate college deans, vice presidents, p
 <a class="btn" href="/#submit">Rate an administrator</a><a class="btn alt" href="/">Go to the main site</a></div>"""
 
 
-def page(title, desc, path, body, jsonld=None, intro=True):
+def page(title, desc, path, body, jsonld=None, intro=True, image=None):
+    img = f"{SITE}{image}" if image else f"{SITE}/media/share-card.jpg"
     ld = f'<script type="application/ld+json">{json.dumps(jsonld)}</script>' if jsonld else ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -195,14 +242,14 @@ def page(title, desc, path, body, jsonld=None, intro=True):
 <link rel="canonical" href="{SITE}{path}"><meta name="theme-color" content="#0b1326">
 <link rel="icon" href="/icons/favicon-32.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}/media/share-card.jpg">
+<meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{img}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
 <meta name="twitter:card" content="summary_large_image"><meta name="robots" content="max-image-preview:large">
 <style>{CSS}</style>{ld}</head><body>
 <header><a href="/">RATE MY<b>ADMINISTRATOR</b></a></header><main>
 {INTRO if intro else ""}{body}
 <footer>Rate My Administrator is an independent project, not affiliated with any college, district or union.
-Reviews are anonymous opinions of the people who posted them. <a href="/#how">How it works, terms and removal requests</a> · <a href="/guides/faq/">FAQ</a> · <a href="/guides/how-to-post-safely/">How to post safely (video)</a> · <a href="https://bsky.app/profile/ratemyadmin.bsky.social" rel="noopener noreferrer">Follow on Bluesky</a> · <a href="/guides/what-is-shared-governance/">What shared governance means</a>.</footer>
+Reviews are anonymous opinions of the people who posted them. <a href="/#how">How it works, terms and removal requests</a> · <a href="/guides/faq/">FAQ</a> · <a href="/guides/how-to-post-safely/">How to post safely (video)</a> · <a href="https://bsky.app/profile/ratemyadmin.bsky.social" rel="noopener noreferrer">Follow on Bluesky</a> · <a href="/guides/what-is-shared-governance/">What shared governance means</a> · <a href="/guides/who-evaluates-your-dean/">Who evaluates your dean?</a>.</footer>
 </main></body></html>"""
 
 
@@ -318,7 +365,7 @@ def main():
 
     for slug, title, desc, body, *extra in GUIDES:
         path = f"/guides/{slug}/"
-        write(path, page(title, desc, path, body, extra[0] if extra else None, extra[1] if len(extra) > 1 else True))
+        write(path, page(title, desc, path, body, extra[0] if extra else None, extra[1] if len(extra) > 1 else True, extra[2] if len(extra) > 2 else None))
         urls.append((SITE + path, today))
 
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls)
