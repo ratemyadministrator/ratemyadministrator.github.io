@@ -1,13 +1,244 @@
 [
   {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3x5w2hokw2b",
+    "cid": "bafyreibus2ztqfh3w3vminisdiz4gf5moiyfpxpb6ki6tjp2caofemer4y",
+    "author": "insidehighered.com",
+    "created": "2026-12-05T20:38:01.753425746Z",
+    "text": "ICYMI | Here are some headlines from this week:\n\n\ud83c\udfdb\ufe0f Are There Too Many Colleges?\n\ud83d\udcca Report Urges Colleges to \u2018Face the Facts\u2019 About Excess Capacity\n\ud83e\udd16 Unmanageable Workloads Push Faculty Toward AI Use, Report Finds\n\nRead the full weekly news update \u27a1\ufe0f https://bit.ly/4A7dpKG",
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3x5w2hokw2b"
+  },
+  {
+    "uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n3x4323i352u",
+    "cid": "bafyreie4gkqdyffbdpbsntxikhiermjzlcmiuwzmdfwffcefylvaovs5pq",
+    "author": "aflcio.org",
+    "created": "2026-12-05T20:05:01.581292532Z",
+    "text": "Good luck to our @pwhlpa.bsky.social union sisters as they hit the ice today and start their season! \ud83c\udfd2",
+    "likes": 16,
+    "reposts": 1,
+    "replies": 0,
+    "url": "https://bsky.app/profile/aflcio.org/post/3n3x4323i352u"
+  },
+  {
+    "uri": "at://did:plc:vhl3hxl4qkpoyyu3knbf7n3c/app.bsky.feed.post/3n3x3sqrqgj2y",
+    "cid": "bafyreidv5eh47kzy6ajdgqcaad5qvxwtnjym434knmtgs4tvoyq2m2ajra",
+    "author": "cato.org",
+    "created": "2026-12-05T20:00:22.275236568Z",
+    "text": "Adam Smith\u2019s lessons need to be relearned by every generation. Deirdre Nansen McCloskey and Art Carden revisit \u201cThe Wealth of Nations\u201d in a modern context. \n\nPre-order \u201cNo One\u2019s in Charge\u201d now: https://ow.ly/SY3c510co2M ",
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/cato.org/post/3n3x3sqrqgj2y"
+  },
+  {
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3x3slp43k2g",
+    "cid": "bafyreiepu4yoifivpvotzytsdqbeydwn72udmei2rzuk736ff7u4ym2rva",
+    "author": "apnews.com",
+    "created": "2026-12-05T20:00:18Z",
+    "text": "Democrats believe they finally have leverage to rein in President Trump\u2019s war in Iran as they negotiate with Republicans to avoid a government shutdown.",
+    "likes": 50,
+    "reposts": 14,
+    "replies": 5,
+    "url": "https://bsky.app/profile/apnews.com/post/3n3x3slp43k2g"
+  },
+  {
+    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3x3jbja5s2g",
+    "cid": "bafyreidqvibb4cgyrrk5o5qh6cron4vyqe2n6gjsn2jc5niews2fwvkwhe",
+    "author": "garrt.bsky.social",
+    "created": "2026-12-05T19:55:05.466Z",
+    "text": "My kids and I are watching the UM women crushing OU",
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3x3jbja5s2g"
+  },
+  {
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3x2gsqd3m2g",
+    "cid": "bafyreifqfq54qdyfkpmqoswb3alorwplwvzudix4jsnx4zjirjxghj7bg4",
+    "author": "apnews.com",
+    "created": "2026-12-05T19:35:49Z",
+    "text": "BREAKING: Army says Fort Hood shooter Nidal Hasan has been executed by firing squad, the first military execution since 1961.",
+    "likes": 47,
+    "reposts": 29,
+    "replies": 32,
+    "url": "https://bsky.app/profile/apnews.com/post/3n3x2gsqd3m2g"
+  },
+  {
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3wysl2tgf2k",
+    "cid": "bafyreihkt6gb6ninbe3dvhpjfajo66j2qyl2o3o4n7vygygqhxr6tpm5m4",
+    "author": "apnews.com",
+    "created": "2026-12-05T19:06:36Z",
+    "text": "The Supreme Court has again refused to halt Nidal Hasan\u2019s execution by firing squad.",
+    "likes": 18,
+    "reposts": 7,
+    "replies": 4,
+    "url": "https://bsky.app/profile/apnews.com/post/3n3wysl2tgf2k"
+  },
+  {
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3wyhkt2v42h",
+    "cid": "bafyreighwyhdr7a7dgnvujdpu37fwbikqtzoaohgjvfraqrmyfzni2drb4",
+    "author": "apnews.com",
+    "created": "2026-12-05T19:00:26Z",
+    "text": "Claude Monet's \"Water Lilies\" continue to captivate audiences 100 years after his death.",
+    "likes": 98,
+    "reposts": 13,
+    "replies": 4,
+    "url": "https://bsky.app/profile/apnews.com/post/3n3wyhkt2v42h"
+  },
+  {
+    "uri": "at://did:plc:7tohx5b2cwgddnawmvghryf5/app.bsky.feed.post/3n3wxhgqh3q2f",
+    "cid": "bafyreiclwptrbmnlu6ficlj6s2fizp7wwdmxuc7lnykml6db2pvcnoqwmi",
+    "author": "drdrtsai.bsky.social",
+    "created": "2026-12-05T18:42:28.822Z",
+    "text": "Oof.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/drdrtsai.bsky.social/post/3n3wxhgqh3q2f"
+  },
+  {
+    "uri": "at://did:plc:mnm4mcooyknue6u3yswglgzl/app.bsky.feed.post/3n3wx3v26sw2j",
+    "cid": "bafyreigfkwfzbttra75biwa65mbu56mheybn7kiwpu5gb3uij4gka7p2qm",
+    "author": "reason.com",
+    "created": "2026-12-05T18:36:00.712Z",
+    "text": "Visitors to the Iowa State Capitol rotunda won't see Krampus this year.\nbuff.ly/EBl4bvM",
+    "likes": 8,
+    "reposts": 1,
+    "replies": 1,
+    "url": "https://bsky.app/profile/reason.com/post/3n3wx3v26sw2j"
+  },
+  {
+    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3wvbg7bdc2m",
+    "cid": "bafyreiapdqahd25unis3rbypqm4d4p5zsk6y7v5ubjmtvcrtufft7ob3y4",
+    "author": "garrt.bsky.social",
+    "created": "2026-12-05T18:03:19.497Z",
+    "text": "To wit, those espousing, \"you must work with conservatives,\" arguments are desperate for a validation that the absurd grotesquerie of the current president and his party undermine completely: they have power now and they constantly use it in an unjustifiable manner that serves their interests alone",
+    "likes": 41,
+    "reposts": 7,
+    "replies": 3,
+    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3wvbg7bdc2m"
+  },
+  {
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3wv44kybb2v",
+    "cid": "bafyreibohwp3olvlxpzykgbch4y4q7oqzakvguy36ppk7pyi5oeiajn3uu",
+    "author": "apnews.com",
+    "created": "2026-12-05T18:00:21Z",
+    "text": "Fiona the hippo is being remembered during a public memorial at a Cincinnati park.",
+    "likes": 173,
+    "reposts": 23,
+    "replies": 5,
+    "url": "https://bsky.app/profile/apnews.com/post/3n3wv44kybb2v"
+  },
+  {
+    "uri": "at://did:plc:vhl3hxl4qkpoyyu3knbf7n3c/app.bsky.feed.post/3n3wv42zvgq2d",
+    "cid": "bafyreih3a3n6cwdshsi7wqzkt5ns5ewyhhxspx67b77itwos6e4zb3j4lm",
+    "author": "cato.org",
+    "created": "2026-12-05T18:00:18.751413746Z",
+    "text": "How much did inflation really cost American workers?\n\nCato\u2019s Ryan Bourne and University of Chicago economist Erik Hurst examine the real damage to Americans' paychecks. \n\nYouTube: https://ow.ly/2W5t510bRrU\nApple: https://ow.ly/VQyf510bRrQ\nSpotify: https://ow.ly/opcM510bRrS",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/cato.org/post/3n3wv42zvgq2d"
+  },
+  {
+    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3wursechk2m",
+    "cid": "bafyreidwhc6n4b7bm5oixm46bhultm4kx2ezz7eq6f4fprrhmcz6n5rhpm",
+    "author": "garrt.bsky.social",
+    "created": "2026-12-05T17:54:35.372Z",
+    "text": "This story makes me think of what @chrisbrody.bsky.social and his colleagues have had to deal with",
+    "likes": 6,
+    "reposts": 1,
+    "replies": 1,
+    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3wursechk2m"
+  },
+  {
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3wubf46z526",
+    "cid": "bafyreih2owhtcnw5gcoifaw4643e6vhycqmiprli24qjo65tnragsgre4q",
+    "author": "apnews.com",
+    "created": "2026-12-05T17:45:24Z",
+    "text": "BREAKING: Pakistan says all attackers are dead in mining camp attack in which 8 hostages died.",
+    "likes": 41,
+    "reposts": 12,
+    "replies": 0,
+    "url": "https://bsky.app/profile/apnews.com/post/3n3wubf46z526"
+  },
+  {
+    "uri": "at://did:plc:oxahz6hhtvdg7wbpsy6iausu/app.bsky.feed.post/3n3wuazoent2u",
+    "cid": "bafyreieirlz2qmvhbmyyt75ewuroar45pxcg34m2oiim3mx3grr5pno6te",
+    "author": "cfaunited.bsky.social",
+    "created": "2026-12-05T17:45:11.868199457Z",
+    "text": "\u201cNisa Morey, a full-time lecturer in the Department of Chemistry and Biochemistry and member of the reclassification task force, said she believes it will help Cal Poly stay focused on supporting the students.\"\n\nRead more: https://mustangnews.net/cal-poly-lecturer-tenure-pathway/ ",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/cfaunited.bsky.social/post/3n3wuazoent2u"
+  },
+  {
+    "uri": "at://did:plc:b473sk2zkpbr7u4uarlwe6cd/app.bsky.feed.post/3n3wtzeapnk26",
+    "cid": "bafyreifbjp2knqgr6kx5obzjauej6xcuqwfbbjbcfpyhtgpzlqho6vue6i",
+    "author": "faccc.bsky.social",
+    "created": "2026-12-05T17:40:55.271Z",
+    "text": "We extend our warmest wishes for a meaningful and peaceful Hanukkah to all who observe. As families and communities gather to honor this cherished Jewish tradition, may the eight nights of Hanukkah bring joy, strength, and renewed hope.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/faccc.bsky.social/post/3n3wtzeapnk26"
+  },
+  {
+    "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3wryeu4t22z",
+    "cid": "bafyreibbjfdxiugytxxpdnulvsqblorqsamtphxqfol7phgtn5uucneoqq",
+    "author": "noisyastronomer.com",
+    "created": "2026-12-05T17:04:34.868Z",
+    "text": "This is a great project and also GOOSE",
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3wryeu4t22z"
+  },
+  {
+    "uri": "at://did:plc:yfjyxzzvqhjzkz6wtdxggmgd/app.bsky.feed.post/3n3wrsu3dak2w",
+    "cid": "bafyreiba47r5isvdizcthupiuj24rtfpfn3dnu4wtwgxxs3kmni7m4ues4",
+    "author": "reuning.bsky.social",
+    "created": "2026-12-05T17:01:29.504Z",
+    "text": "Oh so now the media doesn't value transparency?!?",
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "url": "https://bsky.app/profile/reuning.bsky.social/post/3n3wrsu3dak2w"
+  },
+  {
+    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3wrr5nzhz2o",
+    "cid": "bafyreibtk4etlpk4d64j6ayamu7p3zntkesgwdrpkiebmkjmxu5lhhxri4",
+    "author": "calmatters.org",
+    "created": "2026-12-05T17:00:32Z",
+    "text": "California's outdated campaign website still isn't fixed after 10 years\n\nTen years and $92 million later, the secretary of state\u2019s office hasn\u2019t modernized California\u2019s campaign finance portal",
+    "likes": 12,
+    "reposts": 2,
+    "replies": 0,
+    "url": "https://bsky.app/profile/calmatters.org/post/3n3wrr5nzhz2o"
+  },
+  {
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3wrr6gqbs2u",
+    "cid": "bafyreiceaeutccnv3jjdcerkz6pjmaeg3ekizaj7343eng67hxizfzokni",
+    "author": "apnews.com",
+    "created": "2026-12-05T17:00:32Z",
+    "text": "In Jesus\u2019 hometown, a shrinking Christian community hopes for a better future.",
+    "likes": 47,
+    "reposts": 8,
+    "replies": 4,
+    "url": "https://bsky.app/profile/apnews.com/post/3n3wrr6gqbs2u"
+  },
+  {
     "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3wq2sdfd42v",
     "cid": "bafyreih6ffi42snltpswdhn3o2jkb5wn5kejv2xhbni3xfwzytgruf47ri",
     "author": "apnews.com",
     "created": "2026-12-05T16:30:08Z",
     "text": "War reenactors are bringing the American Revolution to life as the country marks its 250th anniversary. They spend thousands on clothes and gear, all to give the public a dynamic history lessons.",
-    "likes": 28,
-    "reposts": 3,
-    "replies": 0,
+    "likes": 54,
+    "reposts": 9,
+    "replies": 1,
     "url": "https://bsky.app/profile/apnews.com/post/3n3wq2sdfd42v"
   },
   {
@@ -16,8 +247,8 @@
     "author": "wrigleyfield.bsky.social",
     "created": "2026-12-05T16:28:17.989Z",
     "text": "\u201cCarver said the canal was only about 3ft (0.9m) deep, adding: \u2018As soon as it starts sinking, it sort of stops sinking.\u2019\u201d",
-    "likes": 3,
-    "reposts": 0,
+    "likes": 8,
+    "reposts": 1,
     "replies": 2,
     "url": "https://bsky.app/profile/wrigleyfield.bsky.social/post/3n3wpxit4es2h"
   },
@@ -27,7 +258,7 @@
     "author": "garrt.bsky.social",
     "created": "2026-12-05T16:14:28.143Z",
     "text": "Diont'e Visible was the first performer in last night's open mic, a month after this gathering was centered around this album's release\n\nHe performed \"Future Lights\", which is such a fun song, and I think the whole album is really compelling\n\ndiontevisible.bandcamp.com/album/meteor...",
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3wp6rg7vc2f"
@@ -38,7 +269,7 @@
     "author": "cato.org",
     "created": "2026-12-05T16:00:16.475676285Z",
     "text": "When you sit in a jury box, you hold authority that no judge, prosecutor, or elected official can override.\n\nKnow your rights. Use your power.\n\nhttps://ow.ly/Hpsf5107RFF",
-    "likes": 0,
+    "likes": 2,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/cato.org/post/3n3wofgjz3g27"
@@ -49,9 +280,9 @@
     "author": "apnews.com",
     "created": "2026-12-05T16:00:13Z",
     "text": "Britain's spy chief warns of \"potentially catastrophic risks\" from artificial intelligence, urging global preparation for \"complex cyber disruption.\"",
-    "likes": 76,
-    "reposts": 27,
-    "replies": 4,
+    "likes": 121,
+    "reposts": 43,
+    "replies": 6,
     "url": "https://bsky.app/profile/apnews.com/post/3n3wofbwws22h"
   },
   {
@@ -93,7 +324,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T15:33:47.902Z",
     "text": "If you believe the only way forward for the United States requires marginalized people to make compromises to Conservative Americans (and by extension BE those compromises for the good of a suspiciously cis White \"all\"), you don't need to block me but you should know I don't respect you as a person.",
-    "likes": 22,
+    "likes": 33,
     "reposts": 4,
     "replies": 1,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3wmw27x2s2w"
@@ -104,7 +335,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-05T15:30:43.309Z",
     "text": "Pet-care pages and wildlife pages shouldn't pretend to be the same thing. FaunaHub keeps practical guides for owners, and a separate encyclopedia you can filter and compare. One platform, labelled drawers. / https://faunahub.com\n\n#Animals #Wildlife #Pets #FaunaHub",
-    "likes": 0,
+    "likes": 5,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3wmqk6licfu"
@@ -115,9 +346,9 @@
     "author": "garrt.bsky.social",
     "created": "2026-12-05T15:25:42.356Z",
     "text": "I'm uncharacteristically spinning opera this late morning",
-    "likes": 2,
+    "likes": 5,
     "reposts": 0,
-    "replies": 0,
+    "replies": 1,
     "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3wmhl6b2c2z"
   },
   {
@@ -126,7 +357,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T15:13:37.610Z",
     "text": "A friend of mine told me yesterday that they used me in a conversation about gentle parenting.\n\nThey were like \"My friend Bo is a big believer in gentle parenting but he definitely isn't against violence or punishment. His issue is with results, and he says gentle parenting teaches better lessons.\"\ud83e\udd23",
-    "likes": 9,
+    "likes": 12,
     "reposts": 0,
     "replies": 1,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3wlrxyrbs2w"
@@ -137,8 +368,8 @@
     "author": "garrt.bsky.social",
     "created": "2026-12-05T15:11:46.873Z",
     "text": "This is great news, the YT accounts I know that peddle AI-generated music typically release songs and videos that trade on anti-Black stereotypes, both visual and aural\n\nThis ranges from \"Travis Bott\" to \"Fake Music\", which releases soul/funk 'covers' of rock songs w/ severely reductive imagery",
-    "likes": 8,
-    "reposts": 2,
+    "likes": 12,
+    "reposts": 3,
     "replies": 0,
     "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3wloofens2z"
   },
@@ -148,9 +379,9 @@
     "author": "apnews.com",
     "created": "2026-12-05T15:00:20Z",
     "text": "New medical guidelines are expected to swell the ranks of Americans who get diagnosed with iron deficiency, a common blood condition that goes undiagnosed in many patients.",
-    "likes": 54,
-    "reposts": 15,
-    "replies": 3,
+    "likes": 70,
+    "reposts": 22,
+    "replies": 5,
     "url": "https://bsky.app/profile/apnews.com/post/3n3wl27kpgg2u"
   },
   {
@@ -159,7 +390,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T14:56:16.501Z",
     "text": "This is the other end of those stories you sometimes hear about how some caretaker in a nursing home was told by a dementia patient \"he was a bad man, but we dealt with him and now he'll never do bad things again.\" This is when law enforcement finds the body of a suspect and wonders \"who did this?\"",
-    "likes": 5,
+    "likes": 8,
     "reposts": 1,
     "replies": 0,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3wksx4nbk2w"
@@ -170,7 +401,7 @@
     "author": "noisyastronomer.com",
     "created": "2026-12-05T14:46:46.254Z",
     "text": "\"In a post on Instagram, Carver described it as \"a scene from Titanic, just with less Kate Winslet and luckily only knee-deep water outside Paddington Station\".\"",
-    "likes": 8,
+    "likes": 11,
     "reposts": 0,
     "replies": 3,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3wkbxc2hk2h"
@@ -181,7 +412,7 @@
     "author": "apnews.com",
     "created": "2026-12-05T14:37:55Z",
     "text": "Manchester United says its Premier League match has been delayed after protesting fans at the club\u2019s training ground blocked the players\u2019 departure.",
-    "likes": 42,
+    "likes": 46,
     "reposts": 5,
     "replies": 1,
     "url": "https://bsky.app/profile/apnews.com/post/3n3wjs5alwu2f"
@@ -192,7 +423,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T14:25:37.586Z",
     "text": "When it comes to children, politics should not be treated like sex. We should not be conducting the act of debate and governance out of sight to spare them from early exposure to ideas too adult for them. Their lives are innately political. We should be teaching them to recognize and discuss that.",
-    "likes": 15,
+    "likes": 17,
     "reposts": 0,
     "replies": 1,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3wj45feuk2w"
@@ -214,8 +445,8 @@
     "author": "aflcio.org",
     "created": "2026-12-05T14:06:01.981124516Z",
     "text": "71 years ago, in a move that changed the course of the labor movement, the American Federation of Labor and the Congress of Industrial Organizations, the two largest labor federations, merged to form the AFL-CIO.\n\nHappy Founding Day! Let\u2019s keep building worker power everywhere. \u270a",
-    "likes": 56,
-    "reposts": 19,
+    "likes": 74,
+    "reposts": 21,
     "replies": 1,
     "url": "https://bsky.app/profile/aflcio.org/post/3n3whz4balo2l"
   },
@@ -258,9 +489,9 @@
     "author": "apnews.com",
     "created": "2026-12-05T14:00:34Z",
     "text": "A Chinese immigrant chef has died after being attacked on a New York City subway platform the night before Thanksgiving.",
-    "likes": 89,
-    "reposts": 25,
-    "replies": 9,
+    "likes": 109,
+    "reposts": 31,
+    "replies": 12,
     "url": "https://bsky.app/profile/apnews.com/post/3n3whpe2hcn26"
   },
   {
@@ -269,7 +500,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T13:56:09.888Z",
     "text": "I need folks to really sit down and think about why \"limiting/punishing X will just encourage people to lie about doing it\" is a fool's argument. You never had the presumption they would be honest before. If you reach the point of censuring something, the social pressure alone was enough incentive.",
-    "likes": 15,
+    "likes": 18,
     "reposts": 1,
     "replies": 1,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3whhhlkbc2w"
@@ -291,7 +522,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T13:46:22.558Z",
     "text": "It's almost time to get my nails professionally painted for the season, but I am frustrated as I glance through inspo pics because I'm probably going to get a kintsugi design and 99% of these nail techs do not seem to understand how pottery breaks. It's all organic wisteria lines. Girl, no.",
-    "likes": 12,
+    "likes": 13,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3wgvxhtoc2w"
@@ -302,8 +533,8 @@
     "author": "apnews.com",
     "created": "2026-12-05T13:00:24Z",
     "text": "Pedro Pascal plays a talented cellist searching for meaning and catharsis in Tony Gilroy's \u201cBehemoth!\u201d",
-    "likes": 51,
-    "reposts": 5,
+    "likes": 62,
+    "reposts": 6,
     "replies": 2,
     "url": "https://bsky.app/profile/apnews.com/post/3n3wedqt5lq2q"
   },
@@ -313,7 +544,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-05T12:55:38.152Z",
     "text": "A hobby project. Then strangers started improving it.\r\n\r\nIn 2011, Dmitriy Zaporozhets started GitLab with Valery Sizov. An open-source community formed around it in the first year.\r\n\r\nThe users became builders.\r\n\r\nWho could help improve your first version?\n\n#OpenSource #Software #Founders #PetroHrys",
-    "likes": 8,
+    "likes": 10,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3we3a3q42xg"
@@ -335,7 +566,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T12:06:03.300Z",
     "text": "A friend asked me why I never wanted to have kids because I was \"so smart.\"\n\nThat's why, babe. Also because my family has mutations around the FSHB gene and so hyperovulation and multiple births run DEEP. I'm not sure I want to contribute to that.",
-    "likes": 13,
+    "likes": 15,
     "reposts": 0,
     "replies": 1,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3wbcl2h722w"
@@ -346,9 +577,9 @@
     "author": "apnews.com",
     "created": "2026-12-05T11:30:16Z",
     "text": "Prime Minister Narendra Modi has set in motion one of India\u2019s most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
-    "likes": 30,
+    "likes": 38,
     "reposts": 16,
-    "replies": 3,
+    "replies": 4,
     "url": "https://bsky.app/profile/apnews.com/post/3n3w7cm43or2f"
   },
   {
@@ -357,7 +588,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T11:08:33.667Z",
     "text": "What I most desire is for Kulewicz to use this specific vague language to charge rightwing folks who utter hate speech, on the grounds that it is unwholesome before children and Twitter offers evidence that there exist people who fetishize its performance into a sexually gratifying act.",
-    "likes": 6,
+    "likes": 7,
     "reposts": 1,
     "replies": 1,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3w63r7zx22w"
@@ -368,7 +599,7 @@
     "author": "robertkelchen.com",
     "created": "2026-12-05T10:51:15.143Z",
     "text": "This WSJ opinion piece starts with critiques that at most are only relevant to a small group of wealthy research universities and liberal arts colleges. Community colleges and regional public universities are apparently not \"higher education.\"\n\nwww.wsj.com/opinion/high...",
-    "likes": 15,
+    "likes": 16,
     "reposts": 3,
     "replies": 0,
     "url": "https://bsky.app/profile/robertkelchen.com/post/3n3w54stiss22"
@@ -379,43 +610,10 @@
     "author": "apnews.com",
     "created": "2026-12-05T10:00:17Z",
     "text": "Flu season is intensifying, with over half the states reporting high levels of viral activity.",
-    "likes": 79,
-    "reposts": 35,
-    "replies": 7,
+    "likes": 89,
+    "reposts": 36,
+    "replies": 8,
     "url": "https://bsky.app/profile/apnews.com/post/3n3w2bowodj2h"
-  },
-  {
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3vvarhgsc2r",
-    "cid": "bafyreicmvvw6yin7whnclecotfzyqpasgivw6hjye3feucesf3ni3ehpn4",
-    "author": "apnews.com",
-    "created": "2026-12-05T08:30:17Z",
-    "text": "A video recorded by a drone attacking a house in central Mexico is capturing the country's attention, providing a rare window into the ever more sophisticated tools used by criminal cartels to war with rival groups and authorities.",
-    "likes": 44,
-    "reposts": 25,
-    "replies": 2,
-    "url": "https://bsky.app/profile/apnews.com/post/3n3vvarhgsc2r"
-  },
-  {
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3vsun5z632u",
-    "cid": "bafyreiesh5gkp2cnd3m6f6dogvmjwsrrxei6blwtzhceywnksmozowlng4",
-    "author": "apnews.com",
-    "created": "2026-12-05T07:47:43Z",
-    "text": "BREAKING: 5 people were killed and 950 rescued after an attack on a mining project in Pakistan, with two dozen still held hostage, an official says.",
-    "likes": 37,
-    "reposts": 16,
-    "replies": 1,
-    "url": "https://bsky.app/profile/apnews.com/post/3n3vsun5z632u"
-  },
-  {
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3vq7woqq225",
-    "cid": "bafyreiheg34yaw26osreeo6edrhia6uss6vtmzs7dsqed2metivn4vlxja",
-    "author": "apnews.com",
-    "created": "2026-12-05T07:00:21Z",
-    "text": "Nancy Drew showed generations of children who they could be. The teenage detective, who brought her friends on adventures in her zippy blue car, was fearless, resourceful and smart.",
-    "likes": 160,
-    "reposts": 27,
-    "replies": 15,
-    "url": "https://bsky.app/profile/apnews.com/post/3n3vq7woqq225"
   },
   {
     "uri": "at://did:plc:swpm6xlcgo5tbzlzs4vuzdbl/app.bsky.feed.post/3n3vnhpvkfk26",
@@ -445,32 +643,10 @@
     "author": "phranicholas.bsky.social",
     "created": "2026-12-05T05:43:00.857Z",
     "text": "Happy #Hanukkah First Night to all who celebrate. May the festival of lights bring love, peace and hope to your home and family \ud83d\udd4e\u2721\ufe0f",
-    "likes": 13,
+    "likes": 14,
     "reposts": 0,
     "replies": 1,
     "url": "https://bsky.app/profile/phranicholas.bsky.social/post/3n3vlvncjr22b"
-  },
-  {
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3vl6zaxm42k",
-    "cid": "bafyreib5lqeya3guc4yw7beukonkpklv56z7bm534db3f57zuis5c7fhly",
-    "author": "apnews.com",
-    "created": "2026-12-05T05:30:21Z",
-    "text": "In Orange Farm, South Africa, families are painting their homes purple to challenge stigma against people with disabilities.",
-    "likes": 118,
-    "reposts": 32,
-    "replies": 2,
-    "url": "https://bsky.app/profile/apnews.com/post/3n3vl6zaxm42k"
-  },
-  {
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3vkg5qhpu2u",
-    "cid": "bafyreifkrkthm6lmynh7gp2cndkn7jczy6kmimmttzhhp3mmehqkgzcdn4",
-    "author": "apnews.com",
-    "created": "2026-12-05T05:16:27Z",
-    "text": "Devon Dampier's fourth touchdown pass was a 5-yarder to Wayshawn Parker with two seconds left and No. 2 Utah rallied for a 34-33 win over No. 8 Texas Tech.",
-    "likes": 36,
-    "reposts": 5,
-    "replies": 2,
-    "url": "https://bsky.app/profile/apnews.com/post/3n3vkg5qhpu2u"
   },
   {
     "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3vjdtu4a222",
@@ -489,21 +665,10 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-05T04:47:50.480Z",
     "text": "Some men really do need someone to tell them they could just... do something different. Anybody out there starting to date, I cannot strongly enough suggest asking on date 1 \"What are three hobbies that you've never tried but would be down to?\" And then telling him at the end which should be date 2.",
-    "likes": 80,
+    "likes": 82,
     "reposts": 20,
     "replies": 2,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3visybc5c2w"
-  },
-  {
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3vi4puo5t2g",
-    "cid": "bafyreigscyve75chec5hf3pp3dmcg3ovxhdtc4uqvo5htunok2jwsdh35a",
-    "author": "apnews.com",
-    "created": "2026-12-05T04:35:23Z",
-    "text": "BREAKING: President Trump says Mike Waltz, who once mistakenly added a journalist to a Signal chat, will be his next press secretary.",
-    "likes": 406,
-    "reposts": 152,
-    "replies": 86,
-    "url": "https://bsky.app/profile/apnews.com/post/3n3vi4puo5t2g"
   },
   {
     "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3vi2quhfk22",
@@ -537,17 +702,6 @@
     "reposts": 1,
     "replies": 0,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n3vgb4v5ys2w"
-  },
-  {
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n3vg66bjbo2u",
-    "cid": "bafyreiho5dz3tbjxe6y32c6zdyu34l5r6o2ygbfh3hf2eizmjqf5wil3xm",
-    "author": "apnews.com",
-    "created": "2026-12-05T04:00:24Z",
-    "text": "Nvidia has missed a deadline for filing a quarterly report due to weaknesses in its internal controls over financial reporting.",
-    "likes": 143,
-    "reposts": 51,
-    "replies": 15,
-    "url": "https://bsky.app/profile/apnews.com/post/3n3vg66bjbo2u"
   },
   {
     "uri": "at://did:plc:n7llidtskrknpr6eg5em44gk/app.bsky.feed.post/3n3vg5nehn32l",
@@ -610,7 +764,7 @@
     "author": "robertkelchen.com",
     "created": "2026-12-05T02:43:11.513Z",
     "text": "The Chronicle of Higher Education got sold to a private equity firm, following in the footsteps of Inside Higher Ed. This is worth keeping an eye on.",
-    "likes": 115,
+    "likes": 118,
     "reposts": 79,
     "replies": 4,
     "url": "https://bsky.app/profile/robertkelchen.com/post/3n3vbu3rhdk2b"
@@ -625,17 +779,6 @@
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/reuning.bsky.social/post/3n3vb6sipcs2q"
-  },
-  {
-    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3vb5spijs2v",
-    "cid": "bafyreif2s2lvihdbu6l35nd6u2pktem7qsiyt3qho6vmqxvn75vnaccvoq",
-    "author": "garrt.bsky.social",
-    "created": "2026-12-05T02:30:43.814Z",
-    "text": "Even the bathroom graffiti here is cool",
-    "likes": 15,
-    "reposts": 0,
-    "replies": 1,
-    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3vb5spijs2v"
   },
   {
     "uri": "at://did:plc:54g26fa5n4p2uqwh7bsq2ftk/app.bsky.feed.post/3n3vb2j36mc2o",
@@ -704,17 +847,6 @@
     "url": "https://bsky.app/profile/edsource.org/post/3n3v7hn6erf2e"
   },
   {
-    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3v7bfieg22n",
-    "cid": "bafyreicpgz6xhowzg3t7xlw2cu256ekyyzqonof5ptprm7pkkoalqnjnda",
-    "author": "garrt.bsky.social",
-    "created": "2026-12-05T01:56:56.681Z",
-    "text": "I am once again out on assignment for @thetonearm.com, at Ypsi's legendary Regal Beagle Lounge to catch a monthly hip hop show called, \"The Dojo\"",
-    "likes": 17,
-    "reposts": 1,
-    "replies": 1,
-    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3v7bfieg22n"
-  },
-  {
     "uri": "at://did:plc:swpm6xlcgo5tbzlzs4vuzdbl/app.bsky.feed.post/3n3v72nwpsk2w",
     "cid": "bafyreiffdzu3axl4abx4a5yxjzpf4n245cvyuhqmg4hf5vemla53gual6u",
     "author": "gaudipern.bsky.social",
@@ -742,7 +874,7 @@
     "author": "noisyastronomer.com",
     "created": "2026-12-05T01:36:15.302Z",
     "text": "This. PhD programs can do SO much better at preparing graduate students to use their skills and talents in a wider range of careers. \n\nAnd... honestly, even provide future academics with needed skills like project management.",
-    "likes": 13,
+    "likes": 14,
     "reposts": 2,
     "replies": 1,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3v64fmagc2w"
@@ -810,7 +942,7 @@
     "text": "What the actual fuck",
     "likes": 6,
     "reposts": 0,
-    "replies": 2,
+    "replies": 3,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3v4b2iutc2i"
   },
   {
@@ -896,7 +1028,7 @@
     "author": "wrigleyfield.bsky.social",
     "created": "2026-12-04T23:10:17.742Z",
     "text": "This woman sounds cool as fuck and I can't wait to see what she does with this role\n\nImagine if political leadership roles were filled with people with backgrounds like this",
-    "likes": 50,
+    "likes": 51,
     "reposts": 6,
     "replies": 0,
     "url": "https://bsky.app/profile/wrigleyfield.bsky.social/post/3n3uvxfqqpk2q"
@@ -962,7 +1094,7 @@
     "author": "aflcio.org",
     "created": "2026-12-04T22:11:14.567285753Z",
     "text": "America\u2019s unions wish all members of our union family who celebrate a happy Hanukkah!",
-    "likes": 61,
+    "likes": 63,
     "reposts": 10,
     "replies": 1,
     "url": "https://bsky.app/profile/aflcio.org/post/3n3usnsq47c2c"
@@ -999,17 +1131,6 @@
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/2whbakgktu23z"
-  },
-  {
-    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3urvxcpc22h",
-    "cid": "bafyreiecz32vdpgvtktp6ft3jffopm6ty3umrxmhmd53ggebh7g5tnbety",
-    "author": "garrt.bsky.social",
-    "created": "2026-12-04T21:57:54.078Z",
-    "text": "I probably graded 350, and I still have about 100 left",
-    "likes": 7,
-    "reposts": 0,
-    "replies": 1,
-    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3urvxcpc22h"
   },
   {
     "uri": "at://did:plc:t246266smqkjxhwir7xpbl3o/app.bsky.feed.post/3n3urf4n7ok2h",
@@ -1050,8 +1171,8 @@
     "author": "aflcio.org",
     "created": "2026-12-04T21:30:11.750591252Z",
     "text": "The economy is losing jobs. Wages aren\u2019t keeping up with rising costs. This economy is broken for working people - who make this country run every day.",
-    "likes": 26,
-    "reposts": 5,
+    "likes": 28,
+    "reposts": 6,
     "replies": 2,
     "url": "https://bsky.app/profile/aflcio.org/post/3n3uqefywig2x"
   },
@@ -1094,8 +1215,8 @@
     "author": "aft.org",
     "created": "2026-12-04T21:03:41.045Z",
     "text": "Watch @hirono.senate.gov explain that Trump's federal voucher scheme risks creating a two-tiered education system: taxpayer-subsidized private schools for wealthy families & underfunded public schools for everyone else. \n\nEvery child deserves well-funded public schools.",
-    "likes": 8,
-    "reposts": 5,
+    "likes": 9,
+    "reposts": 6,
     "replies": 0,
     "url": "https://bsky.app/profile/aft.org/post/3n3uouyya3k2j"
   },
@@ -1117,7 +1238,7 @@
     "created": "2026-12-04T20:01:39.599Z",
     "text": "The United States ranks 54th in the world for immigrant share of population.\n\nHong Kong: 41% immigrant. Australia and New Zealand: nearly 30%. Canada: 22%. America: 14.8%. \n\nAmerica has one of the stingiest immigration policies in the world, says Cato\u2019s David J. Bier.",
     "likes": 4,
-    "reposts": 2,
+    "reposts": 3,
     "replies": 0,
     "url": "https://bsky.app/profile/cato.org/post/3n3ulg47e4u2u"
   },
@@ -1160,7 +1281,7 @@
     "author": "reuning.bsky.social",
     "created": "2026-12-04T19:53:07.827Z",
     "text": "That isn't the right use of \"hold her beer\"",
-    "likes": 6,
+    "likes": 7,
     "reposts": 0,
     "replies": 2,
     "url": "https://bsky.app/profile/reuning.bsky.social/post/3n3ukwtueek2u"
@@ -1171,8 +1292,8 @@
     "author": "aflcio.org",
     "created": "2026-12-04T19:50:57.875Z",
     "text": "Congratulations to our @wgaeast.bsky.social and MS NOW Union family on reaching a tentative agreement. When workers stand together in solidarity, we win! \u270a",
-    "likes": 19,
-    "reposts": 4,
+    "likes": 32,
+    "reposts": 5,
     "replies": 0,
     "url": "https://bsky.app/profile/aflcio.org/post/3n3uksxwtv226"
   },
@@ -1221,23 +1342,12 @@
     "url": "https://bsky.app/profile/wearecta.bsky.social/post/3n3uj3pgyax2y"
   },
   {
-    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3uiak6w6c2k",
-    "cid": "bafyreiffc3g2kvpky4i3vd3fpvshkka4loc7lxifpuqxwnhztqac6kzaiu",
-    "author": "garrt.bsky.social",
-    "created": "2026-12-04T19:04:52.006Z",
-    "text": "I'm trying not to think about how I've probably graded 200 assignments today and I'm not done",
-    "likes": 14,
-    "reposts": 0,
-    "replies": 4,
-    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3uiak6w6c2k"
-  },
-  {
     "uri": "at://did:plc:g4nirypnwb5p3zuapkkhe2jb/app.bsky.feed.post/3n3ui3uas522m",
     "cid": "bafyreif73xj22nlwgee75hcea2mrq7wpgwso3xq7losjw32frx4ojgm4ne",
     "author": "the74.bsky.social",
     "created": "2026-12-04T19:02:14.780Z",
     "text": "Educators, help us put together a teacher-approved holiday gift guide! \ud83c\udf81\n\nWhat\u2019s a gift from a student or family that\u2019s stuck with you over the years? What would you love to unwrap this holiday season?\n\nPlease let us know in this short survey \u2014 we want to hear it all! docs.google.com/forms/d/e/1F...",
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/the74.bsky.social/post/3n3ui3uas522m"
@@ -1259,21 +1369,10 @@
     "author": "reason.com",
     "created": "2026-12-04T18:58:47.740Z",
     "text": "\"The Reagan Library and its foundation are free to invite the man who single-handedly destroyed the Reagan foreign-policy legacy, but it is a sad metaphor for our time.\"",
-    "likes": 5,
+    "likes": 6,
     "reposts": 0,
     "replies": 2,
     "url": "https://bsky.app/profile/reason.com/post/3n3uhvosilk2l"
-  },
-  {
-    "uri": "at://did:plc:2vrbb5rfcqez75pn22ilh7i3/app.bsky.feed.post/3n3uh7ixrik2x",
-    "cid": "bafyreihnz2zwiwldwpazfa24reu2ud73l2sdpbxmph2j5whwjs7fscmyfq",
-    "author": "garrt.bsky.social",
-    "created": "2026-12-04T18:46:23.422Z",
-    "text": "The James Bond film \"Tomorrow Never Dies\" failed to dream big enough when it imagined the lengths an ultra-rich mogul would go to in order to shape international relations and challenge the state's monopoly on violence",
-    "likes": 10,
-    "reposts": 1,
-    "replies": 1,
-    "url": "https://bsky.app/profile/garrt.bsky.social/post/3n3uh7ixrik2x"
   },
   {
     "uri": "at://did:plc:bpbsj7npsunteidfzbb5mqhj/app.bsky.feed.post/3n3uh5qbnqc2y",
@@ -1318,17 +1417,6 @@
     "reposts": 2,
     "replies": 0,
     "url": "https://bsky.app/profile/insidehighered.com/post/3n3ug4vmjfq26"
-  },
-  {
-    "uri": "at://did:plc:yfjyxzzvqhjzkz6wtdxggmgd/app.bsky.feed.post/3n3ufdm6emk2r",
-    "cid": "bafyreietu7q7qhdpt32go2omqgzkapz5euzi4vpvop6kzcwmyzgaonssei",
-    "author": "reuning.bsky.social",
-    "created": "2026-12-04T18:12:53.522Z",
-    "text": "\"officially LOCK IN\" has the vibe of Michael Scott yelling \"I DECLARE BANKRUPTCY\"",
-    "likes": 3,
-    "reposts": 2,
-    "replies": 1,
-    "url": "https://bsky.app/profile/reuning.bsky.social/post/3n3ufdm6emk2r"
   },
   {
     "uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n3uetjyvus26",
@@ -1545,7 +1633,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-04T15:30:44.509Z",
     "text": "The quieter site is the one with the operating notes. Research, selected products, writing. A place to look up what is being built, without the theatre. / https://petrohrys.com",
-    "likes": 16,
+    "likes": 17,
     "reposts": 2,
     "replies": 0,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3u4bnuhecri"
@@ -1623,7 +1711,7 @@
     "created": "2026-12-04T14:20:01.2873153Z",
     "text": "Under the IRS\u2019s proposed tax rule, private colleges with race-conscious efforts could lose their taxexempt status. It\u2019s a troubling rule change for the nation\u2019s 17,000 private schools and colleges. https://chroni.cl/4A1Fm6u",
     "likes": 6,
-    "reposts": 9,
+    "reposts": 10,
     "replies": 0,
     "url": "https://bsky.app/profile/chronicle.com/post/3n3tyd7a7hy26"
   },
@@ -1644,7 +1732,7 @@
     "author": "the74.bsky.social",
     "created": "2026-12-04T14:06:46.079Z",
     "text": "Pondiscio: Teachers should demand evidence not only for classroom practices they doubt, but also for the cherished approaches they implement instead bit.ly/4BxmgXp",
-    "likes": 1,
+    "likes": 2,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/the74.bsky.social/post/3n3txliv7pm2r"
@@ -1666,8 +1754,8 @@
     "author": "chronicle.com",
     "created": "2026-12-04T13:55:55.53905312Z",
     "text": "The University of Iowa\u2019s civics center has no faculty, no recurring funding and no way to offer its own courses. Yet by 2028, every incoming undergraduate will be required to take classes through it. https://chroni.cl/3Y78xry",
-    "likes": 28,
-    "reposts": 10,
+    "likes": 32,
+    "reposts": 14,
     "replies": 2,
     "url": "https://bsky.app/profile/chronicle.com/post/3n3twy4i4ue2e"
   },
@@ -1754,7 +1842,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-04T12:25:37.508Z",
     "text": "$5 for the course. $12,000 for the leap.\r\n\r\nBen & Jerry's began in a renovated Burlington gas station in 1978, after a Penn State ice cream course. Of the startup budget, $4,000 was borrowed.\r\n\r\nLearn cheaply. Don't confuse that with starting for free.",
-    "likes": 35,
+    "likes": 37,
     "reposts": 4,
     "replies": 3,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3trwnfop2mk"
@@ -1809,7 +1897,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-04T09:28:39.199Z",
     "text": "!",
-    "likes": 13,
+    "likes": 15,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3ti26ypak2c"
@@ -1947,17 +2035,6 @@
     "url": "https://bsky.app/profile/edsource.org/post/3n3ssdjtesl2o"
   },
   {
-    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3sqzyrr3f23",
-    "cid": "bafyreia7fgt5oozgl75jogzlsbwcraqxrs6wo2dmtze54awemoxkqvdzpa",
-    "author": "insidehighered.com",
-    "created": "2026-12-04T02:36:56.606764591Z",
-    "text": "Law School Accreditation Decision Poses Threat to Veterans, Experts Say\n\nThe GI Bill can only be used at law schools approved by a federally recognized accreditor. If Trump officials follow through with a plan to strip recognition from the ABA\u2019s accrediting arm, that means... https://bit.ly/49EmO1m",
-    "likes": 0,
-    "reposts": 1,
-    "replies": 0,
-    "url": "https://bsky.app/profile/insidehighered.com/post/3n3sqzyrr3f23"
-  },
-  {
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3soyv433c2y",
     "cid": "bafyreicez4mmrhjyazxzrjbxxygvw7vr7vyyu7agpkpxxqki22gagjkh7y",
     "author": "calmatters.org",
@@ -2000,17 +2077,6 @@
     "reposts": 0,
     "replies": 2,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3smth5iac22"
-  },
-  {
-    "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n3slxgjwe222",
-    "cid": "bafyreig7zgesi4tnj2rr6ttrto7jxmowromisksljy5sov2sb2ohuu3yzm",
-    "author": "noisyastronomer.com",
-    "created": "2026-12-04T01:06:01.671Z",
-    "text": "Neat video!! This is all about the work that goes into making survey data usable to the rest of us. \n\n(And features one of my grad school classmates!)",
-    "likes": 2,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/noisyastronomer.com/post/3n3slxgjwe222"
   },
   {
     "uri": "at://did:plc:n7llidtskrknpr6eg5em44gk/app.bsky.feed.post/3n3slnnhcca2y",
@@ -2145,17 +2211,6 @@
     "url": "https://bsky.app/profile/wearecta.bsky.social/post/3n3sa7w24y72o"
   },
   {
-    "uri": "at://did:plc:vhl3hxl4qkpoyyu3knbf7n3c/app.bsky.feed.post/3n3sa6i34ii2m",
-    "cid": "bafyreid3fndwc2rbl3a4ozqygudsbxnsgj2cb7oqjmzlycbogddpshhgba",
-    "author": "cato.org",
-    "created": "2026-12-03T21:35:11.908920333Z",
-    "text": "Is the ubiquity of screens and social media really driving a mental health crisis in young people? Psychologist Adam Omary isn\u2019t so sure. \n\nFor Free Society, he sat down with Rikki Schlott to discuss the panic over screens, overdiagnosis, and \u201cbrain rot\u201d: https://ow.ly/23Ez510c1Co",
-    "likes": 3,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/cato.org/post/3n3sa6i34ii2m"
-  },
-  {
     "uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n3sa2kpb4d2p",
     "cid": "bafyreihjsh63bcveypmj4y6a357ojbtmiqh6bet5wh76rt7ztjd4d2dwvy",
     "author": "aflcio.org",
@@ -2222,17 +2277,6 @@
     "url": "https://bsky.app/profile/aft.org/post/3n3s6u273ls2y"
   },
   {
-    "uri": "at://did:plc:mcuho5grhqdn475uex62fr43/app.bsky.feed.post/3n3s5s7ju522g",
-    "cid": "bafyreibeptt7vgt6y52jt2movgt25g2fgro27bjwacungr5piw23qdxa44",
-    "author": "oftunion.bsky.social",
-    "created": "2026-12-03T20:52:34.172Z",
-    "text": "\u201c[ @ohiouniversity.bsky.social is] in a protracted legal battle that more or less puts a lot of money into an effort that at the end of the day doesn\u2019t benefit faculty, students or much of anybody,\u201d \u2014 Bryan Rupert, OU anthropology assistant professor\n\nRead more from @matternews.bsky.social:",
-    "likes": 11,
-    "reposts": 5,
-    "replies": 1,
-    "url": "https://bsky.app/profile/oftunion.bsky.social/post/3n3s5s7ju522g"
-  },
-  {
     "uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n3s5n5njms2e",
     "cid": "bafyreidczoqezsiwesl4b6r6ui3tzopd2ejm6bbfvreu44t4jdzrtk656u",
     "author": "aflcio.org",
@@ -2253,17 +2297,6 @@
     "reposts": 3,
     "replies": 0,
     "url": "https://bsky.app/profile/wrigleyfield.bsky.social/post/3n3s3boph6s27"
-  },
-  {
-    "uri": "at://did:plc:vhl3hxl4qkpoyyu3knbf7n3c/app.bsky.feed.post/3n3s2wwx4ad2b",
-    "cid": "bafyreif6kbqylw2w3lk623f266rigv33kdxfb6gsdb435ihhvysn2hragq",
-    "author": "cato.org",
-    "created": "2026-12-03T20:01:31.349Z",
-    "text": "\u201cAmerican businesses and American consumers pay American tariffs.\u201d Vice President Mike Pence at Cato \u2014 on tariffs, and how central trade was to the American founding.\n\nWatch the full conversation on our YouTube: https://youtu.be/A8q8T6u9ZYQ ",
-    "likes": 2,
-    "reposts": 0,
-    "replies": 3,
-    "url": "https://bsky.app/profile/cato.org/post/3n3s2wwx4ad2b"
   },
   {
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3s2upleso23",
@@ -2431,17 +2464,6 @@
     "url": "https://bsky.app/profile/chronicle.com/post/3n3rqtyqs2a2j"
   },
   {
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3rqstwm6m2f",
-    "cid": "bafyreiemcwgkncnsq3nqh3hwkjltg73uvl4p7ttaeblyk6aajtvqhjhsau",
-    "author": "calmatters.org",
-    "created": "2026-12-03T17:00:16Z",
-    "text": "Opinoin | With the Olympics fast approaching, the prospect of removing the city\u2019s top law enforcement officer and launching a protracted search for a successor is a lot for a new mayor to take on. cal.news/4tFwr9A\n\n\ud83d\udcdd Jim Newton\n\ud83d\udcf7 Jae C. Hong, AP",
-    "likes": 2,
-    "reposts": 0,
-    "replies": 5,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n3rqstwm6m2f"
-  },
-  {
     "uri": "at://did:plc:wxe5an4dcpats6co2q7h4lym/app.bsky.feed.post/3n3rolqcdis2j",
     "cid": "bafyreifs7xq2mfcx6gg5qiwpsz6m7snzkpm6zyuo7tvc3jbsgwj22barwy",
     "author": "jakobmcwhinney.bsky.social",
@@ -2491,7 +2513,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-03T15:30:37.915Z",
     "text": "Start with the file, not an upload you didn't want. Web tools process locally. The iOS and Android app edits, converts, signs and scans. One product. / https://pdfeditconvert.top / https://play.google.com/store/apps/details?id=com.helperg.editor.documents / https://apps.apple.com/app/id6747341672",
-    "likes": 19,
+    "likes": 21,
     "reposts": 0,
     "replies": 0,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3rlsk4hvsey"
@@ -2513,7 +2535,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-03T14:56:35.176Z",
     "text": "!",
-    "likes": 13,
+    "likes": 15,
     "reposts": 0,
     "replies": 1,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3rjvnyzm22l"
@@ -2546,7 +2568,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-03T13:45:38.557Z",
     "text": "Netflix's first delivery network: the post office.\r\n\r\nCo-founder Marc Randolph recalls roughly 100 customer DVDs being mailed on April 14, 1998.\r\n\r\nStreaming wasn't the starting line.\r\n\r\nYour first delivery model doesn't have to be your last. #startups",
-    "likes": 28,
+    "likes": 30,
     "reposts": 0,
     "replies": 1,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3rfwsld4cgp"
@@ -2689,7 +2711,7 @@
     "author": "barkerpress.bsky.social",
     "created": "2026-12-03T00:03:51.155Z",
     "text": "Christmas Printable Notebook!\n\n#Printable #Download #Notebook #Christmas #Publishing #Booksky #ViralSky #FYP\n\nolivebarker.com/b/b5i0Y",
-    "likes": 8,
+    "likes": 9,
     "reposts": 1,
     "replies": 0,
     "url": "https://bsky.app/profile/barkerpress.bsky.social/post/3n3pxzdetds2n"
@@ -2759,17 +2781,6 @@
     "reposts": 0,
     "replies": 1,
     "url": "https://bsky.app/profile/faccc.bsky.social/post/3n3pqxdmlz223"
-  },
-  {
-    "uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n3po2azjgm2j",
-    "cid": "bafyreiflxyuw6bum3nky6mjnkigxqm7zqhjbpulqxgvqky43qph3j5vcry",
-    "author": "aflcio.org",
-    "created": "2026-12-02T21:05:24.797220209Z",
-    "text": "We\u2019re proud of our @maineaflcio.bsky.social Eastern Maine Labor Council family, who built a greenhouse on the side of their union hall to organize around food justice issues, build power and make sure working people have access to healthy food.\n\nSolidarity extends past the workplace!",
-    "likes": 32,
-    "reposts": 6,
-    "replies": 0,
-    "url": "https://bsky.app/profile/aflcio.org/post/3n3po2azjgm2j"
   },
   {
     "uri": "at://did:plc:56dfye6os3rj65ehngoivxx2/app.bsky.feed.post/3n3pmlo2xp22n",
@@ -2981,17 +2992,6 @@
     "url": "https://bsky.app/profile/drdrtsai.bsky.social/post/3n3p6z6gddt2d"
   },
   {
-    "uri": "at://did:plc:vq77pge73tu6rdcciqz6jqbb/app.bsky.feed.post/3n3p6vcg2cs2m",
-    "cid": "bafyreicgfsgdbbmdlsjyfcabqzodvrsmsggzb3f72bu6gmbby6jruqtyaa",
-    "author": "wrigleyfield.bsky.social",
-    "created": "2026-12-02T16:34:12.382Z",
-    "text": "It\u2019s a pleasure to have the editor in this R&R demand more justification for the existing sensitivity analyses rather than demand endlessly adding more.",
-    "likes": 7,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/wrigleyfield.bsky.social/post/3n3p6vcg2cs2m"
-  },
-  {
     "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3p4z6jge52e",
     "cid": "bafyreid4wtzhjkvsog6ldwop2e25opwn3hfmwaxgrhtdt6ajyiu36lcvle",
     "author": "chronicle.com",
@@ -3030,7 +3030,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-02T15:30:52.451Z",
     "text": "Invoices in one tool, expenses in another, the year-end folder in a third story: that is how finance work fails. Cash Workspace is one install \u2014 invoices, expenses, forecasts, fiscal folders, accountant-ready exports. / https://www.cashworkspace.com",
-    "likes": 38,
+    "likes": 39,
     "reposts": 1,
     "replies": 1,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3p3e2jd7ssm"
@@ -3129,7 +3129,7 @@
     "author": "petrohrys.com",
     "created": "2026-12-02T13:20:38.724Z",
     "text": "Before the cars: bicycles powered by surplus radio engines.\r\n\r\nIn 1946, Soichiro Honda adapted radio-generator engines for bicycles in postwar Japan.\r\n\r\nExisting technology. A different job. A real transport need.\r\n\r\nInnovation doesn't always require inventing the parts.",
-    "likes": 152,
+    "likes": 153,
     "reposts": 13,
     "replies": 1,
     "url": "https://bsky.app/profile/petrohrys.com/post/3n3ou36rch2ol"
@@ -3265,137 +3265,5 @@
     "reposts": 3,
     "replies": 0,
     "url": "https://bsky.app/profile/afscme.bsky.social/post/3n3n4qgwxks23"
-  },
-  {
-    "uri": "at://did:plc:3a2boyuqqdv3igi2lzfqkiul/app.bsky.feed.post/3n3mzovtmt223",
-    "cid": "bafyreiezeoqu5ef65cmg4zuys2cri6e4pc5fjxlnst6jweaayd6niotj54",
-    "author": "apscuf.org",
-    "created": "2026-12-01T19:55:49.684Z",
-    "text": "\u201cThe state has just not met its responsibility to our students. We think that it\u2019s time for the state to do its job.\u201d \u2014APSCUF President @kmmash.bsky.social \n\n#AffordableCollegeNow\n\nwww.publicsource.org/pennsylvania...",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/apscuf.org/post/3n3mzovtmt223"
-  },
-  {
-    "uri": "at://did:plc:u6kmx3qvgzhmik3x7lwkhlme/app.bsky.feed.post/3n3myquldaf2a",
-    "cid": "bafyreighxxjmyodcohbxuo6kdlgery4ygba6rwmzbeq4varrjk2hzaimuu",
-    "author": "wearecta.bsky.social",
-    "created": "2026-12-01T19:39:01.715784971Z",
-    "text": "Superintendent-elect Richard Barrera outlines his vision for California public schools. \n\nWatch the full interview here: https://bit.ly/4CBQqtK",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/wearecta.bsky.social/post/3n3myquldaf2a"
-  },
-  {
-    "uri": "at://did:plc:3a2boyuqqdv3igi2lzfqkiul/app.bsky.feed.post/3n3mybcyeks22",
-    "cid": "bafyreiaqqvnfayquuyqorg6m3umr4c4d4havzgi4z6f63miqjnamwgaogm",
-    "author": "apscuf.org",
-    "created": "2026-12-01T19:30:19.967Z",
-    "text": "Hundreds rally to save Mansfield campus amid PASSHE plan #SaveMansfield\n\nwww.abc27.com/pennsylvania...",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/apscuf.org/post/3n3mybcyeks22"
-  },
-  {
-    "uri": "at://did:plc:g4nirypnwb5p3zuapkkhe2jb/app.bsky.feed.post/3n3mxuefd572n",
-    "cid": "bafyreiebnktar5zgkescguuctyfn77yglo5jlb6ubzb5pod526y7quzrqi",
-    "author": "the74.bsky.social",
-    "created": "2026-12-01T19:23:05.216Z",
-    "text": "Aldeman: My new analysis of performance scores, adjusted for demographics, shows whether kids will likely get better academics \u2014 or worse bit.ly/4jigcdz",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/the74.bsky.social/post/3n3mxuefd572n"
-  },
-  {
-    "uri": "at://did:plc:mnm4mcooyknue6u3yswglgzl/app.bsky.feed.post/3n3mwqkepa226",
-    "cid": "bafyreicleppcpfndlpmvzun5c2xps2p3e4cvesdvnxup7bz46vhrerkbpi",
-    "author": "reason.com",
-    "created": "2026-12-01T19:03:03.544Z",
-    "text": "The government is telling the Supreme Court that a judge doesn't need to review its electronic border searches because the feds' own safeguards are good enough.",
-    "likes": 23,
-    "reposts": 9,
-    "replies": 2,
-    "url": "https://bsky.app/profile/reason.com/post/3n3mwqkepa226"
-  },
-  {
-    "uri": "at://did:plc:yk4kuw6mfktyv4pdcfetxfaw/app.bsky.feed.post/3n3muvmpdfk2t",
-    "cid": "bafyreifjbvlvgq7fy2cunyzsycmtous3iq7jz734q67gdlfbweezfbttza",
-    "author": "lonegadfly.bsky.social",
-    "created": "2026-12-01T18:30:06.270Z",
-    "text": "The corruption in Washington is deeeeeeeeep.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/lonegadfly.bsky.social/post/3n3muvmpdfk2t"
-  },
-  {
-    "uri": "at://did:plc:b473sk2zkpbr7u4uarlwe6cd/app.bsky.feed.post/3n3mu6awkp22b",
-    "cid": "bafyreih2dkzpptatgwh3kttp3kep5xkt4elxoypyvhr65hr6n4ap5awxly",
-    "author": "faccc.bsky.social",
-    "created": "2026-12-01T18:17:02.177Z",
-    "text": "When faculty thrive, students thrive. This #GivingTuesday, consider donating to the FACCC Education Institute. Your generosity helps provide professional development, educational resources, research, and opportunities for California community college faculty to connect, learn, and grow.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 1,
-    "url": "https://bsky.app/profile/faccc.bsky.social/post/3n3mu6awkp22b"
-  },
-  {
-    "uri": "at://did:plc:khcyvlfakmcsc2kmnbb3yv2x/app.bsky.feed.post/3n3mt4rr6ps22",
-    "cid": "bafyreigl2xjd2a6xoijdubshpo4ycbwy6hcprxaxdgxvngbahzseh55jzm",
-    "author": "kwhyphens.bsky.social",
-    "created": "2026-12-01T17:58:18.966Z",
-    "text": "Democrats fumble (predictably) AND the best scrooge passes away at the start of xmas month?\n\nBoo, universe! Boo!",
-    "likes": 1,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/kwhyphens.bsky.social/post/3n3mt4rr6ps22"
-  },
-  {
-    "uri": "at://did:plc:khcyvlfakmcsc2kmnbb3yv2x/app.bsky.feed.post/3n3msv2z3w222",
-    "cid": "bafyreihmxi7yfzhzk3kan247ceiqxdjnkpsi46tw4ykz6nxpgbqyk33554",
-    "author": "kwhyphens.bsky.social",
-    "created": "2026-12-01T17:54:00.238Z",
-    "text": "They don't like us and think that politics is more 'complicated' than a mere civilian could understand. I think it's that simple.",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/kwhyphens.bsky.social/post/3n3msv2z3w222"
-  },
-  {
-    "uri": "at://did:plc:54g26fa5n4p2uqwh7bsq2ftk/app.bsky.feed.post/3n3mslbqisk2k",
-    "cid": "bafyreid6rvlrs2zljrmq3eq3siwv2hhdh65qhs4ieu37yolh4wztj47b4y",
-    "author": "silkyweineck.bsky.social",
-    "created": "2026-12-01T17:48:31.751Z",
-    "text": "I baked Westphalian pumpernickel. It\u2019s a four day process, and it\u2019s wonderful. \n\nMy Madeleine.",
-    "likes": 11,
-    "reposts": 1,
-    "replies": 1,
-    "url": "https://bsky.app/profile/silkyweineck.bsky.social/post/3n3mslbqisk2k"
-  },
-  {
-    "uri": "at://did:plc:g4nirypnwb5p3zuapkkhe2jb/app.bsky.feed.post/3n3mqjz7kyj2r",
-    "cid": "bafyreiaavu43i2ioox2tw35zoevexyb4yrcwpobbenppnbsxgthflmzdim",
-    "author": "the74.bsky.social",
-    "created": "2026-12-01T17:12:01.755Z",
-    "text": "Tracey-Mooney & Moon: Students who feel connected to their schools are more likely to attend, and to reveal what barriers need to be addressed bit.ly/4lmRFXr",
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0,
-    "url": "https://bsky.app/profile/the74.bsky.social/post/3n3mqjz7kyj2r"
-  },
-  {
-    "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3mpvuxstr2i",
-    "cid": "bafyreievtemmnqsuavq3v4kx2gtejylutudelfdbb5fwbonp6qpuaiff3i",
-    "author": "chronicle.com",
-    "created": "2026-12-01T17:00:46.224625924Z",
-    "text": "The incoming president of the University of Michigan at Ann Arbor is already facing calls to resign over the college's athletic-director hiring reversal. Get the latest here: https://chroni.cl/4tDV5Y8",
-    "likes": 3,
-    "reposts": 1,
-    "replies": 1,
-    "url": "https://bsky.app/profile/chronicle.com/post/3n3mpvuxstr2i"
   }
 ]

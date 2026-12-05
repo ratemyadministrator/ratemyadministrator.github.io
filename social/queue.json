@@ -103,14 +103,6 @@
     "kind": "editorial"
   },
   {
-    "id": "card-directory-stat",
-    "kind": "site",
-    "not_before": "2026-11-27",
-    "text": "Find your college and see who's listed, including many of the directors and managers staff report to.\n\nhttps://ratemyadministrator.github.io/\n\n#HigherEd #ClassifiedStaff",
-    "image": "social/images/rma-directory-stat.png",
-    "alt": "Card: DIRECTORY UPDATE. 5,000+ college administrators and trustees listed. Deans, VPs, presidents, chancellors and board members. Rate how they treat people and how they run things. Footer: ratemyadministrator.github.io, @ratemyadmin.bsky.social"
-  },
-  {
     "id": "win-perb-ucb-review-file",
     "kind": "win",
     "not_before": "2026-12-01",
