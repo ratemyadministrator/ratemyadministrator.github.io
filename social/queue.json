@@ -206,5 +206,53 @@
     ],
     "image": "media/guides/who-evaluates-your-dean.jpg",
     "alt": "Who evaluates your dean? University of Michigan: faculty rate leaders every year. George Mason University: annual faculty scorecards. Miami University (Ohio): board suspended it in 2023. Many colleges: no regular faculty review."
+  },
+  {
+    "id": "win-uw-reges-settlement",
+    "kind": "win",
+    "not_before": "2026-12-06",
+    "text": "A free speech win for a professor: in September the University of Washington paid Stuart Reges $600,000 to settle, after the Ninth Circuit held administrators liable for First Amendment retaliation over a statement in his syllabus. FIRE reports\n\n#AcademicSky",
+    "links": [
+      {
+        "text": "FIRE reports",
+        "url": "https://www.fire.org/news/washington-professor-who-parodied-university-land-acknowledgment-wins-600k-settlement"
+      }
+    ]
+  },
+  {
+    "id": "kyr-cpra-10-days",
+    "kind": "know-your-rights",
+    "not_before": "2026-12-08",
+    "text": "California public colleges answer to the Public Records Act. Ask in writing for a record, such as an administrator's contract, and the agency generally has 10 days to say whether it has disclosable records. Extensions are limited. Gov. Code 7922.535\n\n#HigherEd",
+    "links": [
+      {
+        "text": "Gov. Code 7922.535",
+        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7922.535"
+      }
+    ]
+  },
+  {
+    "id": "question-publish-evals",
+    "kind": "question",
+    "not_before": "2026-12-09",
+    "text": "If your college evaluates administrators, do the people who filled out the survey ever hear what came of it?\n\nWhat would you want reported back?\n\n#AcademicSky"
+  },
+  {
+    "id": "ed-right-speech",
+    "kind": "editorial",
+    "not_before": "2026-12-12",
+    "text": "A fair test of a leader is how they speak to someone who can't push back. Honest, plain and respectful costs nothing, and the people on the receiving end remember which one they got.\n\n#HigherEd"
+  },
+  {
+    "id": "spotlight-ortiz-ivc",
+    "kind": "spotlight",
+    "not_before": "2026-12-14",
+    "text": "Classified professionals keep colleges running. Congratulations to Desiree Ortiz of Irvine Valley College, named a 2026 California Community Colleges Classified Employee of the Year. Read the announcement\n\n#ClassifiedStaff",
+    "links": [
+      {
+        "text": "Read the announcement",
+        "url": "https://www.socccd.edu/news/socccd-employee-desiree-ortiz-honored-statewide-classified-employee-year-award"
+      }
+    ]
   }
 ]
