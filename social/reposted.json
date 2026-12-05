@@ -365,5 +365,24 @@
     "post_url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3ubpoy2ms2v",
     "at": "2026-12-04T17:08:03.870279Z",
     "result": "quoted"
+  },
+  {
+    "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3u3vnemgw2a",
+    "cid": "bafyreigierk5zuylqb2vpptavgxy5ewxggrlugc75dde6nuqg2pnelqk7q",
+    "author": "chronicle.com",
+    "url": "https://bsky.app/profile/chronicle.com/post/3n3u3vnemgw2a",
+    "text": "Transfer rules shape what gets taught. Faculty belong in the room while they're written, not just briefed after.",
+    "post_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3wref2npn2v",
+    "post_url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3wref2npn2v",
+    "at": "2026-12-05T16:53:23.427165Z",
+    "result": "quoted"
+  },
+  {
+    "uri": "at://did:plc:ysdibsjglggly2lpmoekupxd/app.bsky.feed.post/3n3uh2vckhk2q",
+    "cid": "bafyreigkngnvlyhy2snuhntvwn73qa3pcp3ahtjkjcey6jdsii3pbz6sja",
+    "author": "psc-cuny.org",
+    "url": "https://bsky.app/profile/psc-cuny.org/post/3n3uh2vckhk2q",
+    "at": "2026-12-05T16:53:24.061509Z",
+    "result": "reposted"
   }
 ]
