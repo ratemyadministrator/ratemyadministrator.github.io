@@ -47,5 +47,17 @@
     "root_cid": "bafyreifbji7ffasymbu6u2s35ykiepesqsgxqxhp43732omd75xtyhande",
     "answered": true,
     "url": "https://bsky.app/profile/polyarti.bsky.social/post/3n3ry2sne7r2d"
+  },
+  {
+    "uri": "at://did:plc:3ukfbpama7fxpr3uqrq3m7z3/app.bsky.feed.post/3n3uie3lywp2f",
+    "cid": "bafyreiaqy2sdagj6ay55rtgewlbbqgnnq5nmdo6sr4uu2wnqv5vgdrigge",
+    "reason": "reply",
+    "author": "polyarti.bsky.social",
+    "text": "Agreed, \"whoever is still around after five\" is not a job title. The pilot plan should name the person, their paid hours for checking, and who covers when they're away. Otherwise the backup plan is just the next kindest colleague.",
+    "at": "2026-12-04T19:06:50.701Z",
+    "root_uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3pfosjwes2b",
+    "root_cid": "bafyreifbji7ffasymbu6u2s35ykiepesqsgxqxhp43732omd75xtyhande",
+    "answered": false,
+    "url": "https://bsky.app/profile/polyarti.bsky.social/post/3n3uie3lywp2f"
   }
 ]
