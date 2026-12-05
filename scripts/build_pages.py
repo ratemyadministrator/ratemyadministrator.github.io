@@ -249,7 +249,7 @@ def page(title, desc, path, body, jsonld=None, intro=True, image=None):
 <header><a href="/">RATE MY<b>ADMINISTRATOR</b></a></header><main>
 {INTRO if intro else ""}{body}
 <footer>Rate My Administrator is an independent project, not affiliated with any college, district or union.
-Reviews are anonymous opinions of the people who posted them. <a href="/#how">How it works, terms and removal requests</a> · <a href="/guides/faq/">FAQ</a> · <a href="/guides/how-to-post-safely/">How to post safely (video)</a> · <a href="https://bsky.app/profile/ratemyadmin.bsky.social" rel="noopener noreferrer">Follow on Bluesky</a> · <a href="/guides/what-is-shared-governance/">What shared governance means</a> · <a href="/guides/who-evaluates-your-dean/">Who evaluates your dean?</a>.</footer>
+Reviews are anonymous opinions of the people who posted them. <a href="/#how">How it works, terms and removal requests</a> · <a href="/guides/faq/">FAQ</a> · <a href="/guides/how-to-post-safely/">How to post safely (video)</a> · <a href="https://bsky.app/profile/ratemyadmin.bsky.social" rel="noopener noreferrer">Follow on Bluesky</a> · <a href="/guides/">Articles and guides</a>.</footer>
 </main></body></html>"""
 
 
@@ -367,6 +367,34 @@ def main():
         path = f"/guides/{slug}/"
         write(path, page(title, desc, path, body, extra[0] if extra else None, extra[1] if len(extra) > 1 else True, extra[2] if len(extra) > 2 else None))
         urls.append((SITE + path, today))
+
+    # Articles and guides index, plus latest.json for the home page card
+    arts, guides = [], []
+    for slug, title, desc, body, *extra in GUIDES:
+        short = title.split(" | ")[0]
+        ld = extra[0] if extra else None
+        if len(extra) > 2 and extra[2]:
+            arts.append({"slug": slug, "title": re.sub(r"<[^>]+>", "", (ld or {}).get("headline") or short), "desc": desc,
+                         "image": extra[2], "date": (ld or {}).get("datePublished", "")})
+        else:
+            guides.append((slug, short, desc))
+    arts.sort(key=lambda a: a["date"], reverse=True)
+    def nice(d):
+        try:
+            return datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
+        except Exception:
+            return ""
+    art_html = "".join(f'<a class="art" href="/guides/{a["slug"]}/"><img src="{a["image"]}" alt="" width="1200" height="675" loading="lazy">'
+                       f'<span><b>{esc(a["title"])}</b><span class="t">{nice(a["date"])}</span><span class="t">{esc(a["desc"])}</span></span></a>' for a in arts)
+    g_html = "".join(f'<li><a href="/guides/{g}/">{esc(t)}</a><div class="t">{esc(d)}</div></li>' for g, t, d in guides)
+    write("/guides/", page("Articles and guides | Rate My Administrator",
+                           "Articles and plain-language guides on administrator accountability, shared governance, faculty rights and posting anonymous reviews safely.",
+                           "/guides/", '<style>.art{display:flex;flex-direction:column;gap:8px;color:inherit;text-decoration:none;margin:0 0 22px}.art img{width:100%;height:auto;border-radius:12px}.art b{font-size:19px}.art:hover b{text-decoration:underline}.art .t{display:block;margin-top:3px}</style>'
+                           f'<h1>Articles and guides</h1><p class="sub">New articles every week on how colleges are run and how faculty and staff can hold leaders accountable.</p>'
+                           f'<h2>Articles</h2>{art_html}<h2>Guides</h2><ul class="list">{g_html}</ul>'))
+    urls.append((SITE + "/guides/", today))
+    with open(os.path.join(ROOT, "guides", "latest.json"), "w") as f:
+        json.dump(arts[:3], f)
 
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')

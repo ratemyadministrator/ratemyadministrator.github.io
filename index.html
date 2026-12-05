@@ -332,6 +332,7 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
     <p>Faculty, staff, students and community members review the deans, vice presidents, presidents, chancellors, and board trustees who run their colleges. Post anonymously: no account, no email, no name.</p>
     <div class="statline"><span><b class="num" id="st-inst">0</b> institutions</span><span><b class="num" id="st-admins">0</b> administrators</span><span><b class="num" id="st-reviews">0</b> reviews</span></div>
   </div>
+  <div class="card follow" id="latest-art" hidden><a href="/guides/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z M8 9h8 M8 13h8 M8 17h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b id="latest-art-t">Latest article</b><span class="fold-hint" id="latest-art-d">Articles and guides</span></span></a></div>
   <label class="search"><svg class="icon"><use href="#i-search"/></svg><input id="lb-q" type="search" placeholder="Search administrator, title, or institution" autocomplete="off"></label>
   <div class="chips" id="lb-type" role="group" aria-label="Institution type">
     <button class="chip" data-t="" aria-pressed="true">All</button>
@@ -459,11 +460,13 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
     </ul>
   </details>
   <details class="card fold" id="guides">
-    <summary><span><h2 style="font-size:16px;margin:0">Guides</h2><span class="fold-hint">Plain-language explainers</span></span><svg class="icon fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <summary><span><h2 style="font-size:16px;margin:0">Articles and guides</h2><span class="fold-hint">A new article every week</span></span><svg class="icon fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <ul class="lim">
       <li><a href="/guides/faq/">Questions and answers</a>: anonymity, who can post, moderation and removals.</li>
       <li><a href="/guides/how-to-post-safely/">How to post a review safely (video)</a>: the two-minute walkthrough with every step and safety tip written out.</li>
       <li><a href="/guides/what-is-shared-governance/">What shared governance means</a>: what California law requires and how to tell real consultation from a rubber stamp.</li>
+      <li><a href="/guides/who-evaluates-your-dean/">Who evaluates your dean?</a>: where faculty rate their leaders every year, and where boards stopped it.</li>
+      <li><a href="/guides/"><b>All articles and guides</b></a>: a new article every week.</li>
     </ul>
   </details>
   <details class="card fold" id="terms">
@@ -1023,6 +1026,16 @@ route();
 loadDirectory();
 connect();
 })();
+
+// Latest article card (built nightly into /guides/latest.json)
+fetch("/guides/latest.json").then(r => r.ok ? r.json() : []).then(a => {
+  if (!a || !a.length) return;
+  const box = document.getElementById("latest-art");
+  box.querySelector("a").href = "/guides/" + a[0].slug + "/";
+  document.getElementById("latest-art-t").textContent = "New article: " + a[0].title;
+  document.getElementById("latest-art-d").textContent = a[0].desc;
+  box.hidden = false;
+}).catch(() => {});
 </script>
 </body>
 </html>

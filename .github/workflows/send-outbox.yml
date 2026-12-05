@@ -3,7 +3,7 @@ name: Send outreach email
 # Sends queued emails from the private email_outbox table through Gmail, links unchanged.
 on:
   schedule:
-    - cron: "17 14,16,18,20,22 * * 1-5"   # weekdays, about 6 AM to 2 PM Pacific
+    - cron: "17 14,16,18,20,22 * * *"   # weekdays, about 6 AM to 2 PM Pacific
   workflow_dispatch:
 
 permissions:
