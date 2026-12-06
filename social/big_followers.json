@@ -606,5 +606,613 @@
     "has_image": true
    }
   ]
+ },
+ "larrycebula.bsky.social": {
+  "name": "Larry Cebula",
+  "followers": 3996,
+  "bio": "\"The Lightning Rod of Weirdness.\" Public historian, bicyclist, noted bon vivant. Taking a break from politics so if I unfollow you that's why.",
+  "checked": "2026-12-06T03:40:20.676809+00:00",
+  "recent": [
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "I had six meetings today and wrote two memos and I am pretty sure I am doing full professor all wrong. #AcademicSky",
+    "likes": 3,
+    "reposts": 0,
+    "at": "2026-12-03",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "1) My university library website has a \"talk to a librarian\" chat window that pops up--even at 2 a.m., I discovered one night before a grant deadline. Next time I met a librarian I asked if that was a bot. No! There's a reciprocal agreement with libraries in different time zones.\n\n#AcademicSky",
+    "likes": 85,
+    "reposts": 14,
+    "at": "2026-12-02",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Friends,  the answer is to install the Claude Chrome extension. Then login to whatever and ask Claude to run your search and repost back. I used it today in JSTOR, handwritten census forms in Family Search, the impenetrable finding aid at a local museum, and Newspapers dot Com. #Skystorians",
+    "likes": 3,
+    "reposts": 0,
+    "at": "2026-12-01",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "I didn't know this.",
+    "likes": 2,
+    "reposts": 0,
+    "at": "2026-12-01",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "gracekind.net",
+    "text": "Something terrible is about to happen to vagueposters",
+    "likes": 488,
+    "reposts": 52,
+    "at": "2026-12-01",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "jtbutthead.bsky.social",
+    "text": "RIP Mike Love, we'll always have the nachos story",
+    "likes": 5592,
+    "reposts": 1069,
+    "at": "2026-11-29",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Question. I am a historian who is AI curious. I want to use it as a research assistant. However, I cannot get AI to access two of the main databases that I use, JSTOR and newspapers.com. Does anyone have a workaround? #AI #AcademicSky #SkyStorians",
+    "likes": 1,
+    "reposts": 0,
+    "at": "2026-11-27",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "This is amazing. #SkyStorians\n\ngenerativehistory.substack.com/p/gpt-62-ast...",
+    "likes": 0,
+    "reposts": 0,
+    "at": "2026-11-27",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "ohrobin.bsky.social",
+    "text": "Watching a Korean guy learn to make tacos for his Mexican girlfriend is the future the left wants.",
+    "likes": 6886,
+    "reposts": 1104,
+    "at": "2026-11-27",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "nshibley.bsky.social",
+    "text": "Allow me to recommend vdarchive.newmedialab.cuny.edu",
+    "likes": 20,
+    "reposts": 6,
+    "at": "2026-11-22",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "My administrator, surveying a program that I built: \"Wow, this is working great! Who could have guessed that this would be so successful?!\"\n\nMe, internally: \"ME!!! I FUCKING DID!!!! THAT'S WHO!!!!\"\n\nMe, out loud: \"Well we could not have done it without your support!\"\n\n#AcademicSky",
+    "likes": 15,
+    "reposts": 1,
+    "at": "2026-11-18",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Bartender, out of nowhere: You know, Larry, Pablo Picasso was never called an asshole.\n\nMe, suddenly sitting up straight: The girls would turn the color of an avocado when he drove down the street in his Eldorado!\n\nTogether: Though he was only 5'3\", girls could not resist his stare! Etc.",
+    "likes": 6,
+    "reposts": 0,
+    "at": "2026-11-18",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "So much of the discussion about AI in the humanities gets stuck at \"How do I keep students from cheating in my classes?\"\n\nMeanwhile, some people are diving in and doing cool shit. I need to explore more of this. #AcademicSky #DigitalHumanities",
+    "likes": 1,
+    "reposts": 0,
+    "at": "2026-11-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "I'm trying to get back into regular running, but I need to start earlier, it gets dark so quick this time of year.",
+    "likes": 5,
+    "reposts": 0,
+    "at": "2026-11-17",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "You have to eat trail mix one random handful at a time. No picking out just the chocolate chips or whatever.",
+    "likes": 12,
+    "reposts": 1,
+    "at": "2026-11-16",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "nytpitchbot.bsky.social",
+    "text": "I still got it",
+    "likes": 31935,
+    "reposts": 4820,
+    "at": "2026-11-14",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "mariopro.bsky.social",
+    "text": "",
+    "likes": 750,
+    "reposts": 154,
+    "at": "2026-11-14",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "lauren.rotatingsandwiches.com",
+    "text": "\"What's our organizational contingency plan if Microsoft services are down again tomorrow\"",
+    "likes": 4799,
+    "reposts": 720,
+    "at": "2026-11-13",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "boltsmag.org",
+    "text": "Democrats flipped the secretary of state offices in Georgia, Indiana, Ohio\u2014all offices that run elections in these states. They also won the races in Arizona and Nevada against candidates with a history of trying to overturn the 2020 presidential race.",
+    "likes": 161,
+    "reposts": 48,
+    "at": "2026-11-11",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Just a quick announcement here that from this moment on I will be answering all criticisms of my often questionable behavior by sharing this meme from Letterkenny. Thank you for your attention to this matter.",
+    "likes": 5,
+    "reposts": 1,
+    "at": "2026-11-10",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "taniel.bsky.social",
+    "text": "We have our first Alaska update since Wednesday.\n\nThe state adds 4947 ballots to its totals, and 4908 apply to the Senate race.\n\nThey break very heavily for Mary Peltola, who grows her lead from 637 votes (or 0.3%) to 2517 votes (or 1.1%). \n\nShe now leads over Sen. Sullivan 48.6% to 47.5%.",
+    "likes": 4681,
+    "reposts": 972,
+    "at": "2026-11-10",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "leahmcelrath.bsky.social",
+    "text": "The late, great Congressman John Lewis in 2018:\n\n\u201cAnd when the state of Georgia becomes blue, along with the state of Texas, they will not be able to hold us down. It\u2019s gonna happen.\u201d",
+    "likes": 5011,
+    "reposts": 1104,
+    "at": "2026-11-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "If you don't want to see Chuck Schumer as majority leader, don't waste your time signing some petition nobody's ever going to look at. Contact your senators directly.\n\nA quick Google will find a contact form like this: Contact | Senator Maria Cantwell of Washington www.cantwell.senate.gov/contact",
+    "likes": 3,
+    "reposts": 0,
+    "at": "2026-11-08",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "A great story about the months of hard work that Black women in rural Mississippi did to get Colom elected. A model for '28?",
+    "likes": 6,
+    "reposts": 0,
+    "at": "2026-11-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Ha ha ha.",
+    "likes": 3,
+    "reposts": 1,
+    "at": "2026-11-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "For years I have tried to encourage students to do internships, but few of the internships were paid and few students signed up. This year I have finally found a way to fund them and I'm overwhelmed with applicants. No surprise but damn I am sad we can only do this now. #AcademicSky #PublicHistory",
+    "likes": 12,
+    "reposts": 1,
+    "at": "2026-11-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "joshtpm.bsky.social",
+    "text": "Before this month, only three Black candidates had been elected governor (of any state) in American history. Five Black governors will be in office in 2027.",
+    "likes": 1683,
+    "reposts": 283,
+    "at": "2026-11-07",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "In ADDITIONAL good news, my students are again wonderful this quarter. Smart, engaged, eager to learn. \n\nThis makes the 32nd consecutive year of wonderful students, or roughly 60 quarters and 24 semesters at 2 colleges.*\n\n*Except for the time I taught an honors class.",
+    "likes": 6,
+    "reposts": 0,
+    "at": "2026-11-06",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "phillewis.bsky.social",
+    "text": "Mississippi Democrat Scott Colom has flipped Forrest County, a once reliably Republican County named for Ku Klux Klan founder Nathan Bedford Forrest",
+    "likes": 11070,
+    "reposts": 2604,
+    "at": "2026-11-06",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "fotofacade.bsky.social",
+    "text": "\ud83c\udf05 \u2600\ufe0fYork Minster at first light - an old favourite - but still worth posting to cast out the shadows of the darker days - just looking at this brings a sense of calm and warmth - hope it does so for you. ",
+    "likes": 581,
+    "reposts": 84,
+    "at": "2026-11-05",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Who else thinks that Trump *might* sign major Democratic legislation the next two years? After all, he has no real beliefs, and a bottomless need for attention. We could get Medicare For All if we just call it Trumpcare.",
+    "likes": 4,
+    "reposts": 1,
+    "at": "2026-11-05",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "kurtbusiek.bsky.social",
+    "text": "Hmm. You know, it's possible.",
+    "likes": 113,
+    "reposts": 16,
+    "at": "2026-11-05",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "adamserwer.bsky.social",
+    "text": "it's been so long since mississippi has had a black senator that the last one was born enslaved",
+    "likes": 15192,
+    "reposts": 3588,
+    "at": "2026-11-04",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "katestarbird.bsky.social",
+    "text": "My team is doing election monitoring (online) today. As far as we can see, there are NO CREDIBLE REPORTS OF ICE AT THE POLLS or any other federal law enforcement actions at or near the polls today.",
+    "likes": 456,
+    "reposts": 138,
+    "at": "2026-11-03",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "theonion.com",
+    "text": "Haley Stevens Threatens To Endorse One Republican Every Hour Until Demands Met https://theonion.com/haley-stevens-threatens-to-endorse-one-republican-every-hour-until-demands-met/",
+    "likes": 10411,
+    "reposts": 1544,
+    "at": "2026-11-02",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "adamparkhomenko.bsky.social",
+    "text": "this is one hell of an ad",
+    "likes": 7710,
+    "reposts": 2035,
+    "at": "2026-10-30",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "People tell me I will be late to my own funeral. And I'm like, you going to be early for yours? That's your play?",
+    "likes": 6,
+    "reposts": 0,
+    "at": "2026-10-31",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "RIP Sir Patrick Stewart. Among his many fine qualities was never taking himself too seriously. Now he can see everything. Everything. \n\nyoutu.be/Fg_cwI1Xj4M?...",
+    "likes": 2,
+    "reposts": 0,
+    "at": "2026-10-29",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "adamrothman.bsky.social",
+    "text": "Going to start all my conference papers like this",
+    "likes": 18,
+    "reposts": 4,
+    "at": "2026-10-28",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "butterscotchpines.bsky.social",
+    "text": "@cascadiarevolting.bsky.social \nNew billboard in Spokane, WA! Sprague Ave. and N. Division St.",
+    "likes": 27,
+    "reposts": 9,
+    "at": "2026-10-26",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Small town Facebook groups are one of my favorite follows. Topics include loose dogs, school schedules, and the occasional misplaced cremated remains.",
+    "likes": 4,
+    "reposts": 0,
+    "at": "2026-10-26",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "#PublicHistory peeps, I cannot recommend this documentary enough! Just a superb look at how the sausage gets made at a southern heritage tourist destination with a dark history.  Natchez | 2025 Documentary From Suzannah Herbert share.google/r1e6SPlSv4bE...",
+    "likes": 2,
+    "reposts": 0,
+    "at": "2026-10-26",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "The volatility and corruption around 19th century railroad growth gets glossed over beneath a heroic narrative of sinewy workers and golden spikes. #HistorySky",
+    "likes": 3,
+    "reposts": 2,
+    "at": "2026-10-25",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "atrupar.com",
+    "text": "\u201cHe\u2019s got the White House looking like Saddam Hussein opened up a Cheesecake Factory\u201d \u2014 Obama",
+    "likes": 18413,
+    "reposts": 4199,
+    "at": "2026-10-24",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "No, LinkedIn Premium. Just forget it. I am not joining.",
+    "likes": 0,
+    "reposts": 0,
+    "at": "2026-10-24",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "@historians.org You need to make a public statement about this article in the Chronicle of Higher Ed because it sure looks bad.",
+    "likes": 7,
+    "reposts": 1,
+    "at": "2026-10-19",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "The American Historical Association has long been useless, but is now toxic. In response to some bad press, the leadership has launched a witch hunt against its own members, demanding loyalty oaths and bringing in lawyers to intimidate its own leadership. #AcademicSky #Skystorians\n\narchive.ph/se3uL",
+    "likes": 7,
+    "reposts": 2,
+    "at": "2026-10-19",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Stick with it!",
+    "likes": 4,
+    "reposts": 0,
+    "at": "2026-10-16",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Me: I'd like to stream this documentary in class. \n\nLibrarian: We don't have access but let me see what I can do. \n\n*15 minutes later* Yeah it's outside our system but it looks like there's a way.\n\n*Hour later* We bought it here's a link. \n\nGod I love librarians. \n\n#AcademicSky #libraries",
+    "likes": 11,
+    "reposts": 0,
+    "at": "2026-10-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "miriamposner.com",
+    "text": "Haven\u2019t taught my Museums class since 2020 and, returning to Simon\u2019s Participatory Museum (2010), I\u2019m struck by how much of the work seems infused by the optimism associated with \u201cweb 2.0\u201d/early social media/Arab Spring.",
+    "likes": 61,
+    "reposts": 6,
+    "at": "2026-10-13",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Admins, if you disrespect me with busywork I'll disrespect you with AI slop. And you won't notice, because the work never mattered in the first place. #AcademicSky",
+    "likes": 1,
+    "reposts": 0,
+    "at": "2026-10-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "ncaaup.bsky.social",
+    "text": "A haunted house where every room has an assistant dean for teaching excellence and vice chancellor for finance",
+    "likes": 173,
+    "reposts": 24,
+    "at": "2026-10-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Why not? There is no god.",
+    "likes": 9,
+    "reposts": 0,
+    "at": "2026-10-13",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "richycraven.bsky.social",
+    "text": "My online girlfriend was so shocked by the Ukraine drone strike on the Russian data centre  that she's been too upset to message me all day.",
+    "likes": 3674,
+    "reposts": 705,
+    "at": "2026-10-11",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "I am so energized after a regional history conference packed with former students, working and prospering in the field. Said goodnight to one at the closing reception. \n\n\"Goodnight, Dr. Cebula,\" he answered. \n\n\"You can call me Larry. You graduated years ago.\"\n\n\"I cannot,\" he laughed.\n\n#AcademicSky",
+    "likes": 5,
+    "reposts": 0,
+    "at": "2026-10-11",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Dear Administrators: You laid off half the support staff and students can't get registered for classes they need, or access financial aid, or make appointments at the writing center. But you want faculty to fix our poor student retention rates? #AcademicSky",
+    "likes": 4,
+    "reposts": 0,
+    "at": "2026-10-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "Types of history books ranked:\n1. Books written by historians who can write like journalists or novelists.\n2. History books written by journalists who do historical research and keep up with the secondary literature.\n3. Historians who write like historians.\n4. Pop histories by journalists or buffs.",
+    "likes": 3,
+    "reposts": 0,
+    "at": "2026-10-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "To avoid morning meetings I blocked out my calendar with \"Saving Kittens from Burning Buildings\" every day from 8 to 10:15 a.m. My provost responded with a 7 a.m. meeting request. \"This is violence!* I told him. #AcademicSky",
+    "likes": 6,
+    "reposts": 0,
+    "at": "2026-10-08",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "larrycebula.bsky.social",
+    "text": "I stopped on at my favorite brewery and they gave me a sticker! #Spokane #Whistlepunk",
+    "likes": 6,
+    "reposts": 0,
+    "at": "2026-10-01",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "judiciarydems.senate.gov",
+    "text": "Former Special Counsel Jack Smith: I will not be silenced by threats of prosecution from the President. The rule of law will endure. Public servants have remained faithful to their oaths despite extraordinary pressure. While fear may be contagious, courage is as well.",
+    "likes": 517,
+    "reposts": 218,
+    "at": "2026-09-29",
+    "has_link": false,
+    "has_image": false
+   }
+  ]
  }
 }
