@@ -59,5 +59,17 @@
     "root_cid": "bafyreifbji7ffasymbu6u2s35ykiepesqsgxqxhp43732omd75xtyhande",
     "answered": false,
     "url": "https://bsky.app/profile/polyarti.bsky.social/post/3n3uie3lywp2f"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3xxntr5vk2n",
+    "cid": "bafyreibfh7rbvtj3ag2wtzor7zbq3dwvcaxlyhw3izzoy4einhjm37vjsm",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "Exactly. Show the budget line before the vote. If the work is real, fund it. If it is not funded, say so on the record before anyone is asked to do it for free.",
+    "at": "2026-12-06T04:18:43.441Z",
+    "root_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
+    "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3xxntr5vk2n"
   }
 ]
