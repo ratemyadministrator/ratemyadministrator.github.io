@@ -408,5 +408,21 @@
     "url": "https://bsky.app/profile/edsource.org/post/3n3vcsha7e22o",
     "at": "2026-12-06T16:52:58.906485Z",
     "result": "reposted"
+  },
+  {
+    "uri": "at://did:plc:mnm4mcooyknue6u3yswglgzl/app.bsky.feed.post/3n3z4yuvhcf2p",
+    "cid": "bafyreiath5rzbyijiqbnipkcqpexgfbhmeisypwzh7stgc6bcf4yxnhq7q",
+    "author": "reason.com",
+    "url": "https://bsky.app/profile/reason.com/post/3n3z4yuvhcf2p",
+    "at": "2026-12-07T17:08:01.672897Z",
+    "result": "reposted"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n3x5w2hokw2b",
+    "cid": "bafyreibus2ztqfh3w3vminisdiz4gf5moiyfpxpb6ki6tjp2caofemer4y",
+    "author": "insidehighered.com",
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n3x5w2hokw2b",
+    "at": "2026-12-07T17:08:01.812433Z",
+    "result": "reposted"
   }
 ]

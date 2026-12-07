@@ -25,18 +25,6 @@
     ]
   },
   {
-    "id": "win-psu-reinstated",
-    "kind": "win",
-    "not_before": "2026-11-30",
-    "text": "Portland State laid off non-tenure-track faculty. Their union, PSU-AAUP, grieved it, and an arbitrator found the layoffs broke the contract. After pressure to comply, PSU agreed in January to reinstate them. Read more\n#FacultyUnion",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://www.opb.org/article/2026/01/15/portland-state-university-reinstate-laid-off-faculty/"
-      }
-    ]
-  },
-  {
     "id": "ed-grievance",
     "not_before": "2026-12-01",
     "text": "Grievance processes move slowly. The harm they're meant to fix doesn't wait.\n\nBy the time a grievance is heard, the semester is over, the class is gone, and the message has been received by everyone watching.\n\nDocument everything. Talk to your union early.\n\nhttps://ratemyadministrator.github.io/",
