@@ -117,19 +117,6 @@
     ]
   },
   {
-    "id": "news-krug-csula-verdict",
-    "kind": "win",
-    "not_before": "2026-12-04",
-    "priority": true,
-    "text": "Cal State LA biology professor Patrick Krug won his retaliation lawsuit against the CSU trustees. A Los Angeles jury ruled for him in July; the judge entered judgment in November, more than 100 days after the verdict.\n\n#HigherEd #AcademicSky",
-    "links": [
-      {
-        "text": "won his retaliation lawsuit",
-        "url": "https://mynewsla.com/courts/2026/11/14/judgment-issued-in-csla-professors-retaliation-suit-100-days-after-verdict/"
-      }
-    ]
-  },
-  {
     "id": "article-who-evaluates-your-dean",
     "kind": "site",
     "not_before": "2026-12-05",
