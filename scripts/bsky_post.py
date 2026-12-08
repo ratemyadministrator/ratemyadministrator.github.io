@@ -606,7 +606,7 @@ def search_posts(s, queries):
 
 def pick_order(due, history, now):
     """Order due posts for variety: drop kinds over their cap, then prefer a kind other than the
-    last one posted. Within that, keep queue order (oldest not_before first)."""
+    last one posted. Priority posts jump ahead. Within that, keep queue order (oldest not_before first)."""
     live = [h for h in history if not h.get("deleted_at")]
     last_kind = live[-1].get("kind") if live else None
     ok = []
@@ -617,7 +617,8 @@ def pick_order(due, history, now):
             if any(h.get("kind") == p.get("kind") and h.get("posted_at", "") > since for h in live):
                 continue
         ok.append(p)
-    ok.sort(key=lambda p: (bool(last_kind) and p.get("kind") == last_kind and not p.get("priority"), p.get("not_before", "")))
+    # Priority posts go first (article teasers, dated posts, breaking news); otherwise the backlog would delay them for days.
+    ok.sort(key=lambda p: (not p.get("priority"), bool(last_kind) and p.get("kind") == last_kind, p.get("not_before", "")))
     return ok
 
 
