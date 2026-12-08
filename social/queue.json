@@ -204,5 +204,14 @@
         "url": "https://www.socccd.edu/news/socccd-employee-desiree-ortiz-honored-statewide-classified-employee-year-award"
       }
     ]
+  },
+  {
+    "id": "quote-ihe-auburn-1208",
+    "kind": "news",
+    "text": "Auburn faculty say new board policies add surveillance of their work. Whoever gets to watch the work should also be open to having their own looked at. Inside Higher Ed's report: #HigherEd",
+    "quote": {
+      "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n43njla75i2l",
+      "cid": "bafyreifzvexblbutfgnk6ielckfy72huogmkizp2z6gzklqulwp6zsy6mm"
+    }
   }
 ]
