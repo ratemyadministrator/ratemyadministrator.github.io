@@ -178,6 +178,13 @@
   .typed ul.ing label { color:var(--tink); font-size:17px; }
   .typed input[type=checkbox] { border-color:var(--tink); border-radius:2px; background-color:transparent; }
   .typed input[type=checkbox]:checked { border-color:var(--tink); background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 5l14 14M19 5L5 19' fill='none' stroke='%232a241c' stroke-width='3' stroke-linecap='square'/%3E%3C/svg%3E") center/80% no-repeat; }
+  /* check-off instructions while cooking */
+  ol.steps.checks { list-style:none; padding-left:0; }
+  ol.steps.checks li { display:flex; gap:10px; align-items:flex-start; padding:6px 0; margin:0; border-bottom:1px dotted rgba(42,36,28,.3); }
+  ol.steps.checks input { flex:none; margin-top:1px; }
+  ol.steps.checks label { margin:0; display:flex; gap:8px; color:var(--tink); font-size:17px; line-height:1.45; cursor:pointer; }
+  ol.steps.checks .n { flex:none; min-width:1.4em; }
+  ol.steps.checks li.done label { text-decoration:line-through; text-decoration-thickness:1.5px; color:rgba(42,36,28,.45); }
   .typed ol.steps li::marker { color:var(--tink); font-family:inherit; font-size:17px; font-weight:400; }
   .typed button.primary { background:transparent; color:var(--tink); border:2px solid var(--tink); box-shadow:none; font-family:'Special Elite', 'Courier New', monospace; letter-spacing:.1em; border-radius:3px; }
   .typed :focus-visible { outline-color:#6b3a12; }
@@ -592,6 +599,9 @@ async function renderRecipe(id) {
   let r;
   try { r = await api('GET', '/api/recipes/' + id); } catch (e) { $app.innerHTML = '<div class="empty">' + esc(e.message) + '</div>'; return; }
   setTitle(r.name);
+  const stepKey = 'fwl-steps-' + id;
+  let doneSteps = new Set();
+  try { const live = new Set(r.steps.map((x) => x.text)); doneSteps = new Set((JSON.parse(localStorage.getItem(stepKey) || '[]')).filter((t) => live.has(t))); } catch (e) { /* none saved */ }
   const meta = [['Prep', r.prep_time], ['Cook', r.cook_time], ['Total', r.total_time], ['Serves', r.servings], ['Category', r.category]].filter((m) => m[1]);
   const isUrl = /^https?:\/\//i.test(r.source || '');
   $app.innerHTML = `
@@ -611,10 +621,18 @@ async function renderRecipe(id) {
     <ul class="ing">${r.ingredients.map((i) => `<li><input type="checkbox" checked data-ing="${i.id}" id="c${i.id}" aria-label="Include in shopping list"><label for="c${i.id}">${esc(ingText(i))}</label></li>`).join('')}</ul>
     <div class="row" style="margin-top:10px"><button type="button" id="shopBtn" class="primary">Add to shopping list</button></div>` : '<p class="muted">No ingredients yet.</p>'}
     <h3>Instructions</h3>
-    ${r.steps.length ? `<ol class="steps">${r.steps.map((s) => `<li>${esc(s.text)}</li>`).join('')}</ol>` : '<p class="muted">No instructions yet.</p>'}
+    ${r.steps.length ? `<p class="muted" style="margin-top:-4px">Tap a step to check it off as you cook.</p>
+    <ol class="steps checks">${r.steps.map((s, k) => `<li class="${doneSteps.has(s.text) ? 'done' : ''}"><input type="checkbox" data-step="${k}" id="s${k}" ${doneSteps.has(s.text) ? 'checked' : ''}><label for="s${k}"><span class="n">${k + 1}.</span><span>${esc(s.text)}</span></label></li>`).join('')}</ol>` : '<p class="muted">No instructions yet.</p>'}
     ${r.notes ? `<h3>Notes</h3><p style="white-space:pre-wrap">${esc(r.notes)}</p>` : ''}
     <p class="muted" style="margin-top:24px">Added ${new Date(r.created_at).toLocaleDateString()} · Last edited ${new Date(r.updated_at).toLocaleString()}</p>`;
   typeset();
+  // Checked-off steps are remembered on this phone (by step wording), so leaving the page mid-recipe keeps your place.
+  $app.querySelectorAll('[data-step]').forEach((c) => { c.onchange = () => {
+    const t = r.steps[+c.dataset.step].text;
+    if (c.checked) doneSteps.add(t); else doneSteps.delete(t);
+    c.closest('li').classList.toggle('done', c.checked);
+    try { if (doneSteps.size) localStorage.setItem(stepKey, JSON.stringify([...doneSteps])); else localStorage.removeItem(stepKey); } catch (e) { /* private mode */ }
+  }; });
   document.getElementById('editBtn').onclick = () => go('edit-' + id);
   const cb = document.getElementById('chgBtn');
   if (cb) cb.onclick = () => changeSavedRecipe(r);
