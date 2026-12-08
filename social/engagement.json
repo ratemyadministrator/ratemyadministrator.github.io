@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:45",
+  "updated": "2026-12-08T17:15",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n34ajecv6z2o": {
       "type": "post",
@@ -527,6 +527,18 @@
       "reply": 1,
       "quote": 0,
       "replied_to": "davidsicairos.bsky.social"
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n46dz3rvp62f": {
+      "type": "reply",
+      "to_uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n44antwtnk2o",
+      "text": "The telescope gets a budget and a launch date. The people who turn its data into science get shrinking grad programs and long odds. You can't keep the discoveries and cut the pipeline.",
+      "at": "2026-12-08T17:15:44.174032Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n46dz3rvp62f",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0,
+      "replied_to": "noisyastronomer.com"
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3fod6lpu22o": {
       "type": "quote",

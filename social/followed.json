@@ -533,5 +533,10 @@
     "handle": "harpua.bsky.social",
     "at": "2026-12-08T03:43:31.236999+00:00",
     "result": "followed"
+  },
+  {
+    "handle": "503bartley.bsky.social",
+    "at": "2026-12-08T17:15:41.358550+00:00",
+    "result": "followed"
   }
 ]

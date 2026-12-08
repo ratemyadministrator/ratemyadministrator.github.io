@@ -71,5 +71,17 @@
     "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
     "answered": true,
     "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3xxntr5vk2n"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4575vee2s2v",
+    "cid": "bafyreiaje6amget4ortanphxpn7nulwfz36xjk3sg4cr4d4c4mnsrckwk4",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "Right. If the work is unfunded, the vote should say so in plain language. Voters should see the cost before the board votes, not after.",
+    "at": "2026-12-08T06:16:17.023Z",
+    "root_uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n3d54ihv2w2u",
+    "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4575vee2s2v"
   }
 ]

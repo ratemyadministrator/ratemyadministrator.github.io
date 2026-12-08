@@ -432,5 +432,21 @@
     "url": "https://bsky.app/profile/chronicle.com/post/3n3twy4i4ue2e",
     "at": "2026-12-07T20:52:44.392003Z",
     "result": "reposted"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n443bh6g742i",
+    "cid": "bafyreid7cch5ghg4xlpnyxonmcphtjwlt4vzvkxxw7g2cu2nmhgneln6gm",
+    "author": "insidehighered.com",
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n443bh6g742i",
+    "at": "2026-12-08T17:15:41.903277Z",
+    "result": "reposted"
+  },
+  {
+    "uri": "at://did:plc:oxahz6hhtvdg7wbpsy6iausu/app.bsky.feed.post/3n44dgzarkc2j",
+    "cid": "bafyreiacaawa4vmbo67ykuuwhculgb2ptabs4bbu6dpebal4x6ntwmsmc4",
+    "author": "cfaunited.bsky.social",
+    "url": "https://bsky.app/profile/cfaunited.bsky.social/post/3n44dgzarkc2j",
+    "at": "2026-12-08T17:15:42.194906Z",
+    "result": "reposted"
   }
 ]
