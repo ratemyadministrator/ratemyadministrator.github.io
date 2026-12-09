@@ -1,5 +1,17 @@
 [
   {
+    "id": "news-reges-uw-settlement",
+    "kind": "news",
+    "priority": true,
+    "text": "The University of Washington paid $600,000 to settle professor Stuart Reges's free speech case. An appeals court had found administrators liable for retaliation: they pulled his syllabus statement, opened a rival class section and investigated him for nearly a year.\n\nFIRE's report #HigherEd",
+    "links": [
+      {
+        "text": "FIRE's report",
+        "url": "https://www.fire.org/news/washington-professor-who-parodied-university-land-acknowledgment-wins-600k-settlement"
+      }
+    ]
+  },
+  {
     "id": "classified-staff-video-1211",
     "kind": "site",
     "priority": true,
