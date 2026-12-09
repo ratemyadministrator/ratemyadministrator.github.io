@@ -132,10 +132,42 @@ LINK_WORDS = re.compile(r"leadership|administration|administrators|cabinet|presi
 SKIP_WORDS = re.compile(r"admission|apply|athletic|news|event|calendar|login|portal|giving|donate|alumni|job|career|search|\.pdf|mailto:|tel:|#", re.I)
 
 
+INDEX_WORDS = re.compile(r"offices|departments|a-z|a to z|directory|administrative (offices|services)|campus services|resources for (faculty|employees)", re.I)
+OFFICE_WORDS = re.compile(r"facilit|maintenance|physical plant|information technology|\bIT\b|technology services|financial aid|human resources|registrar|records|business office|bursar|student accounts|accounts payable|payroll|purchasing|procurement|budget|finance|admissions|enrollment|student affairs|student life|counseling|disability|accessib|library|libraries|public safety|police|security|dining|food service|bookstore|housing|residence|athletics|health services|career|advising|tutoring|learning center|marketing|communications|institutional research|grants|research office|foundation|veterans|international|testing|child care|childcare|custodial|grounds|transportation|parking|mail|print|events|conference|continuing education|workforce", re.I)
+
+
+def discover_offices(r, raw, depth):
+    """Offices mode: homepage -> offices/departments index -> individual office pages (read for directors/managers)."""
+    base = urllib.parse.urlparse(r["url"]); host = base.netloc.lower().removeprefix("www.")
+    found = {}
+    for href, text in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', raw, re.I | re.S):
+        label = html.unescape(re.sub(r"<[^>]+>", " ", text)).strip()
+        url = urllib.parse.urljoin(r["url"], href).split("#")[0]
+        u = urllib.parse.urlparse(url)
+        if u.scheme not in ("http", "https") or not u.netloc.lower().removeprefix("www.").endswith(host) or len(label) > 70:
+            continue
+        if re.search(r"mailto:|tel:|\.pdf|login|portal|apply|giving|donate|news|event|calendar", url + " " + label, re.I):
+            continue
+        hay = label + " " + u.path
+        if depth >= 1 and INDEX_WORDS.search(hay):
+            found.setdefault(url, "discover")
+        elif OFFICE_WORDS.search(hay):
+            found.setdefault(url, "directory")
+    have = {x["url"] for x in (rest("GET", f"fetch_queue?select=url&inst_id=eq.{urllib.parse.quote(r['inst_id'] or '')}") or [])}
+    idx = [(u, p) for u, p in found.items() if p == "discover" and u not in have][:3]
+    offices = [(u, p) for u, p in found.items() if p == "directory" and u not in have][:40]
+    for u, p in idx + offices:
+        rest("POST", "fetch_queue", {"url": u, "purpose": p, "inst_id": r.get("inst_id"),
+                                     "instructions": "mode=offices depth=0" if p == "discover" else "Page type: office. List only directors, managers and supervisors who lead the office."})
+    return len(idx) + len(offices)
+
+
 def discover(r, raw):
     """Find leadership/trustee/dean pages linked from a page on the same site and queue them.
     instructions holds 'depth=N'; depth 1 also queues an About page to look one level deeper."""
     depth = int((re.search(r"depth=(\d)", r.get("instructions") or "") or [0, "0"])[1])
+    if "mode=offices" in (r.get("instructions") or ""):
+        return discover_offices(r, raw, depth)
     base = urllib.parse.urlparse(r["url"]); host = base.netloc.lower().removeprefix("www.")
     found = {}
     for href, text in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', raw, re.I | re.S):
