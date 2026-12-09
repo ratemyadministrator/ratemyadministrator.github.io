@@ -775,6 +775,7 @@ function expCard(g){
   const rows = EXP_STATS.map(s => { const e = g.exp[s.k]; if(!e || e.n < MIN_N) return null; const p = Math.round(100*e.y/e.n);
     const tn = s.bad ? (p>=50?"crit":p>=25?"warn":"good") : (p>=75?"good":p>=50?"ok":p>=25?"warn":"crit");
     return `<div class="bar"><span>${esc(s.f(p,e.n))}</span><span class="v t-${tn}-ink num">${p}%</span><div class="track"><div class="fill" style="width:${p}%;background:var(--${{crit:"red-soft",warn:"amber",ok:"blue",good:"green"}[tn]})"></div></div></div>`; }).filter(Boolean);
+  if(!rows.length) return "";
   return `<div class="card"><span class="label">Reported experiences</span>${rows.length?`<div class="bars">${rows.join("")}</div>`:`<p class="sub" style="margin:0">Each figure appears once at least ${MIN_N} people have answered that question, so no single reviewer can be picked out.</p>`}</div>`;
 }
 
