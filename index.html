@@ -837,7 +837,7 @@ function renderS4(){
 function renderSubmit(){ const ly=$("#rv-last"); if(!ly.options.length){ ly.innerHTML=`<option value="recent">Within the last 2 years</option><option value="earlier">More than 2 years ago</option><option value="" selected>Prefer not to say</option>`; } renderS2(); renderS3(); renderS4(); }
 
 async function submitReview(){
-  const err = $("#rv-err"); err.textContent = "";
+  const err = $("#rv-err"); err.textContent = ""; step("submit_click");
   const f = S.form, text = $("#rv-text").value.trim();
   if(!S.db){ err.textContent = S.dbError || "The review database isn't connected. Reload the page and try again."; return; }
   if(!f.inst || !(f.admin||f.newAdmin)){ err.textContent = "Choose an institution and an administrator."; return; }
@@ -869,13 +869,14 @@ async function submitReview(){
       const key = randHex(16);
       const ins = await SB.from("reviews").insert({...body, admin_id:adminId, inst_id:f.inst, edit_key_hash: await sha256(key)}).select("id").single();
       if(ins.error) throw ins.error;
-      mine[adminId] = {id:ins.data.id, key}; store.set("rma-mine", mine); toast("Review posted anonymously.");
+      mine[adminId] = {id:ins.data.id, key}; store.set("rma-mine", mine); step("submit_ok"); toast("Review posted anonymously.");
     }
     S.loadedAdmins.delete(adminId); refreshSummary();
     S.form = {inst:null, admin:null, newAdmin:null, scores:{}, exp:{}, verdict:null, tags:new Set()};
     $("#rv-text").value = ""; $("#chars").textContent = "0 / 2000";
     S.ui.adminDetail = adminId; go("admin");
   }catch(e){
+    step("submit_error");
     err.textContent = "The review didn't save: " + (e?.message||"unknown error") + (/fetch|network/i.test(e?.message||"") ? ". Check your connection and try again." : "");
   }finally{ btn.disabled = false; btn.innerHTML = `${ic("lock")}Submit review`; }
 }
@@ -898,7 +899,10 @@ function route(force){
   if(v!=="how"){ const hv=document.getElementById("how-video"); if(hv && !hv.paused) hv.pause(); }
   S.view = v; renderView(); window.scrollTo(0,0);
 }
+// Privacy-safe funnel counts: one number per step per day, once per tab session, never anything about the visitor.
+function step(name){ try{ if(!S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_s_"+name; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); S.db.rpc("bump_step",{p_step:name}).then(()=>{},()=>{}); }catch(e){} }
 function renderView(){
+  if(S.view==="submit") step("open_submit"); else if(S.view==="institutions") step("open_institutions"); else if(S.view==="admin") step("view_person");
   AGG = aggregates();
   ({leaderboard:renderLeaderboard, institutions:renderInstitutions, submit:renderSubmit, how:renderHow, admin:renderAdminDetail})[S.view]?.();
 }
@@ -912,11 +916,11 @@ document.addEventListener("click", async e => {
   if(t.matches("#lb-type .chip")){ S.ui.lbType = t.dataset.t; document.querySelectorAll("#lb-type .chip").forEach(c=>c.setAttribute("aria-pressed", c===t)); return renderLeaderboard(); }
   if(t.id==="in-more"){ S.ui.inLimit += 120; return renderInstitutions(); }
   if(t.dataset.exp){ const ex = S.form.exp; ex[t.dataset.exp] = ex[t.dataset.exp]===t.dataset.val ? undefined : t.dataset.val; EXP.forEach(x=>{ if(x.parent && ex[x.parent]!=="yes") delete ex[x.k]; }); return renderS4(); }
-  if(t.classList.contains("star")){ S.form.scores[t.dataset.m] = t.dataset.n==="na" ? "na" : +t.dataset.n; return renderS4(); }
+  if(t.classList.contains("star")){ step("first_rating"); S.form.scores[t.dataset.m] = t.dataset.n==="na" ? "na" : +t.dataset.n; return renderS4(); }
   if(t.classList.contains("verdict")){ S.form.verdict = t.dataset.v; return renderS4(); }
   if(t.classList.contains("tagpick")){ const g = t.dataset.tag; if(S.form.tags.has(g)) S.form.tags.delete(g); else if(S.form.tags.size<4) S.form.tags.add(g); else toast("Pick up to 4 tags."); return renderS4(); }
-  if(t.dataset.pickInst){ S.form.inst = t.dataset.pickInst; S.form.admin = null; S.form.newAdmin = null; renderS2(); renderS3(); return renderS4(); }
-  if(t.dataset.pickAdmin){ S.form.admin = t.dataset.pickAdmin; S.form.newAdmin = null; renderS3(); return renderS4(); }
+  if(t.dataset.pickInst){ step("pick_college"); S.form.inst = t.dataset.pickInst; S.form.admin = null; S.form.newAdmin = null; renderS2(); renderS3(); return renderS4(); }
+  if(t.dataset.pickAdmin){ step("pick_admin"); S.form.admin = t.dataset.pickAdmin; S.form.newAdmin = null; renderS3(); return renderS4(); }
   const act = t.dataset.act;
   if(!act && t.dataset.admin){ S.ui.adminDetail = t.dataset.admin; go("admin"); return; }
   if(!act && t.dataset.inst){ S.ui.instDetail = t.dataset.inst; if(S.view!=="institutions") go("institutions"); else renderInstitutions(); return; }
@@ -934,7 +938,7 @@ document.addEventListener("click", async e => {
     case "rate-admin": { const a = S.admins.get(t.dataset.admin); S.form.inst = a.instId; S.form.admin = t.dataset.admin; S.form.newAdmin=null; go("submit"); return; }
     case "change-inst": S.form.inst = null; S.form.admin = null; S.form.newAdmin = null; return renderSubmit();
     case "change-admin": S.form.admin = null; S.form.newAdmin = null; renderS3(); return renderS4();
-    case "add-admin": {
+    case "add-admin": { step("pick_admin");
       const name = $("#na-name").value.trim().replace(/\s+/g," "), title = $("#na-title").value.trim(), level = $("#na-level").value, er = $("#na-err");
       if(name.split(" ").length < 2 || name.length < 5){ er.textContent = "Enter the administrator's first and last name."; return; }
       if(title.length < 3){ er.textContent = "Enter their job title so others can find the right person."; return; }
@@ -954,7 +958,7 @@ document.addEventListener("input", e => {
   if(e.target.id==="in-q"){ S.ui.inLimit = 60; renderInstitutions(); }
   if(e.target.id==="s2-q") renderS2List();
   if(e.target.id==="s3-q"){ const here=[...S.admins.entries()].filter(([,a])=>atInst(a, S.form.inst)); $("#s3-list").innerHTML = adminPicks(here, e.target.value); }
-  if(e.target.id==="rv-text") $("#chars").textContent = `${e.target.value.length} / 2000`;
+  if(e.target.id==="rv-text"){ step("start_text"); } if(e.target.id==="rv-text") $("#chars").textContent = `${e.target.value.length} / 2000`;
 });
 document.addEventListener("change", e => {
   if(["lb-state","lb-sort"].includes(e.target.id)) renderLeaderboard();

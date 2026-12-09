@@ -131,6 +131,7 @@ def main():
     visits = {r["day"]: r["loads"] for r in safe(lambda: rest(f"daily_visits?select=day,loads&day=gte.{today_pt - dt.timedelta(days=7)}"), [])}
     fetch_pending = n("fetch_queue?select=id&fetched_at=is.null")
     fetch_done = n(f"fetch_queue?select=id&fetched_at=gte.{q(DAY_AGO)}")
+    funnel_rows = safe(lambda: rest(f"funnel_daily?select=day,step,n&day=gte.{today_pt - dt.timedelta(days=7)}"), [])
     notes = safe(lambda: rest(f"run_notes?select=section,note,created_at&created_at=gte.{q(NOW - dt.timedelta(hours=26))}&order=id"), [])
 
     # --- Bluesky, from the repo
@@ -168,6 +169,19 @@ def main():
         ("Replies received", "n/a (inbox not reachable)" if replies is None else str(len(replies))),
     ]
     parts.append("<h3>At a glance</h3>" + table(["", ""], [(f"<b>{E(a)}</b>", E(b)) for a, b in glance]))
+
+    # Review funnel (how far visitors get in the review form)
+    order = [("open_submit", "Opened the review form"), ("pick_college", "Picked a college"), ("pick_admin", "Picked a person"),
+             ("first_rating", "Gave a first rating"), ("start_text", "Started writing"), ("submit_click", "Tapped Submit"),
+             ("submit_ok", "Review saved"), ("submit_error", "Save failed (error)"), ("view_person", "Read someone's page"),
+             ("open_institutions", "Browsed colleges")]
+    fy = {r["step"]: r["n"] for r in funnel_rows if r["day"] == str(yday_pt)}
+    fw = {}
+    for r in funnel_rows:
+        fw[r["step"]] = fw.get(r["step"], 0) + r["n"]
+    if funnel_rows:
+        parts.append("<h3>Review funnel (visitors, not bots)</h3>" + table(["Step", "Yesterday", "Last 7 days"],
+                     [(E(lbl), fy.get(k, 0), fw.get(k, 0)) for k, lbl in order]))
 
     # Bluesky
     bs = "<h3>Bluesky</h3><b>Our posts (last day)</b>"
