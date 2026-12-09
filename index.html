@@ -143,6 +143,13 @@ select.sel:focus,input.txt:focus,textarea.txt:focus{border-color:var(--blue)}
 .tag.pos{background:var(--blue-bg);color:var(--blue)}
 .quote{margin:0;background:var(--well);border-radius:6px;padding:10px 12px;color:var(--muted);font-size:12.5px;font-style:italic;overflow-wrap:anywhere}
 
+.done{background:var(--card);border-radius:14px;padding:clamp(24px,6vh,44px) 22px clamp(18px,4vh,30px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-top:8px}
+.done .ok{width:84px;height:84px;border-radius:50%;background:var(--green-bg);color:var(--green);display:grid;place-items:center;box-shadow:0 0 0 8px color-mix(in srgb,var(--green-bg) 45%,transparent)}
+.done .ok svg{width:44px;height:44px}
+.done h2{margin:6px 0 0;font:700 30px/1.15 var(--display);letter-spacing:-.02em}
+.done p{margin:0;color:var(--muted);max-width:440px}
+.done .links{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:14px}
+.done .links button{background:none;border:0;color:var(--blue);font:500 14px var(--mono);padding:8px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .empty{background:var(--card);border-radius:10px;padding:28px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
 .empty .icon{width:30px;height:30px;color:var(--red-soft)}
 .empty h3{margin:0;font:600 17px/1.3 var(--display)}
@@ -332,8 +339,8 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
   <div class="box">
     <h2 id="welcome-h"><span>Rate my</span> <s>Professor</s> <span class="stamp">Administrator</span></h2>
     <p>Rating an administrator takes about a minute. Here's how.</p>
-    <video id="intro-video" muted playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=8" aria-label="Walkthrough: how to rate an administrator anonymously, under a minute. Instructions are on screen; background music only.">
-      <source src="media/how-to-post-safely.mp4?v=8" type="video/mp4">
+    <video id="intro-video" muted playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=9" aria-label="Walkthrough: how to rate an administrator anonymously, under a minute. Instructions are on screen; background music only.">
+      <source src="media/how-to-post-safely.mp4?v=9" type="video/mp4">
     </video>
     <div class="vrow">
       <button class="btn" id="intro-sound" type="button" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg><span>Sound on</span></button>
@@ -378,6 +385,7 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 
 <!-- ADMIN DETAIL (overlay view) -->
 <section class="view" id="v-admin" hidden></section>
+<section class="view" id="v-done" hidden aria-live="polite"></section>
 
 <!-- SUBMIT -->
 <section class="view" id="v-submit" hidden>
@@ -429,8 +437,8 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 <section class="view" id="v-how" hidden>
   <div class="sec-h"><h2><svg class="icon"><use href="#i-shield"/></svg>How it works</h2></div>
   <div class="card videocard">
-    <video id="how-video" controls playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=8" aria-describedby="how-video-desc">
-      <source src="media/how-to-post-safely.mp4?v=8" type="video/mp4">
+    <video id="how-video" controls playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=9" aria-describedby="how-video-desc">
+      <source src="media/how-to-post-safely.mp4?v=9" type="video/mp4">
     </video>
     <p class="sub" id="how-video-desc" style="margin:0">Short walkthrough: find your college, pick the person, tap the stars, say what happened, submit. Instructions are on screen; the sound is background music only. <a href="/guides/how-to-post-safely/">Open the video page with every step and safety tip written out</a>.</p>
   </div>
@@ -875,21 +883,33 @@ async function submitReview(){
     const mine = store.get("rma-mine") || {}; const prior = mine[adminId];
     let updated = false;
     if(prior?.id && prior?.key){ const up = await SB.rpc("update_review",{p_id:prior.id, p_key:prior.key, p_review:body}); updated = !up.error; }
-    if(updated) toast("Your earlier review of this person was updated.");
     else {
       const key = randHex(16);
       const ins = await SB.from("reviews").insert({...body, admin_id:adminId, inst_id:f.inst, edit_key_hash: await sha256(key)}).select("id").single();
       if(ins.error) throw ins.error;
-      mine[adminId] = {id:ins.data.id, key}; store.set("rma-mine", mine); step("submit_ok"); toast("Review posted anonymously.");
+      mine[adminId] = {id:ins.data.id, key}; store.set("rma-mine", mine); step("submit_ok");
     }
     S.loadedAdmins.delete(adminId); refreshSummary();
     S.form = {inst:null, admin:null, newAdmin:null, scores:{}, exp:{}, verdict:null, tags:new Set()};
     $("#rv-text").value = ""; $("#chars").textContent = "0 / 2000";
-    S.ui.adminDetail = adminId; go("admin");
+    S.ui.adminDetail = adminId; S.ui.done = {adminId, name:S.admins.get(adminId)?.name || "this administrator", updated}; go("done");
   }catch(e){
     step("submit_error");
     err.textContent = "The review didn't save: " + (e?.message||"unknown error") + (/fetch|network/i.test(e?.message||"") ? ". Check your connection and try again." : "");
   }finally{ btn.disabled = false; btn.innerHTML = `${ic("lock")}Submit review`; }
+}
+
+/* ---------- done ---------- */
+function renderDone(){
+  const d = S.ui.done; if(!d) return;
+  $("#v-done").innerHTML = `<div class="done">
+    <div class="ok"><svg class="icon" aria-hidden="true" style="stroke-width:2.6"><use href="#i-check"/></svg></div>
+    <h2 tabindex="-1" id="done-h">${d.updated ? "Review updated" : "Review posted"}</h2>
+    <p>Thank you. Your review of <b>${esc(d.name)}</b> is ${d.updated ? "updated" : "live"}, and it's anonymous.</p>
+    <p class="sub" style="font-size:13px">You can change it later from this same browser.</p>
+    <div class="links"><button type="button" data-act="done-person">See ${esc(d.name)}'s page</button><button type="button" data-act="done-home">Back to institutions</button></div>
+  </div>`;
+  setTimeout(()=>$("#done-h")?.focus({preventScroll:true}), 30);
 }
 
 /* ---------- how ---------- */
@@ -900,12 +920,13 @@ function renderHow(){
 }
 
 /* ---------- routing ---------- */
-const VIEWS = ["institutions","articles","submit","how","admin"];
+const VIEWS = ["institutions","articles","submit","how","admin","done"];
 function route(force){
   let v = (typeof force==="string" && force) || location.hash.replace("#","") || "institutions"; if(v==="leaderboard") v = "institutions"; if(!VIEWS.includes(v)) v = "institutions";
   if(v==="admin" && !S.ui.adminDetail) v = "institutions";
+  if(v==="done" && !S.ui.done) v = "institutions";
   VIEWS.forEach(x => $("#v-"+x).hidden = x!==v);
-  document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v===v || ((v==="admin"||v==="submit")&&a.dataset.v==="institutions") ? "page" : "false"));
+  document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v===v || ((v==="admin"||v==="submit"||v==="done")&&a.dataset.v==="institutions") ? "page" : "false"));
   if(v!=="admin" && S.view && S.view!=="admin") S.prevView = S.view; else if(v==="admin" && S.view!=="admin") S.prevView = S.view;
   if(v!=="how"){ const hv=document.getElementById("how-video"); if(hv && !hv.paused) hv.pause(); }
   S.view = v; renderView(); window.scrollTo(0,0);
@@ -916,7 +937,7 @@ function renderView(){
   renderStats();
   if(S.view==="submit") step("open_submit"); else if(S.view==="institutions") step("open_institutions"); else if(S.view==="admin") step("view_person");
   AGG = aggregates();
-  ({articles:renderArticles, institutions:renderInstitutions, submit:renderSubmit, how:renderHow, admin:renderAdminDetail})[S.view]?.();
+  ({articles:renderArticles, institutions:renderInstitutions, submit:renderSubmit, how:renderHow, admin:renderAdminDetail, done:renderDone})[S.view]?.();
 }
 const renderAll = () => renderView();
 
@@ -947,6 +968,8 @@ document.addEventListener("click", async e => {
         try{ const m = JSON.parse(localStorage.getItem("rma-fill")||"{}"); m[t.dataset.inst] = Date.now(); localStorage.setItem("rma-fill", JSON.stringify(m)); }catch{}
         const c = $("#fill-card"); if(c) c.outerHTML = fillCard(t.dataset.inst); toast("Thanks! We'll add this college's leadership, usually within 24 hours.");
       }); return; }
+    case "done-person": S.ui.adminDetail = S.ui.done?.adminId; go("admin"); return;
+    case "done-home": go("institutions"); return;
     case "rate-here": S.form.inst = t.dataset.inst; S.form.admin=null; S.form.newAdmin=null; go("submit"); return;
     case "rate-admin": { const a = S.admins.get(t.dataset.admin); S.form.inst = a.instId; S.form.admin = t.dataset.admin; S.form.newAdmin=null; go("submit"); return; }
     case "change-inst": S.form.inst = null; S.form.admin = null; S.form.newAdmin = null; return renderSubmit();
