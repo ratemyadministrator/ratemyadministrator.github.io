@@ -1,0 +1,23 @@
+name: Site check
+
+# Tests the live review form in Chrome, iPhone Safari and Android Chrome without saving anything.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 17 * * 1"   # Mondays
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright && python -m playwright install --with-deps chromium webkit
+      - run: python scripts/site_check.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-check
+          path: site_check_*
