@@ -118,6 +118,8 @@ select.sel:focus,input.txt:focus,textarea.txt:focus{border-color:var(--blue)}
 .alist{display:flex;flex-direction:column;gap:12px}
 .acard{background:var(--card);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:12px;text-align:left;border:0;width:100%}
 .acard:hover{background:var(--card-hi)}
+.acard .readmore{align-self:flex-start;font:600 14px/1 var(--display);background:var(--blue-bg);color:var(--blue);padding:10px 14px;border-radius:8px;display:inline-flex;gap:6px;align-items:center}
+.acard:hover .readmore{filter:brightness(1.15)}
 .ahead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
 .aid{display:flex;gap:12px;min-width:0}
 .avatar{width:46px;height:46px;border-radius:8px;background:var(--card-hi);display:grid;place-items:center;font:700 16px/1 var(--display);color:var(--fg);flex:none;position:relative;overflow:hidden}
@@ -650,9 +652,10 @@ function adminCard(id){
       <div style="min-width:0"><p class="aname">${esc(ad.name)}</p><div class="ameta">${esc(ad.title||LEVELS[ad.level]||"")}</div>
       <div class="ainst">${esc(inst?inst.name:ad.instName||"")}${inst?` · ${esc(inst.state)}`:""}</div></div></div>
       <div class="score"><b class="t-${tn} num">${fmt(g?.overall)}</b><span class="num">${g?g.n:0} review${g&&g.n===1?"":"s"}</span></div></div>
-    ${g?`<div class="indices"><div><span>Treatment</span><b class="t-${tone(g.grp.people)}-ink num">${fmt(g.grp.people)}</b></div><div><span>Process</span><b class="t-${tone(g.grp.process)}-ink num">${fmt(g.grp.process)}</b></div><div><span>Weakest</span><b class="t-${tone(g.weak?g.avg[g.weak.k]:null)}-ink num">${g.weak?`${esc(g.weak.s)} ${fmt(g.avg[g.weak.k])}`:"--"}</b></div></div>`:""}
+    ${g?`<div class="indices"><div><span>Treatment</span><b class="t-${tone(g.grp.people)}-ink num">${fmtNA(g.grp.people)}</b></div><div><span>Process</span><b class="t-${tone(g.grp.process)}-ink num">${fmtNA(g.grp.process)}</b></div><div><span>Weakest</span><b class="t-${tone(g.weak?g.avg[g.weak.k]:null)}-ink num">${g.weak?`${esc(g.weak.s)} ${fmt(g.avg[g.weak.k])}`:"--"}</b></div></div>`:""}
     ${topTags.length?`<div class="tags">${topTags.map(([t,c])=>`<span class="tag ${posSet.has(t)?"pos":"neg"}">${esc(t)} <span class="num" style="opacity:.7">${c}</span></span>`).join("")}</div>`:""}
     ${g?.latest?.text?`<p class="quote">"${esc(g.latest.text.length>220?g.latest.text.slice(0,217)+"...":g.latest.text)}"</p>`:""}
+    ${g?`<span class="readmore">See full ratings and review${g.n===1?"":"s"} ${ic("arrow","sm")}</span>`:""}
   </button>`;
 }
 
