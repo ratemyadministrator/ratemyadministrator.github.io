@@ -571,6 +571,7 @@ const toneLabel = {crit:"Red alert", warn:"Caution", ok:"Fair", good:"Trusted", 
 /* Badge on an administrator: no verdict-style label until MIN_DETAIL_N reviews, so one review can't brand anyone. */
 const badge = (g, tn) => g && g.n < MIN_DETAIL_N ? `<i class="t-none" title="Fewer than ${MIN_DETAIL_N} reviews">TOO FEW</i>` : `<i class="t-${tn}">${toneLabel[tn].toUpperCase()}</i>`;
 const fmt = v => v==null ? "--" : v.toFixed(1);
+const fmtNA = v => v==null ? "N/A" : v.toFixed(1);
 const dateStr = ms => ms ? new Date(ms).toLocaleDateString(undefined,{year:"numeric",month:"short",timeZone:"UTC"}) : "";
 /* Reviewer details are shown in broad groups only, and only once an administrator has MIN_DETAIL_N reviews. */
 const MIN_DETAIL_N = 3;
@@ -738,6 +739,7 @@ function fillCard(instId){
 }
 
 /* ---------- admin detail ---------- */
+const REV_PAGE = 5;
 function renderAdminDetail(){
   if(S.db && S.ui.adminDetail && !S.loadedAdmins.has(S.ui.adminDetail)){ loadAdminReviews(S.ui.adminDetail).then(()=>{ if(S.view==="admin"){ AGG = aggregates(); renderAdminDetail(); } }); }
   const id = S.ui.adminDetail, ad = S.admins.get(id); const box = $("#v-admin");
@@ -750,20 +752,20 @@ function renderAdminDetail(){
     <div style="min-width:0"><h2>${esc(ad.name)}</h2><div class="sub">${esc(ad.title||"")}${ad.title?" · ":""}${esc(LEVELS[ad.level]||"")}</div>
     ${inst?`<button class="btn ghost" data-inst="${esc(inst.id)}" style="font:500 11px/1.4 var(--mono)">${esc(inst.name)} · ${esc(inst.state)}</button>`:""}</div></div>
     <div class="score"><b class="t-${tn} num">${fmt(g?.overall)}</b><span class="num">${g?g.n:0} reviews</span></div></div>
-    ${g?`<div class="kv"><div><span class="label">Renewal endorsed</span><b class="num">${g.votes?Math.round(100*g.yes/g.votes)+"%":"--"}</b></div></div>`:""}
+    ${g?`<div class="kv"><div><span class="label">Renewal endorsed</span><b class="num">${g.votes?Math.round(100*g.yes/g.votes)+"%":"N/A"}</b></div></div>`:""}
   </div>
-  ${g?`<div class="card">${Object.entries(GROUPS).map(([gk,gl])=>`<span class="label">${gl} · <span class="num">${fmt(g.grp[gk])}</span></span><div class="bars">${METRICS.filter(m=>m.g===gk).map(m=>{const v=g.avg[m.k];return `<div class="bar"><span>${esc(m.t)}</span><span class="v t-${tone(v)}-ink num">${fmt(v)}</span><div class="track"><div class="fill" style="width:${(v/5*100).toFixed(0)}%;background:var(--${{crit:"red-soft",warn:"amber",ok:"blue",good:"green",none:"faint"}[tone(v)]})"></div></div></div>`}).join("")}</div>`).join("")}
+  ${g?`<div class="card">${Object.entries(GROUPS).map(([gk,gl])=>`<span class="label">${gl} · <span class="num">${fmtNA(g.grp[gk])}</span></span><div class="bars">${METRICS.filter(m=>m.g===gk).map(m=>{const v=g.avg[m.k];return `<div class="bar"><span>${esc(m.t)}</span><span class="v t-${tone(v)}-ink num">${fmtNA(v)}</span><div class="track"><div class="fill" style="width:${(v/5*100).toFixed(0)}%;background:var(--${{crit:"red-soft",warn:"amber",ok:"blue",good:"green",none:"faint"}[tone(v)]})"></div></div></div>`}).join("")}</div>`).join("")}
    ${g.tags.size?`<div class="tags">${[...g.tags.entries()].sort((a,b)=>b[1]-a[1]).map(([t,c])=>`<span class="tag ${posSet.has(t)?"pos":"neg"}">${esc(t)} <span class="num" style="opacity:.7">${c}</span></span>`).join("")}</div>`:""}</div>`:""}
   ${g?expCard(g):""}
-  <button class="btn primary" data-act="rate-admin" data-admin="${esc(id)}">${ic("pen")}Review ${esc(ad.name.split(" ")[0]||"this administrator")}</button>
-  <div class="sec-h"><h2 style="font-size:16px">Reviews</h2></div>${revs.length && revs.length<MIN_DETAIL_N?`<p class="sub" style="margin:-4px 0 10px">To protect reviewers, details like role and years appear once ${MIN_DETAIL_N} or more people have reviewed this administrator.</p>`:""}
-  ${revs.map(r=>`<article class="rv"><div class="rvh"><span>${revs.length>=MIN_DETAIL_N ? esc(reviewerLine(r)) : "Anonymous reviewer"}</span><span class="num">${dateStr(r.createdAt)}</span></div>
-    <div class="indices">${METRICS.map(m=>`<div><span>${esc(m.s)}</span><b class="t-${tone(r.scores?.[m.k])}-ink num">${r.scores?.[m.k]??"N/A"}</b></div>`).join("")}</div>
+  <div class="sec-h"><h2 style="font-size:16px">Reviews${revs.length?` <span class="sub num" style="font-weight:400">(${revs.length})</span>`:""}</h2></div>${revs.length && revs.length<MIN_DETAIL_N?`<p class="sub" style="margin:-4px 0 10px">To protect reviewers, details like role and years appear once ${MIN_DETAIL_N} or more people have reviewed this administrator.</p>`:""}
+  ${revs.slice(0, S.ui.revLimit?.[id] || REV_PAGE).map(r=>`<article class="rv"><div class="rvh"><span>${revs.length>=MIN_DETAIL_N ? esc(reviewerLine(r)) : "Anonymous reviewer"}</span><span class="num">${dateStr(r.createdAt)}</span></div>
     ${r.text?`<p>${esc(r.text)}</p>`:""}
     <div class="row" style="justify-content:space-between">${(r.tags||[]).length?`<div class="tags">${r.tags.map(t=>`<span class="tag ${posSet.has(t)?"pos":"neg"}">${esc(t)}</span>`).join("")}</div>`:"<span></span>"}
     <span class="label">Renewal: ${esc({yes:"Yes",no:"No",abstain:"N/A"}[r.verdict]||"--")}</span></div>
     <button class="btn ghost" data-act="report" data-id="${esc(r._id)}" style="align-self:flex-start;font:500 11px/1 var(--mono);color:var(--faint)">${ic("flag","sm")}Report this review</button>
-  </article>`).join("") || `<div class="empty"><p>No reviews yet.</p></div>`}`;
+  </article>`).join("") || `<div class="empty"><p>No reviews yet.</p></div>`}
+  ${revs.length > (S.ui.revLimit?.[id] || REV_PAGE) ? `<button class="btn block" data-act="more-reviews" data-admin="${esc(id)}">Show more reviews (${revs.length - (S.ui.revLimit?.[id] || REV_PAGE)} more)</button>` : ""}
+  <button class="btn primary block" data-act="rate-admin" data-admin="${esc(id)}" style="margin-top:6px">${ic("pen")}Review ${esc(ad.name.split(" ")[0]||"this administrator")}</button>`;
 }
 
 function expCard(g){
@@ -973,6 +975,7 @@ document.addEventListener("click", async e => {
         const c = $("#fill-card"); if(c) c.outerHTML = fillCard(t.dataset.inst); toast("Thanks! We'll add this college's leadership, usually within 24 hours.");
       }); return; }
     case "done-person": S.ui.adminDetail = S.ui.done?.adminId; go("admin"); return;
+    case "more-reviews": { S.ui.revLimit = S.ui.revLimit || {}; const k = t.dataset.admin; S.ui.revLimit[k] = (S.ui.revLimit[k] || REV_PAGE) + REV_PAGE; return renderAdminDetail(); }
     case "done-home": go("institutions"); return;
     case "rate-here": cstep(t.dataset.inst, "rate"); S.form.inst = t.dataset.inst; S.form.admin=null; S.form.newAdmin=null; go("submit"); return;
     case "rate-admin": { const a = S.admins.get(t.dataset.admin); S.form.inst = a.instId; S.form.admin = t.dataset.admin; S.form.newAdmin=null; go("submit"); return; }
