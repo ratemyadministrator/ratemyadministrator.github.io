@@ -446,5 +446,25 @@
     ],
     "posted_at": "2026-12-08T20:54:01.881200Z",
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n46q7gojp72k"
+  },
+  {
+    "id": "video-walkthrough-1209",
+    "kind": "site",
+    "priority": true,
+    "text": "Rating an administrator takes about a minute: find your college, pick the person, tap the stars, say what happened. No name, no email, no account.\n\nThe whole thing, start to finish:\nratemyadministrator.github.io\n\n#HigherEd #AcademicSky",
+    "links": [
+      {
+        "text": "ratemyadministrator.github.io",
+        "url": "https://ratemyadministrator.github.io/"
+      }
+    ],
+    "video": "media/how-to-post-safely.mp4",
+    "aspect": [
+      1920,
+      1080
+    ],
+    "alt": "A 56-second screen recording of Rate My Administrator. The title shows 'Rate my Professor', Professor gets crossed out and an Administrator stamp lands over it. Then: 1 find your college by searching, 2 tap Rate or add an administrator, 3 pick the person, 4 tap the stars or choose N/A, 5 write what happened, 6 no name, no email, no account, then submit, and a Review posted confirmation appears. Background lo-fi music; all instructions are on screen.",
+    "posted_at": "2026-12-09T17:28:15.087946Z",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4av73ta5m2e"
   }
 ]

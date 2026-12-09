@@ -218,5 +218,16 @@
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n46dz3rvp62f",
     "at": "2026-12-08T17:15:44.174032Z",
     "result": "replied"
+  },
+  {
+    "to_uri": "at://did:plc:ssuntomcuqizr3jl53slgdrv/app.bsky.feed.post/3n45scdwpjc2p",
+    "to_cid": "bafyreih54x2arvgex22zntklzcqa2vnwrldyldusn3eqfwx5bvko6ygt7i",
+    "root_uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n43srofem52e",
+    "root_cid": "bafyreicxkz5ljhgrksv4c6vhzlv6ivnpq2qvp7uzcendf2q5c2z7qiow3i",
+    "text": "A pledge isn't a guarantee, agreed. What matters is whether the governance and labor beats survive. Faculty mostly learn what's been decided about them from trade press. Fewer reporters means more decisions made with nobody watching.",
+    "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4av4kf5kx2w",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4av4kf5kx2w",
+    "at": "2026-12-09T17:27:13.261036Z",
+    "result": "replied"
   }
 ]
