@@ -205,7 +205,7 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 .plusbtn .icon{width:18px;height:18px;stroke-width:2.6}
 .plusbtn:hover{filter:brightness(1.1)}
 .welcome{position:fixed;inset:0;z-index:60;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(6px);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
-.welcome .box{background:var(--card);border-radius:14px;padding:22px 18px;width:100%;max-width:420px;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.welcome .box{background:var(--card);border-radius:14px;padding:22px 18px;width:100%;max-width:760px;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .welcome h2{margin:0;font:700 24px/1.15 var(--display);letter-spacing:-.02em;text-transform:uppercase;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
 .welcome h2 s{color:var(--faint);text-decoration-color:var(--red);text-decoration-thickness:3px}
 .welcome p{margin:0;color:var(--muted)}
@@ -216,7 +216,10 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 .choice small{color:var(--muted);font-size:13px}
 .choice.rate .ci{background:var(--red);color:var(--red-ink)}
 .choice.read .ci{background:var(--blue-bg);color:var(--blue)}
-.welcome video{width:100%;max-height:58vh;border-radius:10px;background:#000;aspect-ratio:4/5;object-fit:contain}
+.welcome video{width:100%;max-height:62vh;border-radius:10px;background:#000;aspect-ratio:16/9;object-fit:contain}
+.welcome .vrow{display:flex;gap:10px}
+.welcome .vrow .btn{flex:1}
+#intro-sound{display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .artlist{display:flex;flex-direction:column;gap:12px}
 .artcard{display:flex;flex-direction:column;gap:8px;background:var(--card);border-radius:12px;padding:12px;color:inherit;text-decoration:none}
 .artcard img{width:100%;height:auto;border-radius:8px}
@@ -269,7 +272,7 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 .vstate small{display:block;color:var(--muted);font-family:var(--mono);font-size:10.5px;overflow-wrap:anywhere}
 
 /* how it works */
-.videocard video{display:block;width:100%;max-width:420px;margin:0 auto;aspect-ratio:4/5;border-radius:8px;background:var(--well)}
+.videocard video{display:block;width:100%;aspect-ratio:16/9;border-radius:8px;background:var(--well)}
 .flow{display:flex;flex-direction:column;gap:0;counter-reset:f}
 .flow li{list-style:none;display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding-bottom:16px;position:relative}
 .flow li::before{counter-increment:f;content:counter(f);width:28px;height:28px;border-radius:50%;background:var(--card-hi);display:grid;place-items:center;font:600 12px/1 var(--mono);color:var(--blue)}
@@ -328,11 +331,14 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcome-h" hidden>
   <div class="box">
     <h2 id="welcome-h"><span>Rate my</span> <s>Professor</s> <span class="stamp">Administrator</span></h2>
-    <p>How to post an anonymous review, in under two minutes.</p>
-    <video id="intro-video" muted playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=4" aria-label="Walkthrough: how to post an anonymous review safely. No sound; instructions are on screen.">
-      <source src="media/how-to-post-safely.mp4?v=4" type="video/mp4">
+    <p>Rating an administrator takes about a minute. Here's how.</p>
+    <video id="intro-video" muted playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=5" aria-label="Walkthrough: how to rate an administrator anonymously, about 30 seconds. Instructions are on screen; background music only.">
+      <source src="media/how-to-post-safely.mp4?v=5" type="video/mp4">
     </video>
-    <button class="btn primary block" id="skip-intro" type="button">Skip video</button>
+    <div class="vrow">
+      <button class="btn" id="intro-sound" type="button" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg><span>Sound on</span></button>
+      <button class="btn primary" id="skip-intro" type="button">Skip video</button>
+    </div>
   </div>
 </div>
 <main class="wrap">
@@ -423,10 +429,10 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 <section class="view" id="v-how" hidden>
   <div class="sec-h"><h2><svg class="icon"><use href="#i-shield"/></svg>How it works</h2></div>
   <div class="card videocard">
-    <video id="how-video" controls playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=4" aria-describedby="how-video-desc">
-      <source src="media/how-to-post-safely.mp4?v=4" type="video/mp4">
+    <video id="how-video" controls playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=5" aria-describedby="how-video-desc">
+      <source src="media/how-to-post-safely.mp4?v=5" type="video/mp4">
     </video>
-    <p class="sub" id="how-video-desc" style="margin:0">Walkthrough: finding your college, rating and posting a review, requesting a college that isn't filled in yet, then six ways to protect yourself. No sound; all instructions are on screen. <a href="/guides/how-to-post-safely/">Open the video page with every step written out</a>.</p>
+    <p class="sub" id="how-video-desc" style="margin:0">30-second walkthrough: find your college, pick the person, tap the stars, say what happened, submit. Instructions are on screen; the sound is background music only. <a href="/guides/how-to-post-safely/">Open the video page with every step and safety tip written out</a>.</p>
   </div>
   <div class="card">
     <ol class="flow" style="margin:0;padding:0">
@@ -460,7 +466,7 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
     <summary><span><h2 style="font-size:16px;margin:0">Help guides</h2><span class="fold-hint">Questions, safety and how-to</span></span><svg class="icon fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <ul class="lim">
       <li><a href="/guides/faq/">Questions and answers</a>: anonymity, who can post, moderation and removals.</li>
-      <li><a href="/guides/how-to-post-safely/">How to post a review safely (video)</a>: the two-minute walkthrough with every step and safety tip written out.</li>
+      <li><a href="/guides/how-to-post-safely/">How to post a review safely (video)</a>: the 30-second walkthrough, plus every step and safety tip written out.</li>
       <li>News and explainers are under the <a href="#articles">Articles</a> tab.</li>
     </ul>
   </details>
@@ -1026,6 +1032,8 @@ async function connect(){
   $("#skip-intro").addEventListener("click", close);
   v.addEventListener("ended", close);
   v.addEventListener("click", () => { v.controls = true; });
+  const snd = $("#intro-sound");
+  snd.addEventListener("click", () => { v.muted = !v.muted; snd.setAttribute("aria-pressed", String(!v.muted)); snd.querySelector("span").textContent = v.muted ? "Sound on" : "Sound off"; if(v.paused){ try{ const p = v.play(); if(p) p.catch(()=>{}); }catch(e){} } });
   document.addEventListener("keydown", e => { if(e.key==="Escape" && !w.hidden) close(); });
 })();
 // Deep links from the static college and review pages: /?inst=<id> or /?admin=<id>
