@@ -11,7 +11,7 @@ Needs SUPABASE_URL, SUPABASE_SECRET_KEY; GEMINI_API_KEY optional. Prints counts 
 """
 import datetime as dt, html, json, os, re, time, urllib.error, urllib.parse, urllib.request
 
-MAX_PER_RUN = 20
+MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN") or 20)
 PAGE_CHARS = 60000      # sent to Gemini
 STORE_CHARS = 20000     # kept in fetch_queue.page_text
 UA = "Mozilla/5.0 (compatible; RateMyAdministratorBot/1.0; +https://ratemyadministrator.github.io)"
@@ -150,6 +150,8 @@ def main():
                 patch.update(status="extract_error", error=str(e)[:400])
                 counts["extract_error"] += 1
         rest("PATCH", f"fetch_queue?id=eq.{r['id']}", patch)
+        if MAX_PER_RUN > 20:
+            time.sleep(4)  # stay under the free Gemini per-minute limit on big batches
     print(f"{len(rows)} pages: " + ", ".join(f"{k} {v}" for k, v in counts.items() if v) + ("" if key else " (no Gemini key: text only)"))
 
 

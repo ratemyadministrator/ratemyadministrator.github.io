@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "29 */3 * * *"
   workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "Pages to read this run (default 20)"
+        type: string
+        default: "20"
 
 permissions:
   contents: read
@@ -25,4 +30,5 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_PER_RUN: ${{ inputs.max_pages }}
         run: python3 scripts/read_pages.py
