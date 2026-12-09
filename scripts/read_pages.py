@@ -66,6 +66,10 @@ SCHEMA = {"type": "object", "properties": {"people": {"type": "array", "items": 
     "required": ["name", "title"]}}}, "required": ["people"]}
 
 
+class QuotaExhausted(Exception):
+    pass
+
+
 def gemini(key, purpose, instructions, url, text):
     task = {
         "directory": "List every administrator on this page: presidents, chancellors, vice presidents, deans, associate deans, directors, and trustees/board members.",
@@ -98,6 +102,8 @@ def gemini(key, purpose, instructions, url, text):
                 errs.append(f"{model} {e.code} {detail}".strip())
                 if e.code == 400 and "think" in detail.lower() and model not in NO_THINK_CFG:
                     NO_THINK_CFG.add(model)  # this model rejects the no-thinking setting; next pass sends without it
+                if e.code == 429 and "quota" in detail.lower() and model == MODELS[-1]:
+                    raise QuotaExhausted("; ".join(errs[-3:]))
                 if e.code in (401, 403):
                     raise RuntimeError("; ".join(errs))
             except Exception as e:
@@ -134,6 +140,10 @@ SKIP_WORDS = re.compile(r"admission|apply|athletic|news|event|calendar|login|por
 
 INDEX_WORDS = re.compile(r"offices|departments|a-z|a to z|directory|administrative (offices|services)|campus services|resources for (faculty|employees)", re.I)
 OFFICE_WORDS = re.compile(r"facilit|maintenance|physical plant|information technology|\bIT\b|technology services|financial aid|human resources|registrar|records|business office|bursar|student accounts|accounts payable|payroll|purchasing|procurement|budget|finance|admissions|enrollment|student affairs|student life|counseling|disability|accessib|library|libraries|public safety|police|security|dining|food service|bookstore|housing|residence|athletics|health services|career|advising|tutoring|learning center|marketing|communications|institutional research|grants|research office|foundation|veterans|international|testing|child care|childcare|custodial|grounds|transportation|parking|mail|print|events|conference|continuing education|workforce", re.I)
+
+
+GOOD_PATH = re.compile(r"/(leadership|administration|administrators|cabinet|trustees?|board-of|board-trustees|boards|governance|senior|executive|officers|deans?|president|presidents-office|office-of-the-president|directory|offices?|staff|team|org)(/|-|_|\.|$)", re.I)
+BAD_PATH = re.compile(r"history|our-story|/programs?/|polic|hours|committees|our-campus|alumni|examen|message-from|centers-for|advisory", re.I)
 
 
 def discover_offices(r, raw, depth):
@@ -177,10 +187,12 @@ def discover(r, raw):
         if u.scheme not in ("http", "https") or not u.netloc.lower().removeprefix("www.").endswith(host):
             continue
         hay = label + " " + u.path
-        if not LINK_WORDS.search(hay) or SKIP_WORDS.search(hay) or len(label) > 60:
+        if not LINK_WORDS.search(hay) or SKIP_WORDS.search(hay) or BAD_PATH.search(u.path) or len(label) > 60:
             continue
         about_only = re.fullmatch(r"\s*about( us)?\s*", label, re.I) is not None
         if about_only and depth < 1:
+            continue
+        if not about_only and not GOOD_PATH.search(u.path):
             continue
         found.setdefault(url, "discover" if about_only else "directory")
     have = {x["url"] for x in (rest("GET", f"fetch_queue?select=url&inst_id=eq.{urllib.parse.quote(r['inst_id'] or '')}") or [])}
@@ -220,6 +232,9 @@ def main():
                 patch["extracted"] = verify(gemini(key, r["purpose"], r.get("instructions"), r["url"], text), text)
                 patch["status"] = "ok"
                 counts["ok"] += 1
+            except QuotaExhausted as e:
+                print("Gemini daily quota used up; stopping and leaving the rest queued:", str(e)[:200])
+                break
             except Exception as e:
                 patch.update(status="extract_error", error=str(e)[:400])
                 counts["extract_error"] += 1
