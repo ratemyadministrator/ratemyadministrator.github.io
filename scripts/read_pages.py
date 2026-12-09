@@ -15,9 +15,10 @@ MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN") or 20)
 PAGE_CHARS = 60000      # sent to Gemini
 STORE_CHARS = 20000     # kept in fetch_queue.page_text
 UA = "Mozilla/5.0 (compatible; RateMyAdministratorBot/1.0; +https://ratemyadministrator.github.io)"
-MODELS = [m for m in dict.fromkeys([os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash", "gemini-flash-latest",
-          "gemini-2.5-flash-lite", "gemini-flash-lite-latest", "gemini-2.0-flash"])]
+MODELS = [m for m in dict.fromkeys([os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite", "gemini-3.1-flash-lite",
+          "gemini-flash-lite-latest", "gemini-3.6-flash", "gemini-flash-latest"])]
 MAX_ATTEMPTS = 4
+NO_THINK_CFG = set()
 
 
 def rest(method, path, body=None):
@@ -80,8 +81,9 @@ def gemini(key, purpose, instructions, url, text):
     errs = []
     for rnd in range(2):                      # two passes over the models, with a pause between
         for model in MODELS:
+            b = body if model not in NO_THINK_CFG else {**body, "generationConfig": {k: v for k, v in body["generationConfig"].items() if k != "thinkingConfig"}}
             req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                         data=json.dumps(body).encode(), method="POST",
+                                         data=json.dumps(b).encode(), method="POST",
                                          headers={"Content-Type": "application/json", "x-goog-api-key": key})
             try:
                 with urllib.request.urlopen(req, timeout=120) as r:
@@ -94,6 +96,8 @@ def gemini(key, purpose, instructions, url, text):
                 except Exception:
                     pass
                 errs.append(f"{model} {e.code} {detail}".strip())
+                if e.code == 400 and "think" in detail.lower() and model not in NO_THINK_CFG:
+                    NO_THINK_CFG.add(model)  # this model rejects the no-thinking setting; next pass sends without it
                 if e.code in (401, 403):
                     raise RuntimeError("; ".join(errs))
             except Exception as e:
