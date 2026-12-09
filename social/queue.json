@@ -221,5 +221,17 @@
     ],
     "image": "media/guides/what-does-your-college-pay-its-leaders.jpg",
     "alt": "What does your college pay its leaders? California agencies must say within 10 days whether a records request seeks disclosable records, with up to 14 more days with written notice. The State Controller launched a public pay and benefit database in 2010. The database generally lists positions, not people."
+  },
+  {
+    "id": "news-lbcc-adjunct-settlement",
+    "kind": "news",
+    "not_before": "2026-12-13",
+    "text": "Long Beach Community College District agreed to pay $18 million to more than 1,450 part-time professors who said they had to grade, prep and answer students off the clock, unpaid.\n\nSimilar suits against other districts and the state system are still in court. EdSource has the story #HigherEd",
+    "links": [
+      {
+        "text": "EdSource has the story",
+        "url": "https://edsource.org/?p=751917"
+      }
+    ]
   }
 ]
