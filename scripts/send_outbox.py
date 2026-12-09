@@ -72,6 +72,12 @@ def main():
     if not pw:
         print("GMAIL_APP_PASSWORD not set; nothing sent.")
         return
+    # Only send in reading hours: 8 AM to 6 PM Pacific (emails sent at dawn get buried).
+    from zoneinfo import ZoneInfo
+    hour = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).hour
+    if not (8 <= hour < 18) and os.environ.get("FORCE_SEND") != "1":
+        print(f"Outside sending hours ({hour}:00 Pacific); waiting.")
+        return
     now = urllib.parse.quote(datetime.datetime.now(datetime.timezone.utc).isoformat())
     rows = rest("GET", f"email_outbox?select=*&sent_at=is.null&attempts=lt.3&send_after=lte.{now}"
                        f"&order=send_after.asc&limit={MAX_PER_RUN}") or []
