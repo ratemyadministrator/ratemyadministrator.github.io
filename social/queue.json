@@ -1,5 +1,23 @@
 [
   {
+    "id": "classified-staff-video-1209",
+    "kind": "site",
+    "priority": true,
+    "text": "Classified professionals work under college administrators every day, in facilities, IT, financial aid, HR, business services and more.\n\nYou can rate the directors, managers, deans and VPs you report to. Anonymous, no account, about a minute:\nratemyadministrator.github.io\n\n#ClassifiedStaff #HigherEd",
+    "links": [
+      {
+        "text": "ratemyadministrator.github.io",
+        "url": "https://ratemyadministrator.github.io/"
+      }
+    ],
+    "video": "media/how-to-post-safely.mp4",
+    "aspect": [
+      1920,
+      1080
+    ],
+    "alt": "A 56-second screen recording of Rate My Administrator. The title shows 'Rate my Professor', Professor gets crossed out and an Administrator stamp lands over it. Then: 1 find your college by searching, 2 tap Rate or add an administrator, 3 pick the person, 4 tap the stars or choose N/A, 5 write what happened, 6 no name, no email, no account, then submit, and a Review posted confirmation appears. Background lo-fi music; all instructions are on screen."
+  },
+  {
     "id": "news-aaup-ai-report",
     "kind": "news",
     "not_before": "2026-12-03",

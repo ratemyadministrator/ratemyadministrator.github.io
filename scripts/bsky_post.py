@@ -23,6 +23,7 @@ import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.req
 API = "https://bsky.social/xrpc/"
 QUEUE, POSTED = "social/queue.json", "social/posted.json"
 FOLLOW, FOLLOWED = "social/follow.json", "social/followed.json"
+DELETE = "social/delete.json"  # our own post URLs the owner asked to remove
 NO_FOLLOW = "social/no_follow.json"  # handles never to follow or engage with (spam, bots, hostile, Merced-area)
 LOCAL_BLOCK = re.compile(r"\bmerced", re.I)  # posts mentioning this are never offered for reposts or comments
 FOLLOWS_PER_RUN = 25
@@ -148,6 +149,27 @@ def replace_old(s, url):
         print(f"Old post has {n} likes/reposts/replies/quotes; leaving it up."); return False
     call("com.atproto.repo.deleteRecord", {"repo": s["did"], "collection": "app.bsky.feed.post", "rkey": rkey}, s["accessJwt"])
     print("Deleted the old post it replaces:", url); return True
+
+
+def delete_requested(s):
+    """Delete our own posts listed in social/delete.json (owner-approved, even if they have likes), mark them in posted.json, clear the list."""
+    urls = load(DELETE)
+    if not urls:
+        return
+    history = load(POSTED); now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    left = []
+    for url in urls:
+        rkey = url.rstrip("/").rsplit("/", 1)[1]
+        try:
+            call("com.atproto.repo.deleteRecord", {"repo": s["did"], "collection": "app.bsky.feed.post", "rkey": rkey}, s["accessJwt"])
+            print("Deleted:", url)
+            for h in history:
+                if h.get("url") == url:
+                    h["deleted_at"] = now
+        except Exception as e:
+            print(f"::warning::Couldn't delete {url}: {e}"); left.append(url)
+    json.dump(history, open(POSTED, "w"), indent=2, ensure_ascii=False)
+    json.dump(left, open(DELETE, "w"), indent=2)
 
 
 def follow_some(s):
@@ -635,6 +657,7 @@ def main():
         record_stats(s)
         record_engagement(s)
         return
+    delete_requested(s)
     follow_some(s)
     unfollow_blocked(s)
     starter_pack(s)
