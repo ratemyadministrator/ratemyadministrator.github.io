@@ -304,6 +304,13 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 .toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--card-top);color:var(--fg);padding:10px 14px;border-radius:8px;font-size:13px;z-index:40;max-width:calc(100% - 32px)}
 @media (prefers-reduced-motion:no-preference){.acard,.irow,.btn,.chip{transition:background .15s}}
 @media (max-width:480px){.indices{grid-template-columns:repeat(2,minmax(0,1fr))}.brandmark .full{display:none}}
+/* Home (Institutions list): the big logo, no Anonymous chip */
+body.home .topbar{position:relative;border-bottom:0;background:none;backdrop-filter:none}
+body.home .topbar .wrap{height:auto;padding:22px 0 6px;justify-content:center}
+body.home .topbar .vchip{display:none}
+body.home .brandmark{font-size:clamp(26px,8vw,40px);gap:6px 12px;flex-wrap:wrap;justify-content:center;letter-spacing:-.02em;line-height:1.05}
+body.home .brandmark s,body.home .brandmark .full{display:inline;text-decoration-thickness:4px}
+body.home .brandmark .stamp{font-size:.72em;transform:rotate(-3deg);padding:5px 12px;box-shadow:0 0 22px color-mix(in srgb,var(--red) 40%,transparent)}
 </style>
 </head>
 <body>
@@ -701,6 +708,7 @@ function renderLeaderboard(){
 
 /* ---------- institutions ---------- */
 function renderInstitutions(){
+  document.body.classList.toggle("home", S.view==="institutions" && !S.ui.instDetail);
   document.querySelectorAll("#in-type .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.t===S.ui.inTab));
   if(S.ui.instDetail){ $("#inst-browse").hidden = true; $("#inst-detail").hidden = false; renderInstDetail(); return; }
   $("#inst-browse").hidden = false; $("#inst-detail").hidden = true;
@@ -944,6 +952,7 @@ function step(name){ try{ if(!S.db || navigator.webdriver || /bot|crawl|spider|s
 // Per-college counts: one number per college per day (opened, tapped Rate), never anything about the visitor.
 function cstep(inst, kind){ try{ if(!inst || !S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_c_"+kind+"_"+inst; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); S.db.rpc("bump_college",{p_inst:inst, p_kind:kind}).then(()=>{},()=>{}); }catch(e){} }
 function renderView(){
+  document.body.classList.toggle("home", S.view==="institutions" && !S.ui.instDetail);
   renderStats();
   if(S.view==="submit") step("open_submit"); else if(S.view==="institutions") step("open_institutions"); else if(S.view==="admin") step("view_person");
   AGG = aggregates();
