@@ -307,7 +307,7 @@ def main():
     url, key = config()
     d = json.load(open(os.path.join(ROOT, "data/directory.json")))
     inst = {r[0]: {"id": r[0], "name": r[1], "city": r[2], "state": r[3]} for r in d["inst"]}
-    admins = fetch_all(url, key, "admins?select=id,name,title,level,inst_id,also_inst&order=name")
+    admins = fetch_all(url, key, "admins?select=id,name,title,level,inst_id,also_inst&status=eq.active&order=name")
     summary = {s["id"]: s for s in fetch_all(url, key, "admin_summary?select=*")}
     reviewed = list(summary)
     reviews = {}
