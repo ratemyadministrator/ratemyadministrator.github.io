@@ -132,6 +132,8 @@ def main():
     fetch_pending = n("fetch_queue?select=id&fetched_at=is.null")
     fetch_done = n(f"fetch_queue?select=id&fetched_at=gte.{q(DAY_AGO)}")
     funnel_rows = safe(lambda: rest(f"funnel_daily?select=day,step,n&day=gte.{today_pt - dt.timedelta(days=7)}"), [])
+    college_rows = safe(lambda: rest(f"college_daily?select=day,inst_id,opened,rate_taps&day=gte.{today_pt - dt.timedelta(days=7)}"), [])
+    review_insts = safe(lambda: rest(f"reviews?select=inst_id,created_at&created_at=gte.{q(WEEK_AGO)}"), [])
     notes = safe(lambda: rest(f"run_notes?select=section,note,created_at&created_at=gte.{q(NOW - dt.timedelta(hours=26))}&order=id"), [])
 
     # --- Bluesky, from the repo
@@ -182,6 +184,26 @@ def main():
     if funnel_rows:
         parts.append("<h3>Review funnel (visitors, not bots)</h3>" + table(["Step", "Yesterday", "Last 7 days"],
                      [(E(lbl), fy.get(k, 0), fw.get(k, 0)) for k, lbl in order]))
+
+    # Which colleges people opened (counts only)
+    if college_rows:
+        try:
+            names = {x[0]: f"{x[1]} ({x[3]})" for x in json.load(open("data/directory.json"))["inst"]}
+        except Exception:
+            names = {}
+        agg = {}
+        for r in college_rows:
+            a = agg.setdefault(r["inst_id"], [0, 0, 0, 0, 0])
+            if r["day"] == str(yday_pt):
+                a[0] += r["opened"]; a[1] += r["rate_taps"]
+            a[2] += r["opened"]; a[3] += r["rate_taps"]
+        for r in review_insts:
+            if r.get("inst_id") in agg:
+                agg[r["inst_id"]][4] += 1
+        top = sorted(agg.items(), key=lambda kv: (-kv[1][0], -kv[1][2]))[:15]
+        parts.append("<h3>Colleges people opened (top 15)</h3>" + table(
+            ["College", "Opened yesterday", "Tapped Rate yesterday", "Opened 7 days", "Tapped Rate 7 days", "Reviews 7 days"],
+            [(E(names.get(k, k)), *v) for k, v in top]))
 
     # Bluesky
     bs = "<h3>Bluesky</h3><b>Our posts (last day)</b>"

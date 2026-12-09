@@ -717,6 +717,7 @@ function renderInstitutions(){
 function renderInstDetail(){
   if(S.db && !S.loadedInst.has(S.ui.instDetail)){ loadInstAdmins(S.ui.instDetail).then(()=>{ if(S.view==="institutions") renderInstitutions(); }); }
   const i = S.byId.get(S.ui.instDetail); if(!i){ if(!S.dir.length && !S.dirError){ $("#inst-detail").innerHTML = `<div class="empty"><p>Loading…</p></div>`; return; } S.ui.instDetail=null; return renderInstitutions(); }
+  cstep(i.id, "open");
   const s = instStats(i.id);
   const ids = [...S.admins.keys()].filter(id => atInst(S.admins.get(id), i.id)).sort((a,b)=>(AGG.get(b)?.n||0)-(AGG.get(a)?.n||0));
   $("#inst-detail").innerHTML = `<button class="back" data-act="inst-back">${ic("back","sm")}All institutions</button>
@@ -933,6 +934,8 @@ function route(force){
 }
 // Privacy-safe funnel counts: one number per step per day, once per tab session, never anything about the visitor.
 function step(name){ try{ if(!S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_s_"+name; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); S.db.rpc("bump_step",{p_step:name}).then(()=>{},()=>{}); }catch(e){} }
+// Per-college counts: one number per college per day (opened, tapped Rate), never anything about the visitor.
+function cstep(inst, kind){ try{ if(!inst || !S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_c_"+kind+"_"+inst; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); S.db.rpc("bump_college",{p_inst:inst, p_kind:kind}).then(()=>{},()=>{}); }catch(e){} }
 function renderView(){
   renderStats();
   if(S.view==="submit") step("open_submit"); else if(S.view==="institutions") step("open_institutions"); else if(S.view==="admin") step("view_person");
@@ -970,7 +973,7 @@ document.addEventListener("click", async e => {
       }); return; }
     case "done-person": S.ui.adminDetail = S.ui.done?.adminId; go("admin"); return;
     case "done-home": go("institutions"); return;
-    case "rate-here": S.form.inst = t.dataset.inst; S.form.admin=null; S.form.newAdmin=null; go("submit"); return;
+    case "rate-here": cstep(t.dataset.inst, "rate"); S.form.inst = t.dataset.inst; S.form.admin=null; S.form.newAdmin=null; go("submit"); return;
     case "rate-admin": { const a = S.admins.get(t.dataset.admin); S.form.inst = a.instId; S.form.admin = t.dataset.admin; S.form.newAdmin=null; go("submit"); return; }
     case "change-inst": S.form.inst = null; S.form.admin = null; S.form.newAdmin = null; return renderSubmit();
     case "change-admin": S.form.admin = null; S.form.newAdmin = null; renderS3(); return renderS4();
