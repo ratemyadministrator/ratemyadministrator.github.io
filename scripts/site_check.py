@@ -32,7 +32,7 @@ def run(p, name, launcher, device):
     pg.route("**/rest/v1/reviews*", intercept)
     step = lambda s: out["steps"].append(s)
     try:
-        pg.goto(SITE, wait_until="networkidle", timeout=60000)
+        pg.goto(SITE, wait_until="load", timeout=60000); pg.wait_for_timeout(2500)
         step("loaded home")
         if pg.locator("#skip-intro").is_visible():
             pg.click("#skip-intro"); step("skipped intro video")
