@@ -123,15 +123,52 @@ def verify(people, text):
     return kept
 
 
+LINK_WORDS = re.compile(r"leadership|administration|administrators|cabinet|president|provost|trustees|board|deans?\b|senior|executive|officers|governance|about", re.I)
+SKIP_WORDS = re.compile(r"admission|apply|athletic|news|event|calendar|login|portal|giving|donate|alumni|job|career|search|\.pdf|mailto:|tel:|#", re.I)
+
+
+def discover(r, raw):
+    """Find leadership/trustee/dean pages linked from a page on the same site and queue them.
+    instructions holds 'depth=N'; depth 1 also queues an About page to look one level deeper."""
+    depth = int((re.search(r"depth=(\d)", r.get("instructions") or "") or [0, "0"])[1])
+    base = urllib.parse.urlparse(r["url"]); host = base.netloc.lower().removeprefix("www.")
+    found = {}
+    for href, text in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', raw, re.I | re.S):
+        label = html.unescape(re.sub(r"<[^>]+>", " ", text)).strip()
+        url = urllib.parse.urljoin(r["url"], href).split("#")[0]
+        u = urllib.parse.urlparse(url)
+        if u.scheme not in ("http", "https") or not u.netloc.lower().removeprefix("www.").endswith(host):
+            continue
+        hay = label + " " + u.path
+        if not LINK_WORDS.search(hay) or SKIP_WORDS.search(hay) or len(label) > 60:
+            continue
+        about_only = re.fullmatch(r"\s*about( us)?\s*", label, re.I) is not None
+        if about_only and depth < 1:
+            continue
+        found.setdefault(url, "discover" if about_only else "directory")
+    have = {x["url"] for x in (rest("GET", f"fetch_queue?select=url&inst_id=eq.{urllib.parse.quote(r['inst_id'] or '')}") or [])}
+    new = [(u, p) for u, p in found.items() if u not in have][:8]
+    for u, p in new:
+        rest("POST", "fetch_queue", {"url": u, "purpose": p, "inst_id": r.get("inst_id"),
+                                     "instructions": "depth=0" if p == "discover" else ""})
+    return len(new)
+
+
 def main():
     key = os.environ.get("GEMINI_API_KEY", "").strip()
-    rows = rest("GET", "fetch_queue?select=id,url,purpose,instructions,attempts"
+    rows = rest("GET", "fetch_queue?select=id,url,purpose,instructions,attempts,inst_id"
                 "&or=(fetched_at.is.null,and(status.eq.extract_error,attempts.lt.%d))&order=id&limit=%d" % (MAX_ATTEMPTS, MAX_PER_RUN)) or []
     counts = {"ok": 0, "fetch_error": 0, "extract_error": 0, "text_only": 0}
     for r in rows:
         patch = {"fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(), "error": None, "attempts": (r.get("attempts") or 0) + 1}
         try:
-            text = page_text(fetch(r["url"]))
+            raw = fetch(r["url"])
+            if r["purpose"] == "discover":
+                patch.update(status="ok", extracted={"queued": discover(r, raw)})
+                counts["ok"] += 1
+                rest("PATCH", f"fetch_queue?id=eq.{r['id']}", patch)
+                continue
+            text = page_text(raw)
             patch["page_text"] = text[:STORE_CHARS]
         except Exception as e:
             patch.update(status="fetch_error", error=f"{type(e).__name__}: {str(e)[:200]}")
