@@ -61,7 +61,7 @@ GUIDES = [
 <details id="vid-text" style="margin-top:14px"><summary style="cursor:pointer;color:var(--blue)">Read the steps instead</summary>
 <h2>Posting a review, step by step</h2>
 <ol>
-<li><b>Open the site</b> and choose <a href="/#submit">Rate an administrator</a>.</li>
+<li><b>Open the site,</b> find your college on the <a href="/#institutions">Institutions</a> tab, and tap <b>Rate or add an administrator</b>.</li>
 <li><b>Find your college.</b> Type part of its name and pick it from the list.</li>
 <li><b>Pick the administrator from the list.</b> Most colleges already list their president, vice presidents, deans, directors, managers and trustees. If someone is missing, tap <i>Add someone not listed</i> and use their name and title as the college lists them.</li>
 <li><b>Rate ten areas from 1 to 5 stars,</b> such as respect, clear communication, non-retaliation, fair assignments, shared governance and following the contract. Mark any that don't apply as N/A.</li>
@@ -230,7 +230,7 @@ footer{color:var(--faint);font-size:.85rem;margin-top:40px;border-top:1px solid 
 
 
 INTRO = """<div class="intro">Anonymously rate college deans, vice presidents, presidents and trustees. Faculty, staff, students and community members can post; no account, no email.<br>
-<a class="btn" href="/#submit">Rate an administrator</a><a class="btn alt" href="/">Go to the main site</a></div>"""
+<a class="btn" href="/#institutions">Rate an administrator</a><a class="btn alt" href="/">Go to the main site</a></div>"""
 
 
 def page(title, desc, path, body, jsonld=None, intro=True, image=None):
@@ -393,8 +393,15 @@ def main():
                            f'<h1>Articles and guides</h1><p class="sub">New articles every week on how colleges are run and how faculty and staff can hold leaders accountable.</p>'
                            f'<h2>Articles</h2>{art_html}<h2>Guides</h2><ul class="list">{g_html}</ul>'))
     urls.append((SITE + "/guides/", today))
+    def show_date(d):
+        try:
+            return datetime.date.fromisoformat(d).strftime("%b %-d, %Y")
+        except Exception:
+            return ""
+    listing = [dict(a, date=show_date(a["date"])) for a in arts] + [
+        {"slug": g, "title": t, "desc": d, "image": "", "date": ""} for g, t, d in guides if g not in ("faq", "how-to-post-safely")]
     with open(os.path.join(ROOT, "guides", "latest.json"), "w") as f:
-        json.dump(arts[:3], f)
+        json.dump(listing, f)
 
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')

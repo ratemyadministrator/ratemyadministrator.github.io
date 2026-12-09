@@ -34,14 +34,15 @@ def run(p, name, launcher, device):
     try:
         pg.goto(SITE, wait_until="networkidle", timeout=60000)
         step("loaded home")
-        skip = pg.get_by_text("Skip to the leaderboard")
-        if skip.count() and skip.first.is_visible():
-            skip.first.click(); step("dismissed welcome")
+        if pg.locator("#skip-intro").is_visible():
+            pg.click("#skip-intro"); step("skipped intro video")
         pg.wait_for_timeout(1500)
-        step("stats line: " + pg.locator("body").inner_text()[:0] + (pg.locator("text=INSTITUTIONS").first.inner_text() if pg.locator("text=INSTITUTIONS").count() else "?"))
-        pg.evaluate("location.hash='#submit'"); pg.wait_for_timeout(800)
-        pg.fill("#s2-q", "Southwestern College"); pg.wait_for_timeout(500)
-        pg.click(f'[data-pick-inst="{INST}"]'); step("picked college")
+        step("home is institutions: " + str(pg.locator("#v-institutions").is_visible()))
+        step("stats: " + pg.locator(".statline").first.inner_text().replace("\n", " "))
+        pg.fill("#in-q", "Southwestern College"); pg.wait_for_timeout(700)
+        pg.locator(f'[data-inst="{INST}"]').first.click(); step("opened college page")
+        pg.wait_for_selector('[data-act="rate-here"]', timeout=20000)
+        pg.click('[data-act="rate-here"]'); step("tapped Rate or add an administrator")
         pg.wait_for_selector("[data-pick-admin]", timeout=20000)
         n = pg.locator("[data-pick-admin]").count(); step(f"admin list loaded ({n})")
         pg.locator("[data-pick-admin]").first.click(); step("picked admin")

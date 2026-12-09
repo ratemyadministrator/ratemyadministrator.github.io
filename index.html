@@ -216,6 +216,14 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 .choice small{color:var(--muted);font-size:13px}
 .choice.rate .ci{background:var(--red);color:var(--red-ink)}
 .choice.read .ci{background:var(--blue-bg);color:var(--blue)}
+.welcome video{width:100%;border-radius:10px;background:#000;aspect-ratio:16/9}
+.artlist{display:flex;flex-direction:column;gap:12px}
+.artcard{display:flex;flex-direction:column;gap:8px;background:var(--card);border-radius:12px;padding:12px;color:inherit;text-decoration:none}
+.artcard img{width:100%;height:auto;border-radius:8px}
+.artcard b{font:600 17px/1.3 var(--display)}
+.artcard small{color:var(--faint);font:500 11px var(--mono);text-transform:uppercase}
+.artcard span{color:var(--muted);font-size:14px}
+.artcard:hover b{text-decoration:underline}
 .welcome .skip{align-self:center;background:none;border:0;color:var(--faint);font:500 12px var(--mono);padding:6px}
 .chosen{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface);border-radius:8px;padding:10px 12px}
 .chosen b{font:600 15px/1.3 var(--display);overflow-wrap:anywhere}
@@ -308,7 +316,7 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brandmark" href="#leaderboard" style="color:inherit;text-decoration:none"><span>Rate my</span> <s class="full">Professor</s> <span class="stamp">Administrator</span></a>
+    <a class="brandmark" href="#institutions" style="color:inherit;text-decoration:none"><span>Rate my</span> <s class="full">Professor</s> <span class="stamp">Administrator</span></a>
     <span class="vchip"><svg class="icon sm"><use href="#i-lock"/></svg><span>Anonymous</span></span>
   </div>
 </header>
@@ -316,47 +324,33 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcome-h" hidden>
   <div class="box">
     <h2 id="welcome-h"><span>Rate my</span> <s>Professor</s> <span class="stamp">Administrator</span></h2>
-    <p>Anonymous reviews of the deans, VPs, presidents, and trustees who run your college. What would you like to do?</p>
-    <button class="choice rate" data-go="submit"><span class="ci"><svg class="icon lg"><use href="#i-pen"/></svg></span><span><b>Rate an administrator</b><small>Find your college and post an anonymous review</small></span></button>
-    <button class="choice read" data-go="institutions"><span class="ci"><svg class="icon lg"><use href="#i-bank"/></svg></span><span><b>Read reviews</b><small>Look up a college and see how its leaders are rated</small></span></button>
-    <button class="skip" data-go="leaderboard">Skip to the leaderboard</button>
-    <a class="skip" href="#how" style="text-decoration:none" data-go="how">Terms, privacy, and contact</a>
+    <p>How to post an anonymous review, in two minutes.</p>
+    <video id="intro-video" muted playsinline preload="metadata" poster="media/how-to-post-safely.jpg?v=3" aria-label="Walkthrough: how to post an anonymous review safely. No sound; instructions are on screen.">
+      <source src="media/how-to-post-safely.mp4?v=3" type="video/mp4">
+    </video>
+    <button class="btn primary block" id="skip-intro" type="button">Skip video</button>
   </div>
 </div>
 <main class="wrap">
 
-<!-- LEADERBOARD -->
-<section class="view" id="v-leaderboard">
-  <div class="manifesto">
-    <h1><span>Rate my</span><s>Professor</s><span class="stamp">Administrator</span></h1>
-    <p>Faculty, staff, students and community members review the deans, vice presidents, presidents, chancellors, and board trustees who run their colleges. Post anonymously: no account, no email, no name.</p>
-    <div class="statline"><span><b class="num" id="st-inst">0</b> institutions</span><span><b class="num" id="st-admins">0</b> administrators</span><span><b class="num" id="st-reviews">0</b> reviews</span></div>
-  </div>
-  <div class="card follow" id="latest-art" hidden><a href="/guides/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z M8 9h8 M8 13h8 M8 17h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b id="latest-art-t">Latest article</b><span class="fold-hint" id="latest-art-d">Articles and guides</span></span></a></div>
-  <label class="search"><svg class="icon"><use href="#i-search"/></svg><input id="lb-q" type="search" placeholder="Search administrator, title, or institution" autocomplete="off"></label>
-  <div class="chips" id="lb-type" role="group" aria-label="Institution type">
-    <button class="chip" data-t="" aria-pressed="true">All</button>
-    <button class="chip" data-t="community" aria-pressed="false">Community colleges</button>
-    <button class="chip" data-t="state" aria-pressed="false">State universities</button>
-    <button class="chip" data-t="private" aria-pressed="false">Private</button>
-  </div>
-  <div class="row" style="gap:8px">
-    <select class="sel" id="lb-state" style="flex:1;min-width:140px" aria-label="State"></select>
-    <select class="sel" id="lb-sort" style="flex:1;min-width:140px" aria-label="Sort">
-      <option value="count">Most reviewed</option>
-      <option value="low">Lowest rated</option>
-      <option value="high">Highest rated</option>
-      <option value="recent">Most recent</option>
-    </select>
-  </div>
-  <div class="sec-h"><h2><svg class="icon"><use href="#i-gavel"/></svg>Evaluations</h2><span class="sub num" id="lb-count"></span></div>
-  <div class="alist" id="lb-list"></div>
+<!-- ARTICLES -->
+<section class="view" id="v-articles" hidden>
+  <div class="sec-h"><h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z M8 9h8 M8 13h8 M8 17h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Articles</h2><span class="sub">New every week</span></div>
+  <p class="sub" style="margin:0">News and explainers on how colleges are run and how faculty and staff can hold leaders accountable.</p>
+  <div id="art-list" class="artlist"><a class="btn" href="/guides/">Open the articles page</a></div>
+  <div class="card follow"><a href="https://bsky.app/profile/ratemyadmin.bsky.social" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#i-at"/></svg><span><b>Follow us on Bluesky</b><span class="fold-hint">@ratemyadmin.bsky.social · higher-ed accountability news, new articles and milestones</span></span></a></div>
+  <a class="btn" href="/guides/">All articles and guides</a>
 </section>
 
 <!-- INSTITUTIONS -->
 <section class="view" id="v-institutions" hidden>
   <div id="inst-browse" class="view">
-    <div class="sec-h"><h2><svg class="icon"><use href="#i-bank"/></svg>Institutions</h2><span class="sub num" id="in-count"></span></div>
+    <div class="manifesto">
+      <h1><span>Rate my</span><s>Professor</s><span class="stamp">Administrator</span></h1>
+      <p>Faculty, staff, students and community members review the deans, vice presidents, presidents, chancellors and trustees who run their colleges. Find your college below, then rate someone or add them. Anonymous: no account, no email, no name.</p>
+      <div class="statline"><span><b class="num" id="st-inst">0</b> institutions</span><span><b class="num" id="st-admins">0</b> administrators</span><span><b class="num" id="st-reviews">0</b> reviews</span></div>
+    </div>
+    <div class="sec-h"><h2><svg class="icon"><use href="#i-bank"/></svg>Find your college</h2><span class="sub num" id="in-count"></span></div>
     <label class="search"><svg class="icon"><use href="#i-search"/></svg><input id="in-q" type="search" placeholder="Search college, city, or system" autocomplete="off"></label>
     <div class="chips" id="in-type" role="group" aria-label="Institution type">
       <button class="chip" data-t="" aria-pressed="true">All</button>
@@ -438,7 +432,6 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
       <li><div><b>Post anonymously</b><p>No email, no name, no verification. Everything about you is optional and starts at "Prefer not to say." Anything you choose to share (status, a broad role like faculty or staff, years, and whether your contact was in the last 2 years) shows only once an administrator has at least 3 reviews. Reviews show the month posted, not the day.</p></div></li>
     </ol>
   </div>
-  <div class="card follow"><a href="https://bsky.app/profile/ratemyadmin.bsky.social" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#i-at"/></svg><span><b>Follow updates on Bluesky</b><span class="fold-hint">@ratemyadmin.bsky.social · new listings, milestones and higher-ed labor news</span></span></a></div>
   <details class="card fold">
     <summary><span><h2 style="font-size:16px;margin:0">Protecting yourself</h2><span class="fold-hint">How to stay anonymous when you post</span></span><svg class="icon fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <ul class="lim">
@@ -460,13 +453,11 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
     </ul>
   </details>
   <details class="card fold" id="guides">
-    <summary><span><h2 style="font-size:16px;margin:0">Articles and guides</h2><span class="fold-hint">A new article every week</span></span><svg class="icon fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <summary><span><h2 style="font-size:16px;margin:0">Help guides</h2><span class="fold-hint">Questions, safety and how-to</span></span><svg class="icon fold-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <ul class="lim">
       <li><a href="/guides/faq/">Questions and answers</a>: anonymity, who can post, moderation and removals.</li>
       <li><a href="/guides/how-to-post-safely/">How to post a review safely (video)</a>: the two-minute walkthrough with every step and safety tip written out.</li>
-      <li><a href="/guides/what-is-shared-governance/">What shared governance means</a>: what California law requires and how to tell real consultation from a rubber stamp.</li>
-      <li><a href="/guides/who-evaluates-your-dean/">Who evaluates your dean?</a>: where faculty rate their leaders every year, and where boards stopped it.</li>
-      <li><a href="/guides/"><b>All articles and guides</b></a>: a new article every week.</li>
+      <li>News and explainers are under the <a href="#articles">Articles</a> tab.</li>
     </ul>
   </details>
   <details class="card fold" id="terms">
@@ -490,9 +481,8 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 </main>
 
 <nav class="nav" aria-label="Sections"><div class="wrap">
-  <a href="#leaderboard" data-v="leaderboard"><svg class="icon"><use href="#i-board"/></svg>Leaderboard</a>
   <a href="#institutions" data-v="institutions"><svg class="icon"><use href="#i-bank"/></svg>Institutions</a>
-  <a href="#submit" data-v="submit" class="cta"><span class="pill"><svg class="icon"><use href="#i-pen"/></svg></span>Submit</a>
+  <a href="#articles" data-v="articles"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z M8 9h8 M8 13h8 M8 17h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Articles</a>
   <a href="#how" data-v="how"><svg class="icon"><use href="#i-shield"/></svg>How it works</a>
 </div></nav>
 
@@ -594,7 +584,7 @@ async function loadDirectory(){
 function fillStates(){
   const present = [...new Set(S.dir.map(i=>i.state))].sort((a,b)=>(STATES[a]||a).localeCompare(STATES[b]||b));
   const opts = `<option value="">All states</option>` + present.map(s=>`<option value="${s}">${esc(STATES[s]||s)}</option>`).join("");
-  $("#lb-state").innerHTML = opts; $("#in-state").innerHTML = opts;
+  $("#in-state").innerHTML = opts;
 }
 
 /* ---------- aggregates ---------- */
@@ -646,11 +636,22 @@ function adminCard(id){
   </button>`;
 }
 
-/* ---------- leaderboard ---------- */
-function renderLeaderboard(){
-  $("#st-inst").textContent = S.dir.length.toLocaleString();
+/* ---------- articles ---------- */
+let ARTS = null;
+function renderArticles(){
+  const el = $("#art-list");
+  const draw = a => { if(!a || !a.length) return; el.innerHTML = a.map(x => `<a class="artcard" href="/guides/${esc(x.slug)}/">${x.image?`<img src="${esc(x.image)}" alt="" width="1200" height="675" loading="lazy">`:""}<small>${esc(x.date||"")}</small><b>${esc(x.title)}</b><span>${esc(x.desc||"")}</span></a>`).join(""); };
+  if(ARTS) return draw(ARTS);
+  fetch("/guides/latest.json").then(r => r.ok ? r.json() : []).then(a => { ARTS = a; draw(a); }).catch(()=>{});
+}
+function renderStats(){
+  const a=$("#st-inst"); if(!a) return;
+  a.textContent = S.dir.length.toLocaleString();
   $("#st-admins").textContent = S.totals.admins.toLocaleString();
   $("#st-reviews").textContent = S.totals.reviews.toLocaleString();
+}
+/* ---------- leaderboard (retired 2026-12-08; kept unused) ---------- */
+function renderLeaderboard(){
   const q = norm($("#lb-q").value), st = $("#lb-state").value, sort = $("#lb-sort").value, ty = S.ui.lbType;
   let ids = [...S.summary.keys()].filter(id => {
     const ad = S.admins.get(id), inst = S.byId.get(ad.instId);
@@ -889,12 +890,12 @@ function renderHow(){
 }
 
 /* ---------- routing ---------- */
-const VIEWS = ["leaderboard","institutions","submit","how","admin"];
+const VIEWS = ["institutions","articles","submit","how","admin"];
 function route(force){
-  let v = (typeof force==="string" && force) || location.hash.replace("#","") || "leaderboard"; if(!VIEWS.includes(v)) v = "leaderboard";
-  if(v==="admin" && !S.ui.adminDetail) v = "leaderboard";
+  let v = (typeof force==="string" && force) || location.hash.replace("#","") || "institutions"; if(v==="leaderboard") v = "institutions"; if(!VIEWS.includes(v)) v = "institutions";
+  if(v==="admin" && !S.ui.adminDetail) v = "institutions";
   VIEWS.forEach(x => $("#v-"+x).hidden = x!==v);
-  document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v===v || (v==="admin"&&a.dataset.v==="leaderboard") ? "page" : "false"));
+  document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v===v || ((v==="admin"||v==="submit")&&a.dataset.v==="institutions") ? "page" : "false"));
   if(v!=="admin" && S.view && S.view!=="admin") S.prevView = S.view; else if(v==="admin" && S.view!=="admin") S.prevView = S.view;
   if(v!=="how"){ const hv=document.getElementById("how-video"); if(hv && !hv.paused) hv.pause(); }
   S.view = v; renderView(); window.scrollTo(0,0);
@@ -902,9 +903,10 @@ function route(force){
 // Privacy-safe funnel counts: one number per step per day, once per tab session, never anything about the visitor.
 function step(name){ try{ if(!S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_s_"+name; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); S.db.rpc("bump_step",{p_step:name}).then(()=>{},()=>{}); }catch(e){} }
 function renderView(){
+  renderStats();
   if(S.view==="submit") step("open_submit"); else if(S.view==="institutions") step("open_institutions"); else if(S.view==="admin") step("view_person");
   AGG = aggregates();
-  ({leaderboard:renderLeaderboard, institutions:renderInstitutions, submit:renderSubmit, how:renderHow, admin:renderAdminDetail})[S.view]?.();
+  ({articles:renderArticles, institutions:renderInstitutions, submit:renderSubmit, how:renderHow, admin:renderAdminDetail})[S.view]?.();
 }
 const renderAll = () => renderView();
 
@@ -927,7 +929,7 @@ document.addEventListener("click", async e => {
   switch(act){
     case "open-add": { const d = $("#s3-add"); if(d){ d.open = true; d.scrollIntoView({behavior:"smooth", block:"center"}); setTimeout(()=>$("#na-name")?.focus(), 300); } else { toast("Choose an institution first."); } return; }
     case "inst-back": S.ui.instDetail = null; return renderInstitutions();
-    case "admin-back": go(S.prevView||"leaderboard"); return;
+    case "admin-back": go(S.prevView||"institutions"); return;
     case "req-fill": { if(!S.db){ toast("The database isn't connected. Reload and try again."); return; } t.disabled = true;
       SB.from("fill_requests").insert({inst_id: t.dataset.inst}).then(({error}) => {
         if(error){ t.disabled = false; toast("Request didn't go through: " + error.message); return; }
@@ -1012,10 +1014,14 @@ async function connect(){
 }
 
 (() => {
-  const w = $("#welcome");
-  if(!location.hash){ w.hidden = false; setTimeout(()=>w.querySelector(".choice")?.focus(), 50); }
-  w.addEventListener("click", e => { const b = e.target.closest("[data-go]"); if(b){ w.hidden = true; go(b.dataset.go); } else if(e.target === w){ w.hidden = true; } });
-  document.addEventListener("keydown", e => { if(e.key==="Escape" && !w.hidden) w.hidden = true; });
+  const w = $("#welcome"), v = $("#intro-video");
+  const close = () => { w.hidden = true; try{ v.pause(); }catch(e){} try{ localStorage.setItem("rma_intro_seen","1"); }catch(e){} go("institutions"); };
+  let seen = false; try{ seen = !!localStorage.getItem("rma_intro_seen"); }catch(e){}
+  if(!location.hash && !location.search && !seen){ w.hidden = false; try{ const p = v.play(); if(p) p.catch(()=>{}); }catch(e){} setTimeout(()=>$("#skip-intro")?.focus(), 50); }
+  $("#skip-intro").addEventListener("click", close);
+  v.addEventListener("ended", close);
+  v.addEventListener("click", () => { v.controls = true; });
+  document.addEventListener("keydown", e => { if(e.key==="Escape" && !w.hidden) close(); });
 })();
 // Deep links from the static college and review pages: /?inst=<id> or /?admin=<id>
 (() => {
@@ -1031,15 +1037,7 @@ loadDirectory();
 connect();
 })();
 
-// Latest article card (built nightly into /guides/latest.json)
-fetch("/guides/latest.json").then(r => r.ok ? r.json() : []).then(a => {
-  if (!a || !a.length) return;
-  const box = document.getElementById("latest-art");
-  box.querySelector("a").href = "/guides/" + a[0].slug + "/";
-  document.getElementById("latest-art-t").textContent = "New article: " + a[0].title;
-  document.getElementById("latest-art-d").textContent = a[0].desc;
-  box.hidden = false;
-}).catch(() => {});
+
 </script>
 </body>
 </html>
