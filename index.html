@@ -350,7 +350,7 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
     <div class="manifesto">
       <h1><span>Rate my</span><s>Professor</s><span class="stamp">Administrator</span></h1>
       <p>Faculty, staff, students and community members review the deans, vice presidents, presidents, chancellors and trustees who run their colleges. Find your college below, then rate someone or add them. Anonymous: no account, no email, no name.</p>
-      <div class="statline"><span><b class="num" id="st-inst">0</b> institutions</span><span><b class="num" id="st-admins">0</b> administrators</span><span><b class="num" id="st-reviews">0</b> reviews</span></div>
+      <div class="statline"><span><b class="num" id="st-inst">0</b> institutions</span><span><b class="num" id="st-admins">0</b> administrators</span></div>
     </div>
     <div class="sec-h"><h2><svg class="icon"><use href="#i-bank"/></svg>Find your college</h2><span class="sub num" id="in-count"></span></div>
     <label class="search"><svg class="icon"><use href="#i-search"/></svg><input id="in-q" type="search" placeholder="Search college, city, or system" autocomplete="off"></label>
@@ -650,7 +650,7 @@ function renderStats(){
   const a=$("#st-inst"); if(!a) return;
   a.textContent = S.dir.length.toLocaleString();
   $("#st-admins").textContent = S.totals.admins.toLocaleString();
-  $("#st-reviews").textContent = S.totals.reviews.toLocaleString();
+  const r=$("#st-reviews"); if(r) r.textContent = S.totals.reviews.toLocaleString();
 }
 /* ---------- leaderboard (retired 2026-12-08; kept unused) ---------- */
 function renderLeaderboard(){
