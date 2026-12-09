@@ -230,7 +230,9 @@ input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}
 .metric{background:var(--surface);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:8px}
 .metric .top{display:flex;justify-content:space-between;gap:10px}
 .metric .top b{font-weight:600}
-.metric .top small{display:block;color:var(--muted);font-size:12px}
+.metric .top small{display:block;color:var(--muted);font-size:12.5px;margin-top:4px}
+.infobtn{border:0;background:none;color:var(--faint);padding:2px 4px;margin-left:4px;vertical-align:middle;border-radius:50%;line-height:0;cursor:pointer}
+.infobtn:hover,.infobtn[aria-expanded="true"]{color:var(--blue)}
 .metric .val{font:600 12px/1 var(--mono);padding:5px 7px;border-radius:4px;align-self:flex-start;background:var(--card-hi);color:var(--muted);flex:none}
 .stars{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .star{width:40px;height:40px;border-radius:6px;border:0;background:var(--card-hi);display:grid;place-items:center;color:var(--faint)}
@@ -827,7 +829,7 @@ function renderS4(){
   $("#s4").setAttribute("aria-disabled", !ready); $("#s5").setAttribute("aria-disabled", !ready);
   const allScored = METRICS.every(m=>S.form.scores[m.k]!=null);
   $("#s4n").className = allScored && S.form.verdict ? "done":""; $("#s4n").innerHTML = allScored && S.form.verdict ? ic("check","sm") : "3";
-  $("#metrics").innerHTML = Object.entries(GROUPS).map(([gk,gl])=>`<span class="label" style="margin-top:4px">${gl}</span>`+METRICS.filter(m=>m.g===gk).map(m=>{ const sv = S.form.scores[m.k]; const na = sv==="na"; const v = typeof sv==="number" ? sv : 0; return `<div class="metric"><div class="top"><div><b>${esc(m.t)}</b><small>${esc(m.d)}</small></div><span class="val num">${na?"N/A":v?v.toFixed(1):"--"}</span></div>
+  $("#metrics").innerHTML = Object.entries(GROUPS).map(([gk,gl])=>`<span class="label" style="margin-top:4px">${gl}</span>`+METRICS.filter(m=>m.g===gk).map(m=>{ const sv = S.form.scores[m.k]; const na = sv==="na"; const v = typeof sv==="number" ? sv : 0; return `<div class="metric"><div class="top"><div><b>${esc(m.t)}</b><button type="button" class="infobtn" data-info="${m.k}" aria-expanded="false" aria-controls="md-${m.k}" aria-label="What ${esc(m.t)} means"><svg class="icon sm"><use href="#i-info"/></svg></button><small id="md-${m.k}" hidden>${esc(m.d)}</small></div><span class="val num">${na?"N/A":v?v.toFixed(1):"--"}</span></div>
     <div class="stars" role="radiogroup" aria-label="${esc(m.t)}">${[1,2,3,4,5].map(n=>`<button type="button" class="star ${n<=v?"on":""}" data-m="${m.k}" data-n="${n}" role="radio" aria-checked="${n===v}" aria-label="${n} star${n>1?"s":""}">${ic("star")}</button>`).join("")}<button type="button" class="star na ${na?"on":""}" data-m="${m.k}" data-n="na" role="radio" aria-checked="${na}" aria-label="Not applicable">N/A</button>
     <span class="lbl">${na ? "Doesn't apply" : v ? (v<=2?m.lo:v>=4?m.hi:"Mixed") : "Not rated"}</span></div></div>`; }).join("")).join("");
   const ex = S.form.exp;
@@ -911,6 +913,7 @@ function renderView(){
 const renderAll = () => renderView();
 
 /* ---------- events ---------- */
+document.addEventListener("click", e => { const ib = e.target.closest(".infobtn"); if(!ib) return; const d = document.getElementById("md-"+ib.dataset.info); if(d){ d.hidden = !d.hidden; ib.setAttribute("aria-expanded", String(!d.hidden)); } e.stopPropagation(); }, true);
 document.addEventListener("click", async e => {
   const t = e.target.closest("[data-act],[data-admin],[data-inst],[data-pick-inst],[data-pick-admin],[data-exp],.star,.verdict,.tagpick,#lb-type .chip,#in-type .chip,#in-more");
   if(!t) return;
