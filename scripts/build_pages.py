@@ -27,7 +27,7 @@ esc = html.escape
 VIDEO_LD = {"@context": "https://schema.org", "@type": "VideoObject",
             "name": "How to post an anonymous review of a college administrator safely",
             "description": "A short walkthrough of Rate My Administrator: find your college, tap Rate or add an administrator, pick the person, tap the stars, say what happened, and submit. No name, no email, no account. Instructions are on screen with background music.",
-            "thumbnailUrl": ["https://ratemyadministrator.github.io/media/how-to-post-safely.jpg"],
+            "thumbnailUrl": ["https://ratemyadministrator.github.io/media/how-to-post-safely.jpg?v=9"],
             "uploadDate": "2026-12-09T09:30:00-08:00", "duration": "PT56S",
             "contentUrl": "https://ratemyadministrator.github.io/media/how-to-post-safely.mp4",
             "embedUrl": "https://ratemyadministrator.github.io/guides/how-to-post-safely/"}
