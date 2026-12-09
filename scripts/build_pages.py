@@ -162,6 +162,50 @@ GUIDES.append((
     False,
     "/media/guides/who-evaluates-your-dean.jpg"))
 
+GUIDES.append((
+    "what-does-your-college-pay-its-leaders",
+    "What Does Your College Pay Its Leaders? How to Find Out in California | Rate My Administrator",
+    "Two places to look: the State Controller's public pay database, and a written public records request. What the law says about response deadlines.",
+    ARTICLE_STYLE + """<h1>What does your college pay its leaders?</h1>
+<p class="byline">Rate My Administrator · December 9, 2026</p>
+<img class="hero" src="/media/guides/what-does-your-college-pay-its-leaders.jpg" width="1200" height="675" alt="What does your college pay its leaders? California agencies must say within 10 days whether a records request seeks disclosable records, with up to 14 more days with written notice. The State Controller launched a public pay and benefit database in 2010. The database generally lists positions, not people.">
+<p>Taxpayers, students and faculty all have a stake in how a public college spends its money, and administrator pay is part of that. Whether you worry about administrative growth or about fair treatment of the people who do the teaching and support work, the first step is the same: find out what the numbers are.</p>
+<p>For California public colleges, there are two places to start. This guide covers California; other states have their own public records laws.</p>
+<h2>Step 1: the State Controller's pay database</h2>
+<p>In 2010 the State Controller's Office created the Government Compensation in California website to put pay and benefit data in one statewide database that anyone can use. It covers positions in cities, counties, special districts and state government, including the California State University. Community college districts, the University of California and some other public employers report <em>voluntarily</em>, according to the Controller, so a district may be missing or out of date.</p>
+<p>Two limits to know. The Controller posts what each employer reported and does not audit it. And the site is built around positions, not people: the Controller says it does not receive employee names for most positions, though names may be available directly from the employers.</p>
+<h2>Step 2: ask the employer in writing</h2>
+<p>For names, titles, salary schedules or anything the database does not show, ask the district or campus. California's Public Records Act sets the clock. Under Government Code section 7922.535, an agency must, within 10 days of receiving a request for copies of records, decide whether the request seeks disclosable public records and tell you why. If it does, it must also give an estimated date and time when the records will be available.</p>
+<p>The agency can extend that deadline in "unusual circumstances," but only by written notice that gives the reasons and a date, and the extension cannot exceed 14 days. The statute's examples include a very large number of records in one request, the need to consult another agency, and the need to compile data or write a computer report to extract it.</p>
+<h2>Making a request that works</h2>
+<ul>
+<li>Be specific: the position titles, the fiscal year and the document you want (for example, a salary schedule or a list of management positions).</li>
+<li>Keep requests narrow. A short, clear request is less likely to trigger an extension for voluminous records.</li>
+<li>Put the date you sent it in writing and keep a copy.</li>
+<li>Look for the district's public records contact on its website; many districts post one.</li>
+</ul>
+<h2>What you can do</h2>
+<ul>
+<li>Look up your district on the State Controller's site and note whether it reports.</li>
+<li>Ask your faculty senate or union whether it has already requested the information, so you don't duplicate work.</li>
+<li>Share what you learn through your senate or union, and keep comparisons fair: look at similar positions at similar colleges, not single headlines.</li>
+<li>Pay is one fact about leadership. How leaders treat the people who work under them is another, and you can rate that anonymously on <a href="/">Rate My Administrator</a>.</li>
+</ul>
+<p class="t">This guide is general information, not legal advice.</p>
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://california.public.law/codes/government_code_section_7922.535" rel="noopener">California Government Code section 7922.535 (response deadlines, extensions and "unusual circumstances")</a></li>
+<li><a href="https://publicpay.ca.gov/About.aspx" rel="noopener">California State Controller: Government Compensation in California, About this Website</a></li>
+</ul>""",
+    {"@context": "https://schema.org", "@type": "NewsArticle",
+     "headline": "What does your college pay its leaders?",
+     "image": ["https://ratemyadministrator.github.io/media/guides/what-does-your-college-pay-its-leaders.jpg"],
+     "datePublished": "2026-12-09", "dateModified": "2026-12-09",
+     "author": {"@type": "Organization", "name": "Rate My Administrator", "url": "https://ratemyadministrator.github.io/"},
+     "publisher": {"@type": "Organization", "name": "Rate My Administrator", "logo": {"@type": "ImageObject", "url": "https://ratemyadministrator.github.io/icons/icon-512.png"}}},
+    False,
+    "/media/guides/what-does-your-college-pay-its-leaders.jpg"))
+
 def config():
     src = open(os.path.join(ROOT, "config.js")).read()
     url = re.search(r'supabaseUrl:\s*"([^"]+)"', src).group(1)
