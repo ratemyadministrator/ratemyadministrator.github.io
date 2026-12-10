@@ -50,7 +50,8 @@ def main():
     ids = list(opened)
     q = ",".join(urllib.parse.quote(i) for i in ids)
     filled = {a["inst_id"] for a in rest("GET", f"admins?select=inst_id&status=eq.active&inst_id=in.({q})") or []}
-    for a in rest("GET", "admins?select=also_inst&status=eq.active&also_inst=not.is.null") or []:
+    ov = ",".join('"' + i + '"' for i in ids)
+    for a in rest("GET", f"admins?select=also_inst&status=eq.active&also_inst=ov.{urllib.parse.quote('{' + ov + '}')}") or []:
         filled.update(a.get("also_inst") or [])
     queued = {f["inst_id"] for f in rest("GET", f"fetch_queue?select=inst_id&inst_id=in.({q})") or []}
 
