@@ -502,5 +502,22 @@
     ],
     "posted_at": "2026-12-09T20:29:26.200623Z",
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4b7cesnei2g"
+  },
+  {
+    "id": "article-who-evaluates-your-dean",
+    "kind": "site",
+    "not_before": "2026-12-05",
+    "priority": true,
+    "text": "Faculty get evaluated every term. Who evaluates the dean?\n\nAt Michigan and George Mason, faculty rate their leaders every year. At Miami University, the board suspended that review in 2023.\n\nHow it works where it exists, and where it doesn't:",
+    "links": [
+      {
+        "text": "How it works where it exists, and where it doesn't",
+        "url": "https://ratemyadministrator.github.io/guides/who-evaluates-your-dean/"
+      }
+    ],
+    "image": "media/guides/who-evaluates-your-dean.jpg",
+    "alt": "Who evaluates your dean? University of Michigan: faculty rate leaders every year. George Mason University: annual faculty scorecards. Miami University (Ohio): board suspended it in 2023. Many colleges: no regular faculty review.",
+    "posted_at": "2026-12-10T17:39:57.628963Z",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4dgcbatxj2s"
   }
 ]

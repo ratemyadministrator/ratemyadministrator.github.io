@@ -229,5 +229,16 @@
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4av4kf5kx2w",
     "at": "2026-12-09T17:27:13.261036Z",
     "result": "replied"
+  },
+  {
+    "to_uri": "at://did:plc:hqgwrunq5xhijmgigijmx54z/app.bsky.feed.post/3n4bt53e77c2x",
+    "to_cid": "bafyreibbskxnksgjnsvw5rltrsajgv262gqso2ywj3tt6cspfp67nqptcu",
+    "root_uri": "at://did:plc:v6qwaqo24zfrq5fj7ceibxqk/app.bsky.feed.post/3n4bnlzzz322z",
+    "root_cid": "bafyreia6oeyutzsed56b7iui7lyclmgndimdr2nkbuk5tcoup7xjuffvpy",
+    "text": "Agree. Delivering bad news in a ten-minute meeting means managing your face for the dean's comfort. Put the decision and the reasons in writing first, then offer the talk. People need to read it twice to decide whether to appeal.",
+    "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4dgaxdv7p2v",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4dgaxdv7p2v",
+    "at": "2026-12-10T17:39:14.237779Z",
+    "result": "replied"
   }
 ]

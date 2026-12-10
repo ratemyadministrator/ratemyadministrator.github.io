@@ -456,5 +456,13 @@
     "url": "https://bsky.app/profile/insidehighered.com/post/3n46lqf7aem2d",
     "at": "2026-12-09T17:27:11.499366Z",
     "result": "reposted"
+  },
+  {
+    "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n4bljahemb2l",
+    "cid": "bafyreieutmyk7r3rp6gueuigaq47e7bzaiaphtnlxfco2iv2av5z74ltme",
+    "author": "insidehighered.com",
+    "url": "https://bsky.app/profile/insidehighered.com/post/3n4bljahemb2l",
+    "at": "2026-12-10T17:39:13.028807Z",
+    "result": "reposted"
   }
 ]
