@@ -85,6 +85,7 @@ def gemini(key, purpose, instructions, url, text):
     errs = []
     for rnd in range(2):                      # two passes over the models, with a pause between
         for model in MODELS:
+          for attempt in range(2):            # second attempt only after dropping a rejected thinking setting
             b = body if model not in NO_THINK_CFG else {**body, "generationConfig": {k: v for k, v in body["generationConfig"].items() if k != "thinkingConfig"}}
             req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                          data=json.dumps(b).encode(), method="POST",
@@ -100,14 +101,16 @@ def gemini(key, purpose, instructions, url, text):
                 except Exception:
                     pass
                 errs.append(f"{model} {e.code} {detail}".strip())
-                if e.code == 400 and "think" in detail.lower() and model not in NO_THINK_CFG:
-                    NO_THINK_CFG.add(model)  # this model rejects the no-thinking setting; next pass sends without it
+                if e.code == 400 and model not in NO_THINK_CFG:
+                    NO_THINK_CFG.add(model)  # this model rejects the no-thinking setting: retry it right away without it
+                    continue
                 if e.code == 429 and "quota" in detail.lower() and model == MODELS[-1]:
                     raise QuotaExhausted("; ".join(errs[-3:]))
                 if e.code in (401, 403):
                     raise RuntimeError("; ".join(errs))
             except Exception as e:
                 errs.append(f"{model} {type(e).__name__}")
+            break
         time.sleep(20)
     raise RuntimeError("; ".join(errs[-6:]))
 
@@ -168,7 +171,8 @@ def discover_offices(r, raw, depth):
     offices = [(u, p) for u, p in found.items() if p == "directory" and u not in have][:40]
     for u, p in idx + offices:
         rest("POST", "fetch_queue", {"url": u, "purpose": p, "inst_id": r.get("inst_id"),
-                                     "instructions": "mode=offices depth=0" if p == "discover" else "Page type: office. List only directors, managers and supervisors who lead the office."})
+                                     "instructions": "mode=offices depth=0" if p == "discover" else "Page type: office. List only directors, managers and supervisors who lead the office.",
+                                     "priority": r.get("priority") or 0})
     return len(idx) + len(offices)
 
 
@@ -199,14 +203,14 @@ def discover(r, raw):
     new = [(u, p) for u, p in found.items() if u not in have][:8]
     for u, p in new:
         rest("POST", "fetch_queue", {"url": u, "purpose": p, "inst_id": r.get("inst_id"),
-                                     "instructions": "depth=0" if p == "discover" else ""})
+                                     "instructions": "depth=0" if p == "discover" else "", "priority": r.get("priority") or 0})
     return len(new)
 
 
 def main():
     key = os.environ.get("GEMINI_API_KEY", "").strip()
-    rows = rest("GET", "fetch_queue?select=id,url,purpose,instructions,attempts,inst_id"
-                "&or=(fetched_at.is.null,and(status.eq.extract_error,attempts.lt.%d))&order=id&limit=%d" % (MAX_ATTEMPTS, MAX_PER_RUN)) or []
+    rows = rest("GET", "fetch_queue?select=id,url,purpose,instructions,attempts,inst_id,priority"
+                "&or=(fetched_at.is.null,and(status.eq.extract_error,attempts.lt.%d))&order=priority.desc,id&limit=%d" % (MAX_ATTEMPTS, MAX_PER_RUN)) or []
     counts = {"ok": 0, "fetch_error": 0, "extract_error": 0, "text_only": 0}
     for r in rows:
         patch = {"fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(), "error": None, "attempts": (r.get("attempts") or 0) + 1}
@@ -241,6 +245,13 @@ def main():
         rest("PATCH", f"fetch_queue?id=eq.{r['id']}", patch)
         if MAX_PER_RUN > 20:
             time.sleep(4)  # stay under the free Gemini per-minute limit on big batches
+    states = sorted({(x.get("inst_id") or "").split("-")[1] for x in rows if (x.get("inst_id") or "").count("-") >= 2})
+    for st in states:
+        try:
+            added = rest("POST", "rpc/import_extracted_admins", {"p_state": st})
+            print(f"Added {added} people for {st.upper()}")
+        except Exception as e:
+            print(f"::warning::Couldn't add people for {st.upper()}: {e}")
     print(f"{len(rows)} pages: " + ", ".join(f"{k} {v}" for k, v in counts.items() if v) + ("" if key else " (no Gemini key: text only)"))
 
 

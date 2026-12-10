@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: read
+  actions: write
 
 concurrency:
   group: read-pages
@@ -25,6 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Queue colleges people opened that have nobody listed
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python3 scripts/auto_fill.py || echo "::warning::auto-fill step failed"
       - name: Read queued pages
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -32,3 +38,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_PER_RUN: ${{ inputs.max_pages || '150' }}
         run: python3 scripts/read_pages.py
+      - name: Rebuild college pages so new people show up
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo ${{ github.repository }} || true
