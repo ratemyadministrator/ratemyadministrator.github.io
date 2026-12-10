@@ -83,5 +83,29 @@
     "root_cid": "bafyreidtdjsdqz2av265pfkvabbhv7bxqvzorzec3xpuynajqykr4j5fwm",
     "answered": false,
     "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4575vee2s2v"
+  },
+  {
+    "uri": "at://did:plc:h7f7rpz733r5ittt3m7osvnq/app.bsky.feed.post/3n4dhn7wh4s2g",
+    "cid": "bafyreici4qy5aqizsephvrpar2e4enjkxgju3b4xlgfny6rkhr6bxqdzie",
+    "reason": "reply",
+    "author": "larrycebula.bsky.social",
+    "text": "At Eastern Washington University, faculty rate all the academic administrators every year. The president, provost, deans, and assistant deans.\n\nThe results are published, but there's not any formal process to actually do anything with them.",
+    "at": "2026-12-10T18:03:59.784Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4dgcbatxj2s",
+    "root_cid": "bafyreia7y6w45kmpufqqui2rzlyelbhlk2pgdjelahtxqd7gpldreynsra",
+    "answered": false,
+    "url": "https://bsky.app/profile/larrycebula.bsky.social/post/3n4dhn7wh4s2g"
+  },
+  {
+    "uri": "at://did:plc:h7f7rpz733r5ittt3m7osvnq/app.bsky.feed.post/3n4dhocg4j22g",
+    "cid": "bafyreiaw2xb4ciohesmgujd4bglqmxfoihfqcdyniwm2lesgiffeazmhla",
+    "reason": "reply",
+    "author": "larrycebula.bsky.social",
+    "text": "I should add that the new provost had all of his deans and assistant deans write public responses to their evaluations, and did so himself.",
+    "at": "2026-12-10T18:04:35.949Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4dgcbatxj2s",
+    "root_cid": "bafyreia7y6w45kmpufqqui2rzlyelbhlk2pgdjelahtxqd7gpldreynsra",
+    "answered": false,
+    "url": "https://bsky.app/profile/larrycebula.bsky.social/post/3n4dhocg4j22g"
   }
 ]
