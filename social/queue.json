@@ -1,237 +1,243 @@
 [
-  {
-    "id": "classified-staff-video-1211",
-    "kind": "site",
-    "priority": true,
-    "text": "Classified professionals work under college administrators every day, in facilities, IT, financial aid, HR, business services and more.\n\nYou can rate the directors, managers, deans and VPs you report to. Anonymous, no account, about a minute:\nratemyadministrator.github.io\n\n#ClassifiedStaff #HigherEd",
-    "links": [
-      {
-        "text": "ratemyadministrator.github.io",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ],
-    "video": "media/how-to-post-safely.mp4",
-    "aspect": [
-      1920,
-      1080
-    ],
-    "alt": "A 56-second screen recording of Rate My Administrator. The title shows 'Rate my Professor', Professor gets crossed out and an Administrator stamp lands over it. Then: 1 find your college by searching, 2 tap Rate or add an administrator, 3 pick the person, 4 tap the stars or choose N/A, 5 write what happened, 6 no name, no email, no account, then submit, and a Review posted confirmation appears. Background lo-fi music; all instructions are on screen.",
-    "not_before": "2026-12-11"
-  },
-  {
-    "id": "news-aaup-ai-report",
-    "kind": "news",
-    "not_before": "2026-12-03",
-    "text": "A new AAUP committee report warns that rushed, top-down AI rollouts are adding to faculty workloads and undercutting academic freedom and shared governance.\n\nWho on your campus was asked before the tool arrived?\n\nAAUP's announcement #AcademicSky",
-    "links": [
-      {
-        "text": "AAUP's announcement",
-        "url": "https://bsky.app/profile/aaup.org/post/3n3pfosjwes2b"
-      }
-    ]
-  },
-  {
-    "id": "ed-newtrustees",
-    "not_before": "2026-12-03",
-    "text": "New trustees are being seated at community colleges across California this month.\n\nTrustees hire and evaluate presidents. They rarely hear from faculty and staff directly.\n\nTell them how leadership is really going, anonymously:\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty #HigherEd",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-leaving",
-    "not_before": "2026-12-05",
-    "text": "The faculty colleges lose aren't the ones who don't care. They're the ones who cared, asked questions, got labeled difficult, and finally decided their talent was worth more somewhere else.\n\nBad administration has a cost. It's measured in resignations.\n\nhttps://ratemyadministrator.github.io/",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-events",
-    "not_before": "2026-12-07",
-    "text": "\"It's been on the calendar for months. You should have planned for it.\"\n\nPlanning ahead doesn't make unpaid work paid. Knowing about it early just means you knew early you'd be working for free.\n\nRequired events are work. Work gets paid.\n\nhttps://ratemyadministrator.github.io/\n\n#HigherEd",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-flex",
-    "not_before": "2026-12-09",
-    "text": "Mandatory training, outside your contract hours.\n\n\"Just count it as flex.\"\n\nYour flex hours are already met. Now it's simply unpaid time with a different label.\n\nRelabeling work doesn't make it free. Does your administration ask, or just assign?\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty",
-    "kind": "editorial"
-  },
-  {
-    "id": "union-contract",
-    "not_before": "2026-12-11",
-    "text": "Every protection faculty rely on, from workload limits to paid extra duties to due process before discipline, exists because someone bargained for it.\n\nRead your contract. Know what it says about workload, extra duties and discipline before you need it.\n\n#FacultyUnion #HigherEd",
-    "kind": "know-your-rights"
-  },
-  {
-    "id": "ed-neverfaculty",
-    "not_before": "2026-12-17",
-    "text": "Too many academic deans have never taught a college course, never served on a senate, never carried a full load.\n\nThen they evaluate faculty, set schedules, and decide what \"reasonable workload\" means.\n\nLeading academics should require having done the work.\n\nhttps://ratemyadministrator.github.io/",
-    "kind": "editorial"
-  },
-  {
-    "id": "ed-yesdeans",
-    "not_before": "2026-12-19",
-    "text": "Some presidents don't hire deans to lead. They hire them to agree.\n\nA dean with no independent judgment can't advocate for faculty, push back on bad decisions, or tell the president no.\n\nLoyalty upward isn't leadership. Rate yours:\nhttps://ratemyadministrator.github.io/\n\n#HigherEd #AcademicSky",
-    "kind": "editorial"
-  },
-  {
-    "id": "win-perb-ucb-review-file",
-    "kind": "win",
-    "not_before": "2026-12-01",
-    "text": "A win at UC Berkeley: UC admitted it interfered with labor rights by barring an employee, in writing, from sharing their own merit review file. In October, the state labor board upheld remedies, including rescinding the policy and notifying faculty. Read more\n#HigherEd",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://perb.ca.gov/news/october-2026-board-decisions-summary/"
-      }
-    ]
-  },
-  {
-    "id": "question-calendar",
-    "kind": "question",
-    "not_before": "2026-12-01",
-    "text": "Faculty and staff: what were you told to \"plan for\" this fall because it was on the calendar, even though nobody was paying for your time?\n\nName the task, not the person. #AcademicSky #HigherEd"
-  },
-  {
-    "id": "human-rights-day-article23",
-    "kind": "editorial",
-    "not_before": "2026-12-10",
-    "priority": true,
-    "text": "Today is #HumanRightsDay. Article 23 of the Universal Declaration of Human Rights: everyone has the right to just and favourable conditions of work, and equal pay for equal work.\n\nThat includes faculty and staff handed \"just one more\" unpaid task. Dignity at work is a human right. #AcademicSky",
-    "image": "social/images/human-rights-day-article23.jpg",
-    "alt": "Graphic for Human Rights Day, December 10. Headline: Article 23. Quotes from the Universal Declaration of Human Rights, 1948: Everyone has the right to work, to free choice of employment, to just and favourable conditions of work. Everyone, without any discrimination, has the right to equal pay for equal work. Footer: Dignity at work includes the people who keep colleges running."
-  },
-  {
-    "id": "site-two-way-1",
-    "kind": "site",
-    "not_before": "2026-12-04",
-    "text": "Students have rated professors online for more than 25 years. Faculty get evaluated, observed and reviewed all the time.\n\nThe deans and VPs who supervise them? Rarely rated by anyone below them. That gap is why Rate My Administrator exists.",
-    "links": [
-      {
-        "text": "Rate My Administrator",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
-    "id": "site-two-way-2",
-    "kind": "site",
-    "not_before": "2026-12-07",
-    "text": "Accountability in higher ed mostly flows one way: down.\n\nFaculty get student evals, peer observations and tenure review. Administrators mostly answer to the person above them.\n\nFeedback should run both ways. Now it can, anonymously.",
-    "links": [
-      {
-        "text": "Now it can",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
-    "id": "site-two-way-3",
-    "kind": "site",
-    "not_before": "2026-12-11",
-    "text": "If your students can rate you, you should be able to rate your dean.\n\nSame idea, pointed up the ladder: anonymous, no account, and focused on conduct, like respect, workload, shared governance and following the contract.",
-    "links": [
-      {
-        "text": "rate your dean",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
-    "id": "article-who-evaluates-your-dean",
-    "kind": "site",
-    "not_before": "2026-12-05",
-    "priority": true,
-    "text": "Faculty get evaluated every term. Who evaluates the dean?\n\nAt Michigan and George Mason, faculty rate their leaders every year. At Miami University, the board suspended that review in 2023.\n\nHow it works where it exists, and where it doesn't:",
-    "links": [
-      {
-        "text": "How it works where it exists, and where it doesn't",
-        "url": "https://ratemyadministrator.github.io/guides/who-evaluates-your-dean/"
-      }
-    ],
-    "image": "media/guides/who-evaluates-your-dean.jpg",
-    "alt": "Who evaluates your dean? University of Michigan: faculty rate leaders every year. George Mason University: annual faculty scorecards. Miami University (Ohio): board suspended it in 2023. Many colleges: no regular faculty review."
-  },
-  {
-    "id": "win-uw-reges-settlement",
-    "kind": "win",
-    "not_before": "2026-12-06",
-    "text": "A free speech win for a professor: in September the University of Washington paid Stuart Reges $600,000 to settle, after the Ninth Circuit held administrators liable for First Amendment retaliation over a statement in his syllabus. FIRE reports\n\n#AcademicSky",
-    "links": [
-      {
-        "text": "FIRE reports",
-        "url": "https://www.fire.org/news/washington-professor-who-parodied-university-land-acknowledgment-wins-600k-settlement"
-      }
-    ]
-  },
-  {
-    "id": "kyr-cpra-10-days",
-    "kind": "know-your-rights",
-    "not_before": "2026-12-08",
-    "text": "California public colleges answer to the Public Records Act. Ask in writing for a record, such as an administrator's contract, and the agency generally has 10 days to say whether it has disclosable records. Extensions are limited. Gov. Code 7922.535\n\n#HigherEd",
-    "links": [
-      {
-        "text": "Gov. Code 7922.535",
-        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7922.535"
-      }
-    ]
-  },
-  {
-    "id": "question-publish-evals",
-    "kind": "question",
-    "not_before": "2026-12-09",
-    "text": "If your college evaluates administrators, do the people who filled out the survey ever hear what came of it?\n\nWhat would you want reported back?\n\n#AcademicSky"
-  },
-  {
-    "id": "ed-right-speech",
-    "kind": "editorial",
-    "not_before": "2026-12-12",
-    "text": "A fair test of a leader is how they speak to someone who can't push back. Honest, plain and respectful costs nothing, and the people on the receiving end remember which one they got.\n\n#HigherEd"
-  },
-  {
-    "id": "spotlight-ortiz-ivc",
-    "kind": "spotlight",
-    "not_before": "2026-12-14",
-    "text": "Classified professionals keep colleges running. Congratulations to Desiree Ortiz of Irvine Valley College, named a 2026 California Community Colleges Classified Employee of the Year. Read the announcement\n\n#ClassifiedStaff",
-    "links": [
-      {
-        "text": "Read the announcement",
-        "url": "https://www.socccd.edu/news/socccd-employee-desiree-ortiz-honored-statewide-classified-employee-year-award"
-      }
-    ]
-  },
-  {
-    "id": "quote-ihe-auburn-1208",
-    "kind": "news",
-    "text": "Auburn faculty say new board policies add surveillance of their work. Whoever gets to watch the work should also be open to having their own looked at. Inside Higher Ed's report: #HigherEd",
-    "quote": {
-      "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n43njla75i2l",
-      "cid": "bafyreifzvexblbutfgnk6ielckfy72huogmkizp2z6gzklqulwp6zsy6mm"
-    }
-  },
-  {
-    "id": "article-what-does-your-college-pay-its-leaders",
-    "kind": "site",
-    "not_before": "2026-12-10",
-    "priority": true,
-    "text": "Do you know what your college pays its leaders? Two places to look: the State Controller's public pay database, and a written public records request. California agencies have 10 days to respond.\n\nHow to find out:",
-    "links": [
-      {
-        "text": "How to find out",
-        "url": "https://ratemyadministrator.github.io/guides/what-does-your-college-pay-its-leaders/"
-      }
-    ],
-    "image": "media/guides/what-does-your-college-pay-its-leaders.jpg",
-    "alt": "What does your college pay its leaders? California agencies must say within 10 days whether a records request seeks disclosable records, with up to 14 more days with written notice. The State Controller launched a public pay and benefit database in 2010. The database generally lists positions, not people."
-  },
-  {
-    "id": "news-lbcc-adjunct-settlement",
-    "kind": "news",
-    "not_before": "2026-12-13",
-    "text": "Long Beach Community College District agreed to pay $18 million to more than 1,450 part-time professors who said they had to grade, prep and answer students off the clock, unpaid.\n\nSimilar suits against other districts and the state system are still in court. EdSource has the story #HigherEd",
-    "links": [
-      {
-        "text": "EdSource has the story",
-        "url": "https://edsource.org/?p=751917"
-      }
-    ]
+ {
+  "id": "classified-staff-video-1211",
+  "kind": "site",
+  "priority": true,
+  "text": "Classified professionals work under college administrators every day, in facilities, IT, financial aid, HR, business services and more.\n\nYou can rate the directors, managers, deans and VPs you report to. Anonymous, no account, about a minute:\nratemyadministrator.github.io\n\n#ClassifiedStaff #HigherEd",
+  "links": [
+   {
+    "text": "ratemyadministrator.github.io",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ],
+  "video": "media/how-to-post-safely.mp4",
+  "aspect": [
+   1920,
+   1080
+  ],
+  "alt": "A 56-second screen recording of Rate My Administrator. The title shows 'Rate my Professor', Professor gets crossed out and an Administrator stamp lands over it. Then: 1 find your college by searching, 2 tap Rate or add an administrator, 3 pick the person, 4 tap the stars or choose N/A, 5 write what happened, 6 no name, no email, no account, then submit, and a Review posted confirmation appears. Background lo-fi music; all instructions are on screen.",
+  "not_before": "2026-12-11"
+ },
+ {
+  "id": "news-aaup-ai-report",
+  "kind": "news",
+  "not_before": "2026-12-03",
+  "text": "A new AAUP committee report warns that rushed, top-down AI rollouts are adding to faculty workloads and undercutting academic freedom and shared governance.\n\nWho on your campus was asked before the tool arrived?\n\nAAUP's announcement #AcademicSky",
+  "links": [
+   {
+    "text": "AAUP's announcement",
+    "url": "https://bsky.app/profile/aaup.org/post/3n3pfosjwes2b"
+   }
+  ]
+ },
+ {
+  "id": "ed-newtrustees",
+  "not_before": "2026-12-03",
+  "text": "New trustees are being seated at community colleges across California this month.\n\nTrustees hire and evaluate presidents. They rarely hear from faculty and staff directly.\n\nTell them how leadership is really going, anonymously:\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty #HigherEd",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-leaving",
+  "not_before": "2026-12-05",
+  "text": "The faculty colleges lose aren't the ones who don't care. They're the ones who cared, asked questions, got labeled difficult, and finally decided their talent was worth more somewhere else.\n\nBad administration has a cost. It's measured in resignations.\n\nhttps://ratemyadministrator.github.io/",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-events",
+  "not_before": "2026-12-07",
+  "text": "\"It's been on the calendar for months. You should have planned for it.\"\n\nPlanning ahead doesn't make unpaid work paid. Knowing about it early just means you knew early you'd be working for free.\n\nRequired events are work. Work gets paid.\n\nhttps://ratemyadministrator.github.io/\n\n#HigherEd",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-flex",
+  "not_before": "2026-12-09",
+  "text": "Mandatory training, outside your contract hours.\n\n\"Just count it as flex.\"\n\nYour flex hours are already met. Now it's simply unpaid time with a different label.\n\nRelabeling work doesn't make it free. Does your administration ask, or just assign?\nhttps://ratemyadministrator.github.io/\n\n#CCCfaculty",
+  "kind": "editorial"
+ },
+ {
+  "id": "union-contract",
+  "not_before": "2026-12-11",
+  "text": "Every protection faculty rely on, from workload limits to paid extra duties to due process before discipline, exists because someone bargained for it.\n\nRead your contract. Know what it says about workload, extra duties and discipline before you need it.\n\n#FacultyUnion #HigherEd",
+  "kind": "know-your-rights"
+ },
+ {
+  "id": "ed-neverfaculty",
+  "not_before": "2026-12-17",
+  "text": "Too many academic deans have never taught a college course, never served on a senate, never carried a full load.\n\nThen they evaluate faculty, set schedules, and decide what \"reasonable workload\" means.\n\nLeading academics should require having done the work.\n\nhttps://ratemyadministrator.github.io/",
+  "kind": "editorial"
+ },
+ {
+  "id": "ed-yesdeans",
+  "not_before": "2026-12-19",
+  "text": "Some presidents don't hire deans to lead. They hire them to agree.\n\nA dean with no independent judgment can't advocate for faculty, push back on bad decisions, or tell the president no.\n\nLoyalty upward isn't leadership. Rate yours:\nhttps://ratemyadministrator.github.io/\n\n#HigherEd #AcademicSky",
+  "kind": "editorial"
+ },
+ {
+  "id": "win-perb-ucb-review-file",
+  "kind": "win",
+  "not_before": "2026-12-01",
+  "text": "A win at UC Berkeley: UC admitted it interfered with labor rights by barring an employee, in writing, from sharing their own merit review file. In October, the state labor board upheld remedies, including rescinding the policy and notifying faculty. Read more\n#HigherEd",
+  "links": [
+   {
+    "text": "Read more",
+    "url": "https://perb.ca.gov/news/october-2026-board-decisions-summary/"
+   }
+  ]
+ },
+ {
+  "id": "question-calendar",
+  "kind": "question",
+  "not_before": "2026-12-01",
+  "text": "Faculty and staff: what were you told to \"plan for\" this fall because it was on the calendar, even though nobody was paying for your time?\n\nName the task, not the person. #AcademicSky #HigherEd"
+ },
+ {
+  "id": "human-rights-day-article23",
+  "kind": "editorial",
+  "not_before": "2026-12-10",
+  "priority": true,
+  "text": "Today is #HumanRightsDay. Article 23 of the Universal Declaration of Human Rights: everyone has the right to just and favourable conditions of work, and equal pay for equal work.\n\nThat includes faculty and staff handed \"just one more\" unpaid task. Dignity at work is a human right. #AcademicSky",
+  "image": "social/images/human-rights-day-article23.jpg",
+  "alt": "Graphic for Human Rights Day, December 10. Headline: Article 23. Quotes from the Universal Declaration of Human Rights, 1948: Everyone has the right to work, to free choice of employment, to just and favourable conditions of work. Everyone, without any discrimination, has the right to equal pay for equal work. Footer: Dignity at work includes the people who keep colleges running."
+ },
+ {
+  "id": "site-two-way-1",
+  "kind": "site",
+  "not_before": "2026-12-04",
+  "text": "Students have rated professors online for more than 25 years. Faculty get evaluated, observed and reviewed all the time.\n\nThe deans and VPs who supervise them? Rarely rated by anyone below them. That gap is why Rate My Administrator exists.",
+  "links": [
+   {
+    "text": "Rate My Administrator",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "site-two-way-2",
+  "kind": "site",
+  "not_before": "2026-12-07",
+  "text": "Accountability in higher ed mostly flows one way: down.\n\nFaculty get student evals, peer observations and tenure review. Administrators mostly answer to the person above them.\n\nFeedback should run both ways. Now it can, anonymously.",
+  "links": [
+   {
+    "text": "Now it can",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "site-two-way-3",
+  "kind": "site",
+  "not_before": "2026-12-11",
+  "text": "If your students can rate you, you should be able to rate your dean.\n\nSame idea, pointed up the ladder: anonymous, no account, and focused on conduct, like respect, workload, shared governance and following the contract.",
+  "links": [
+   {
+    "text": "rate your dean",
+    "url": "https://ratemyadministrator.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "article-who-evaluates-your-dean",
+  "kind": "site",
+  "not_before": "2026-12-05",
+  "priority": true,
+  "text": "Faculty get evaluated every term. Who evaluates the dean?\n\nAt Michigan and George Mason, faculty rate their leaders every year. At Miami University, the board suspended that review in 2023.\n\nHow it works where it exists, and where it doesn't:",
+  "links": [
+   {
+    "text": "How it works where it exists, and where it doesn't",
+    "url": "https://ratemyadministrator.github.io/guides/who-evaluates-your-dean/"
+   }
+  ],
+  "image": "media/guides/who-evaluates-your-dean.jpg",
+  "alt": "Who evaluates your dean? University of Michigan: faculty rate leaders every year. George Mason University: annual faculty scorecards. Miami University (Ohio): board suspended it in 2023. Many colleges: no regular faculty review."
+ },
+ {
+  "id": "win-uw-reges-settlement",
+  "kind": "win",
+  "not_before": "2026-12-06",
+  "text": "A free speech win for a professor: in September the University of Washington paid Stuart Reges $600,000 to settle, after the Ninth Circuit held administrators liable for First Amendment retaliation over a statement in his syllabus. FIRE reports\n\n#AcademicSky",
+  "links": [
+   {
+    "text": "FIRE reports",
+    "url": "https://www.fire.org/news/washington-professor-who-parodied-university-land-acknowledgment-wins-600k-settlement"
+   }
+  ]
+ },
+ {
+  "id": "kyr-cpra-10-days",
+  "kind": "know-your-rights",
+  "not_before": "2026-12-08",
+  "text": "California public colleges answer to the Public Records Act. Ask in writing for a record, such as an administrator's contract, and the agency generally has 10 days to say whether it has disclosable records. Extensions are limited. Gov. Code 7922.535\n\n#HigherEd",
+  "links": [
+   {
+    "text": "Gov. Code 7922.535",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7922.535"
+   }
+  ]
+ },
+ {
+  "id": "question-publish-evals",
+  "kind": "question",
+  "not_before": "2026-12-09",
+  "text": "If your college evaluates administrators, do the people who filled out the survey ever hear what came of it?\n\nWhat would you want reported back?\n\n#AcademicSky"
+ },
+ {
+  "id": "ed-right-speech",
+  "kind": "editorial",
+  "not_before": "2026-12-12",
+  "text": "A fair test of a leader is how they speak to someone who can't push back. Honest, plain and respectful costs nothing, and the people on the receiving end remember which one they got.\n\n#HigherEd"
+ },
+ {
+  "id": "spotlight-ortiz-ivc",
+  "kind": "spotlight",
+  "not_before": "2026-12-14",
+  "text": "Classified professionals keep colleges running. Congratulations to Desiree Ortiz of Irvine Valley College, named a 2026 California Community Colleges Classified Employee of the Year. Read the announcement\n\n#ClassifiedStaff",
+  "links": [
+   {
+    "text": "Read the announcement",
+    "url": "https://www.socccd.edu/news/socccd-employee-desiree-ortiz-honored-statewide-classified-employee-year-award"
+   }
+  ]
+ },
+ {
+  "id": "quote-ihe-auburn-1208",
+  "kind": "news",
+  "text": "Auburn faculty say new board policies add surveillance of their work. Whoever gets to watch the work should also be open to having their own looked at. Inside Higher Ed's report: #HigherEd",
+  "quote": {
+   "uri": "at://did:plc:q5jyiiwq2phghraetyo2tkvt/app.bsky.feed.post/3n43njla75i2l",
+   "cid": "bafyreifzvexblbutfgnk6ielckfy72huogmkizp2z6gzklqulwp6zsy6mm"
   }
+ },
+ {
+  "id": "article-what-does-your-college-pay-its-leaders",
+  "kind": "site",
+  "not_before": "2026-12-10",
+  "priority": true,
+  "text": "Do you know what your college pays its leaders? Two places to look: the State Controller's public pay database, and a written public records request. California agencies have 10 days to respond.\n\nHow to find out:",
+  "links": [
+   {
+    "text": "How to find out",
+    "url": "https://ratemyadministrator.github.io/guides/what-does-your-college-pay-its-leaders/"
+   }
+  ],
+  "image": "media/guides/what-does-your-college-pay-its-leaders.jpg",
+  "alt": "What does your college pay its leaders? California agencies must say within 10 days whether a records request seeks disclosable records, with up to 14 more days with written notice. The State Controller launched a public pay and benefit database in 2010. The database generally lists positions, not people."
+ },
+ {
+  "id": "news-lbcc-adjunct-settlement",
+  "kind": "news",
+  "not_before": "2026-12-13",
+  "text": "Long Beach Community College District agreed to pay $18 million to more than 1,450 part-time professors who said they had to grade, prep and answer students off the clock, unpaid.\n\nSimilar suits against other districts and the state system are still in court. EdSource has the story #HigherEd",
+  "links": [
+   {
+    "text": "EdSource has the story",
+    "url": "https://edsource.org/?p=751917"
+   }
+  ]
+ },
+ {
+  "id": "ed-news-in-writing",
+  "kind": "editorial",
+  "not_before": "2026-12-15",
+  "text": "Bad news about promotion or a contract should come in writing first, with the reasons.\n\nThen offer a meeting. Don't make people react live in someone's office.\n\nDignity at work includes how decisions get delivered.\nhttps://ratemyadministrator.github.io/\n\n#AcademicSky"
+ }
 ]
