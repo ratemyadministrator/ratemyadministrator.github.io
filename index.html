@@ -948,9 +948,13 @@ function route(force){
   S.view = v; renderView(); window.scrollTo(0,0);
 }
 // Privacy-safe funnel counts: one number per step per day, once per tab session, never anything about the visitor.
-function step(name){ try{ if(!S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_s_"+name; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); S.db.rpc("bump_step",{p_step:name}).then(()=>{},()=>{}); }catch(e){} }
+// Counters wait for a person: email security scanners and link previewers load pages without moving, touching, scrolling or typing.
+const HUMAN = { yes:false, q:[] };
+function whenHuman(fn){ if(HUMAN.yes) return fn(); if(HUMAN.q.length < 50) HUMAN.q.push(fn); }
+(function(){ const evs=["pointermove","pointerdown","touchstart","keydown","wheel","scroll"]; const go=()=>{ if(HUMAN.yes) return; HUMAN.yes=true; evs.forEach(e=>removeEventListener(e,go,true)); HUMAN.q.splice(0).forEach(f=>{ try{ f(); }catch(e){} }); }; evs.forEach(e=>addEventListener(e,go,{capture:true,passive:true})); })();
+function step(name){ try{ if(!S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_s_"+name; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); whenHuman(()=>S.db.rpc("bump_step",{p_step:name}).then(()=>{},()=>{})); }catch(e){} }
 // Per-college counts: one number per college per day (opened, tapped Rate), never anything about the visitor.
-function cstep(inst, kind){ try{ if(!inst || !S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_c_"+kind+"_"+inst; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); S.db.rpc("bump_college",{p_inst:inst, p_kind:kind}).then(()=>{},()=>{}); }catch(e){} }
+function cstep(inst, kind){ try{ if(!inst || !S.db || navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent)) return; const k="rma_c_"+kind+"_"+inst; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,"1"); whenHuman(()=>S.db.rpc("bump_college",{p_inst:inst, p_kind:kind}).then(()=>{},()=>{})); }catch(e){} }
 function renderView(){
   document.body.classList.toggle("home", S.view==="institutions" && !S.ui.instDetail);
   renderStats();
@@ -1062,7 +1066,7 @@ async function connect(){
   SB = window.supabase.createClient(cfg.supabaseUrl, cfg.supabasePublishableKey, {auth:{persistSession:false, autoRefreshToken:false}});
   S.db = SB;
   // Daily visit count: one number per day, nothing about the visitor. Once per browser tab session.
-  try { if(!navigator.webdriver && !/bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview|facebookexternalhit|bingpreview/i.test(navigator.userAgent) && !sessionStorage.getItem("rma_v")){ sessionStorage.setItem("rma_v","1"); SB.rpc("bump_visit").then(()=>{}, ()=>{}); } } catch(e){}
+  try { if(!navigator.webdriver && !/bot|crawl|spider|slurp|headless|lighthouse|inspectiontool|preview|facebookexternalhit|bingpreview/i.test(navigator.userAgent) && !sessionStorage.getItem("rma_v")){ sessionStorage.setItem("rma_v","1"); whenHuman(()=>SB.rpc("bump_visit").then(()=>{}, ()=>{})); } } catch(e){}
   await refreshSummary();
   setInterval(() => { if(document.visibilityState==="visible") refreshSummary(); }, 60000);
 }
