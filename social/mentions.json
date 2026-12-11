@@ -105,7 +105,7 @@
     "at": "2026-12-10T18:04:35.949Z",
     "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4dgcbatxj2s",
     "root_cid": "bafyreia7y6w45kmpufqqui2rzlyelbhlk2pgdjelahtxqd7gpldreynsra",
-    "answered": false,
+    "answered": true,
     "url": "https://bsky.app/profile/larrycebula.bsky.social/post/3n4dhocg4j22g"
   }
 ]

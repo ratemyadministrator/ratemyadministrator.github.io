@@ -184,21 +184,6 @@
     }
   },
   {
-    "id": "article-what-does-your-college-pay-its-leaders",
-    "kind": "site",
-    "not_before": "2026-12-10",
-    "priority": true,
-    "text": "Do you know what your college pays its leaders? Two places to look: the State Controller's public pay database, and a written public records request. California agencies have 10 days to respond.\n\nHow to find out:",
-    "links": [
-      {
-        "text": "How to find out",
-        "url": "https://ratemyadministrator.github.io/guides/what-does-your-college-pay-its-leaders/"
-      }
-    ],
-    "image": "media/guides/what-does-your-college-pay-its-leaders.jpg",
-    "alt": "What does your college pay its leaders? California agencies must say within 10 days whether a records request seeks disclosable records, with up to 14 more days with written notice. The State Controller launched a public pay and benefit database in 2010. The database generally lists positions, not people."
-  },
-  {
     "id": "news-lbcc-adjunct-settlement",
     "kind": "news",
     "not_before": "2026-12-13",
