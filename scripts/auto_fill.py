@@ -29,6 +29,39 @@ def rest(method, path, body=None, prefer="return=minimal"):
         return json.loads(raw) if raw else None
 
 
+def handle_fill_requests(inst):
+    """Colleges people asked for with the 'Request this college' button: queue BOTH passes (leadership,
+    trustees and deans; then offices for directors and managers), and close the request once every
+    queued page has been read and the import has run. Gives up after 3 days so nothing stays open forever."""
+    open_reqs = rest("GET", "fill_requests?select=id,inst_id,created_at&done_at=is.null") or []
+    ids = sorted({r["inst_id"] for r in open_reqs if r.get("inst_id")})
+    for i in ids:
+        q = urllib.parse.quote(i)
+        rows = rest("GET", f"fetch_queue?select=id,purpose,instructions,fetched_at,status,attempts&inst_id=eq.{q}") or []
+        has_lead = any(r["purpose"] == "discover" and "mode=offices" not in (r.get("instructions") or "") for r in rows)
+        has_off = any(r["purpose"] == "discover" and "mode=offices" in (r.get("instructions") or "") for r in rows)
+        domain = inst.get(i, [None] * 6)[5] if i in inst else None
+        if domain and not (has_lead and has_off):
+            home = f"https://www.{domain}/"
+            new = []
+            if not has_lead:
+                new.append({"url": home, "purpose": "discover", "inst_id": i, "instructions": "depth=1", "priority": 10})
+            if not has_off:
+                new.append({"url": home, "purpose": "discover", "inst_id": i, "instructions": "mode=offices depth=1", "priority": 10})
+            rest("POST", "fetch_queue", new)
+            print(f"Fill request {i}: queued {len(new)} discovery pass(es)")
+            continue
+        pending = [r for r in rows if r.get("fetched_at") is None or (r.get("status") == "extract_error" and (r.get("attempts") or 0) < 4)]
+        oldest = min(r["created_at"] for r in open_reqs if r["inst_id"] == i)
+        age_days = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(oldest.replace("Z", "+00:00"))).days
+        if (rows and not pending and (has_lead or not domain)) or age_days >= 3:
+            rest("PATCH", f"fill_requests?inst_id=eq.{q}&done_at=is.null",
+                 {"done_at": datetime.datetime.now(datetime.timezone.utc).isoformat()})
+            print(f"Fill request {i}: done ({len(rows)} pages read{', gave up waiting' if pending else ''})")
+        else:
+            print(f"Fill request {i}: waiting, {len(pending)} pages still to read")
+
+
 def main():
     inst = {x[0]: x for x in json.load(open("data/directory.json"))["inst"]}
 
@@ -36,6 +69,11 @@ def main():
     rows = [{"inst_id": k, "inst_name": v[1]} for k, v in inst.items()]
     for i in range(0, len(rows), 500):
         rest("POST", "inst_names?on_conflict=inst_id", rows[i:i + 500], prefer="resolution=merge-duplicates,return=minimal")
+
+    try:
+        handle_fill_requests(inst)
+    except Exception as e:
+        print(f"::warning::fill requests step failed: {e}")
 
     # 2) colleges opened in the last 30 days
     since = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
