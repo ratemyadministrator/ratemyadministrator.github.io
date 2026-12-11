@@ -84,7 +84,7 @@ def main():
     if not rows:
         print("Outbox empty.")
         return
-    sent = failed = 0
+    sent = failed = held = 0
     imap = None
     if any(r.get("in_reply_to") == "lookup" for r in rows):
         imap = imaplib.IMAP4_SSL("imap.gmail.com")
@@ -95,8 +95,13 @@ def main():
             r["subject"], r["in_reply_to"] = one_line(r["subject"]), one_line(r.get("in_reply_to")) or None
             bad = broken_links(r["html"])
             if bad:
-                rest("PATCH", f"email_outbox?id=eq.{r['id']}", {"attempts": 3, "error": "broken link: " + ", ".join(bad)[:400]})
-                failed += 1
+                # A college page that isn't built yet: wait a day and check again (up to a week), don't fail the run.
+                created = datetime.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
+                too_old = datetime.datetime.now(datetime.timezone.utc) - created > datetime.timedelta(days=7)
+                later = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)).isoformat()
+                rest("PATCH", f"email_outbox?id=eq.{r['id']}", {"attempts": 3 if too_old else r["attempts"], "send_after": later,
+                                                               "error": ("gave up, link still missing: " if too_old else "waiting for page: ") + ", ".join(bad)[:380]})
+                held += 1
                 continue
             if r.get("in_reply_to") == "lookup":
                 mid0, subj0 = find_original(imap, r["to_email"])
@@ -128,7 +133,7 @@ def main():
                 failed += 1
     if imap:
         imap.logout()
-    print(f"sent {sent}, failed {failed}")
+    print(f"sent {sent}, failed {failed}, waiting for pages {held}")
     if failed and not sent:
         sys.exit(1)
 
