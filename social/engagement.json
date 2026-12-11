@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:09",
+  "updated": "2026-12-11T04:20",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3crdbgowe2x": {
       "type": "post",
@@ -323,6 +323,18 @@
       "like": 0,
       "repost": 0,
       "reply": 1,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4drzukx662f": {
+      "type": "post",
+      "id": "human-rights-day-article23",
+      "kind": "editorial",
+      "text": "Today is #HumanRightsDay. Article 23 of the Universal Declaration of Human Rights: everyone has the right to just and favourable conditions of work, and equal pay for equal work.\n\nThat includes facult",
+      "at": "2026-12-10T21:10:00.770922Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4drzukx662f",
+      "like": 1,
+      "repost": 0,
+      "reply": 0,
       "quote": 0
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3dkzylmt22x": {
