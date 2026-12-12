@@ -210,7 +210,7 @@ GUIDES.append((
 def pay_report_body(pub):
     """Executive pay vs adjunct pay article, rendered from research/ca_ccd_pay_report.json."""
     D = json.load(open(os.path.join(ROOT, "research", "ca_ccd_pay_report.json")))
-    S, rows, pres = D["s"], D["d"], D["p"]
+    S, rows = D["s"], D["d"]
     e = html.escape
     m = lambda v: "" if v is None else f"${round(v):,}"
     a = lambda u, t: f'<a href="{e(u)}" rel="noopener">{e(t)}</a>' if u else e(t)
@@ -227,10 +227,6 @@ def pay_report_body(pub):
     chart = (f'<figure class="bars" role="img" aria-label="Bar chart: adjunct courses equal to one year of chief executive pay, for {S["n"]} districts, from {ranked[0]["n"]} at {ranked[0]["k"]} down to {ranked[-1]["n"]} at {ranked[-1]["k"]}. Median {S["med_k"]}.">'
              f'<figcaption>Adjunct courses equal to one year of the chief executive\'s pay and benefits. Red bars are at or above the median of {S["med_k"]}.</figcaption>{bars}</figure>')
     body_rows = "".join(tr(r, i + 1) for i, r in enumerate(ranked)) + "".join(tr(r, "") for r in other)
-    pr = sorted([x for x in pres if x.get("k")], key=lambda x: -x["k"])
-    prow = "".join(f'<tr><td><b>{e(x["col"])}</b><small>{e(x.get("p") or "")} · {e(x["n"])} district</small></td>'
-                   f'<td class="n k"><b>{x["k"]}</b></td><td class="n">{a(x.get("xs"), m(x.get("x")))}<small>{e(str(x.get("y") or ""))}</small></td>'
-                   f'<td class="n">{m(x.get("c"))}</td></tr>' for x in pr)
     notes = " ".join(e(r["note"]) for r in rows if r.get("note"))
     return (ARTICLE_STYLE + '<style>.pt{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 6px}.pt th{text-align:left;color:#9aa0b8;font-weight:600;padding:6px 6px;border-bottom:1px solid #2a3249}'
             '.pt td{padding:7px 6px;border-bottom:1px solid #2a3249;vertical-align:top}.pt .n{text-align:right;white-space:nowrap}.pt th.n{text-align:right}.pt .rk{color:#9aa0b8;width:1.8em}.pt td.k b{font-size:17px;color:#ffb547}@media(max-width:560px){.pt{font-size:13px}.pt td,.pt th{padding:7px 4px}}'
@@ -242,14 +238,12 @@ def pay_report_body(pub):
             f'alt="A year of executive pay buys {S["med_k"]} adjunct courses. {S["med_k"]} courses is the median across {S["n"]} California community college districts, from {S["lo"]} to {S["hi"]}. Typical chief executive pay and benefits: {m(S["med_x"])}. Typical pay for one course taught by a new adjunct: {m(S["med_c"])}.">'
             f'<p>Many classes at California\'s community colleges are taught by part-time faculty, who are paid by the hour for each course they teach. We compared what each district pays a newly hired part-time instructor for one course with what it pays the person at the top. In the typical district, one year of the chief executive\'s pay and benefits equals the pay for about <b>{S["med_k"]} courses</b>.</p>'
             f'<div class="figs"><div><b>{S["med_k"]}</b><span>courses: median of {S["n"]} districts</span></div><div><b>{m(S["med_x"])}</b><span>typical chief executive pay and benefits</span></div>'
-            f'<div><b>{m(S["med_c"])}</b><span>typical pay for one adjunct course</span></div><div><b>{S["pres_med"]}</b><span>courses: median for {S["pres_n"]} college presidents</span></div></div>'
+            f'<div><b>{m(S["med_c"])}</b><span>typical pay for one adjunct course</span></div></div>'
             f'<p>The range is wide. The highest ratios are at {top}. The lowest are at {low}.</p>'
             f'{chart}'
             '<p>The comparison is not a claim that a district could swap one for the other. It is a way to put two numbers that are rarely seen together side by side: what a district decides its leader is worth, and what it decides one course of teaching is worth.</p>'
             '<h2>Every district</h2><p class="t">Chief executive is the district chancellor, or the superintendent/president in a single-college district. Pay figures link to Transparent California; course pay links to the statewide survey.</p>'
             f'<div class="wrap"><table class="pt"><thead><tr><th></th><th>District</th><th class="n">Courses</th><th class="n">Pay and benefits</th><th class="n">One course</th></tr></thead><tbody>{body_rows}</tbody></table></div>'
-            '<h2>College presidents in multi-college districts</h2><p class="t">Where a district runs several colleges, adjuncts teach at a college led by its president. Same comparison, using each president\'s pay and the district\'s adjunct rate. Some years include an outgoing and an interim president.</p>'
-            f'<div class="wrap"><table class="pt"><thead><tr><th>College</th><th class="n">Courses</th><th class="n">Pay and benefits</th><th class="n">One course</th></tr></thead><tbody>{prow}</tbody></table></div>'
             '<h2>How the numbers work</h2><ul>'
             '<li><b>Executive pay</b> is Transparent California\'s "total pay and benefits" for the most recent year listed for each district (2023 to 2025, shown under each figure). It includes benefits, so it is larger than salary alone. A few totals for presidents who left that year likely include separation payments.</li>'
             '<li><b>One adjunct course</b> is a 3-unit course taught by a newly hired part-time instructor with a master\'s degree (step 1). The hourly rate comes from one source for every district, the California Federation of Teachers\' 2024-25 statewide survey of part-time faculty pay, using the rate with office-hour pay included, which is what the district pays. The rate is multiplied by 52.5 hours: 3 hours a week for a 17.5-week semester, the survey\'s own convention.</li>'
