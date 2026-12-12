@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n4dnbm4gu224",
+  "cid": "bafyreiatkn5gpg3xbeq635m4oe7asmbyi7jeksgl7vgwbes3e2g5l7giua",
+  "author": "aaup.org",
+  "url": "https://bsky.app/profile/aaup.org/post/3n4dnbm4gu224",
+  "text": "Per AAUP, a federal judge dismissed St. John's bid to block the state labor board from investigating after the university dropped union recognition."
+ },
+ {
+  "uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n4fnudvuun2s",
+  "cid": "bafyreihqgxbn5muc7t36xudmngjgx6trq7aqus53e3mhn4vez6j7s2pfu4",
+  "author": "chronicle.com",
+  "url": "https://bsky.app/profile/chronicle.com/post/3n4fnudvuun2s"
+ }
+]
