@@ -75,7 +75,22 @@ def main():
     except Exception as e:
         print(f"::warning::fill requests step failed: {e}")
 
-    # 2) colleges opened in the last 30 days
+    # 2) "Request this college" submissions come first; mark them done once the college has people listed
+    reqs = rest("GET", "fill_requests?select=id,inst_id&done_at=is.null") or []
+    for rq in reqs:
+        i = rq["inst_id"]
+        n = len(rest("GET", f"admins?select=id&status=eq.active&inst_id=eq.{urllib.parse.quote(i)}&limit=10") or [])
+        if n >= 10:
+            rest("PATCH", f"fill_requests?id=eq.{rq['id']}", {"done_at": datetime.datetime.now(datetime.timezone.utc).isoformat()})
+            print(f"Request done: {i} ({n}+ people)")
+        elif i in inst and inst[i][5] and not rest("GET", f"fetch_queue?select=id&inst_id=eq.{urllib.parse.quote(i)}&limit=1"):
+            home = f"https://www.{inst[i][5]}/"
+            rest("POST", "fetch_queue", [
+                {"url": home, "purpose": "discover", "inst_id": i, "instructions": "depth=1", "priority": 20},
+                {"url": home, "purpose": "discover", "inst_id": i, "instructions": "mode=offices depth=1", "priority": 15}])
+            print(f"Queued requested college {inst[i][1]}")
+
+    # 3) colleges opened in the last 30 days
     since = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
     opened = {}
     for r in rest("GET", f"college_daily?select=inst_id,opened,rate_taps&day=gte.{since}") or []:
