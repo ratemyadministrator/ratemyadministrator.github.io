@@ -119,5 +119,41 @@ def main():
     print(f"{len(opened)} opened colleges; {len(filled & set(ids))} already filled; {min(len(todo), MAX_NEW_PER_RUN)} newly queued.")
 
 
+def national_trickle(inst):
+    """National launch: keep feeding unfilled public colleges (state universities first, then community
+    colleges) into the leadership search, a batch at a time, whenever the low-priority backlog runs low."""
+    batch = int(os.environ.get("NATIONAL_BATCH") or 40)
+    backlog = rest("GET", "fetch_queue?select=id&fetched_at=is.null&priority=lte.1&limit=151") or []
+    if len(backlog) > 150:
+        print(f"National fill: backlog {len(backlog)}+, not adding more this run.")
+        return
+    filled, offset = set(), 0
+    while True:
+        page = rest("GET", f"admins?select=inst_id&status=eq.active&order=inst_id&offset={offset}&limit=1000") or []
+        filled.update(a["inst_id"] for a in page)
+        if len(page) < 1000:
+            break
+        offset += 1000
+    queued, offset = set(), 0
+    while True:
+        page = rest("GET", f"fetch_queue?select=inst_id&purpose=eq.discover&order=id&offset={offset}&limit=1000") or []
+        queued.update(f["inst_id"] for f in page)
+        if len(page) < 1000:
+            break
+        offset += 1000
+    order = {"state": 0, "community": 1}
+    todo = sorted((x for x in inst.values() if x[6] in order and x[5] and x[0] not in filled and x[0] not in queued),
+                  key=lambda x: (order[x[6]], x[3], x[1]))
+    rows = [{"url": f"https://www.{x[5]}/", "purpose": "discover", "inst_id": x[0], "instructions": "depth=1", "priority": 1}
+            for x in todo[:batch]]
+    if rows:
+        rest("POST", "fetch_queue", rows)
+    print(f"National fill: {len(todo)} public colleges still to do; queued {len(rows)} this run.")
+
+
 if __name__ == "__main__":
     main()
+    try:
+        national_trickle({x[0]: x for x in json.load(open("data/directory.json"))["inst"]})
+    except Exception as e:
+        print("::warning::national fill step failed:", e)
