@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:02",
+  "updated": "2026-12-12T04:15",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3fbfrbpf32d": {
       "type": "post",
@@ -337,41 +337,17 @@
       "reply": 0,
       "quote": 0
     },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3dkzylmt22x": {
-      "type": "reply",
-      "to_uri": "at://did:plc:7ksbxruddrzxyof3h4hv34hz/app.bsky.feed.post/3n3cmp3c56s23",
-      "text": "Worth passing to adjuncts: for PSLF, non-tenure-track college faculty get at least 3.35 hours of work credit per credit or contact hour taught, which counts toward full time. Rule: https://www.law.cor",
-      "at": "2026-11-28T01:39:37.640487Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3dkzylmt22x",
-      "like": 0,
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4gc4rwutu2w": {
+      "type": "post",
+      "id": "classified-staff-video-1211",
+      "kind": "site",
+      "text": "Classified professionals work under college administrators every day, in facilities, IT, financial aid, HR, business services and more.\n\nYou can rate the directors, managers, deans and VPs you report ",
+      "at": "2026-12-11T21:03:18.081276Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4gc4rwutu2w",
+      "like": 1,
       "repost": 0,
       "reply": 0,
-      "quote": 0,
-      "replied_to": "rweingarten.bsky.social"
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3dkzytwnn2o": {
-      "type": "reply",
-      "to_uri": "at://did:plc:jcats4toei4ybf5ibk3njty3/app.bsky.feed.post/3n3472used22b",
-      "text": "A shared vision holds up best when the people doing the work help write it, adjuncts and classified staff included, and not just by commenting after the draft is finished.",
-      "at": "2026-11-28T01:39:37.967011Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3dkzytwnn2o",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0,
-      "replied_to": "aaup.org"
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3dkzz3qk42q": {
-      "type": "reply",
-      "to_uri": "at://did:plc:oxahz6hhtvdg7wbpsy6iausu/app.bsky.feed.post/3n35n3z7wfe2z",
-      "text": "Belongs in every contract: notice before new AI tools arrive, a person accountable for any evaluation, and job protections. Much easier to get in writing before a pilot starts than after.",
-      "at": "2026-11-28T01:39:38.229052Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3dkzz3qk42q",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0,
-      "replied_to": "cfaunited.bsky.social"
+      "quote": 0
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3foda7pue2j": {
       "type": "reply",
