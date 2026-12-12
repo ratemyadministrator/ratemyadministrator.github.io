@@ -24,10 +24,10 @@
   "ceo_source": "https://transparentcalifornia.com/salaries/antelope-valley-college/",
   "adjunct_rate_min": 1479.68,
   "adjunct_rate_max": 1807.1,
-  "adjunct_rate_unit": "per LHE (per lecture hour equivalent per class), not hourly",
-  "adjunct_schedule_year": "2024-25 (effective 07/01/2024)",
-  "adjunct_source": "https://avc.edu/sites/default/files/administration/hr/salary_tables/Salary%20Tables%2024-25/Faculty%20FE_OE%20Salary%20Table%202024-2025.pdf",
-  "notes": "Classroom Adjunct/Overload Lecture/Lab table (FE/OE - LHE). Pay = LHE per class x schedule amount. Step 1 <Master's = 1,479.68; Step 4 Earned Doctorate = 1,807.10. The page also prints smaller unlabeled figures 87.04-106.30 (appear to be per-hour equivalents, not labeled). No 2025-26 table found."
+  "adjunct_rate_unit": "per LHE (FE/OE - LHE table)",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://www.avc.edu/sites/default/files/administration/hr/salary_tables/Salary%20Tables%2024-25/Faculty%20FE_OE%20Salary%20Table%202024-2025.pdf",
+  "notes": "Classroom Adjunct/Overload Lecture/Lab table (FE/OE - LHE). Pay = LHE per class x schedule amount. Step 1 <Master's = 1,479.68; Step 4 Earned Doctorate = 1,807.10. The page also prints smaller unlabeled figures 87.04-106.30 (appear to be per-hour equivalents, not labeled). No 2025-26 table found. | FIX: Classroom Adjunct/Overload Lecture/Lab Salary Table (FE/OE - LHE), 2024-2025, eff. 07/01/2024 (+4.0%). Min = Step 1 Column I (< Master's); max = Step 4 Doctorate. Footnote A: compensation = LHEs per class x schedule amount, so pay per course = (course LHE) x rate. The table does not state that a 3-unit lecture = 3 LHE (that is the usual convention: 1 weekly lecture hour = 1 LHE). The AVC salary page lists no 2025-26 or 2026-27 adjunct table."
  },
  {
   "district": "Barstow Community College District",
@@ -69,10 +69,10 @@
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/cabrillo-college",
   "adjunct_rate_min": 1665,
   "adjunct_rate_max": 2556,
-  "adjunct_rate_unit": "per teaching unit per semester, not hourly",
-  "adjunct_schedule_year": "current as of Spring 2026 posting (schedule year not stated)",
-  "adjunct_source": "https://www.edjoin.org/Home/JobPosting/2154271",
-  "notes": "From a Cabrillo district job posting (Associate Instructor pool, Spring 2026), not the schedule PDF itself: 'Starting Salary: $1,665 - $2,556 per teaching unit, per semester'; plus $111/unit annual doctoral stipend. The posting links the schedule on Google Drive, which was not checked. No hourly rate found."
+  "adjunct_rate_unit": "per teaching unit, per semester",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://www.edjoin.org/Home/JobPosting/2252038",
+  "notes": "From a Cabrillo district job posting (Associate Instructor pool, Spring 2026), not the schedule PDF itself: 'Starting Salary: $1,665 - $2,556 per teaching unit, per semester'; plus $111/unit annual doctoral stipend. The posting links the schedule on Google Drive, which was not checked. No hourly rate found. | FIX: From Cabrillo associate-instructor job postings for Spring 2026 (EdJoin 2252038; same range on career.com): '$1,665 - $2,556 per teaching unit, per semester'. Plus a $111/unit annual doctoral stipend for eligible faculty. A 3-unit lecture = 3 teaching units x rate per semester. These are starting-salary figures from postings; the linked schedule (Google Drive) could not be fetched, so the top of the full schedule may be higher."
  },
  {
   "district": "Cerritos Community College District",
@@ -127,12 +127,12 @@
   "ceo_total_pay_benefits": 527670.0,
   "ceo_total_pay": 393607.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/citrus-college/",
-  "adjunct_rate_min": 1412,
-  "adjunct_rate_max": 1765,
-  "adjunct_rate_unit": "per LHE, not hourly",
-  "adjunct_schedule_year": "2023-24 (effective July 1, 2023) - OUTDATED",
-  "adjunct_source": "https://www.citruscollege.edu/hr/Documents/salary/adjunct/AdjFac072023.pdf",
-  "notes": "Class I Steps 1-4 = $1,412/LHE; Class IV Step 6 = $1,765/LHE. A newer adjunct schedule effective 07/01/2025 is listed at https://citruscollege.edu/hr/salaryschedules.html (files.citruscollege.edu/hr/salary/adjunct/adjunct-07012025-ada.pdf) but could not be fetched; replace these figures if it can be opened."
+  "adjunct_rate_min": 1513,
+  "adjunct_rate_max": 1890,
+  "adjunct_rate_unit": "per LHE (Lecture Hour Equivalent), semester-length course",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://files.citruscollege.edu/hr/agreements/adjunct/aff2326-ada.pdf",
+  "notes": "Class I Steps 1-4 = $1,412/LHE; Class IV Step 6 = $1,765/LHE. A newer adjunct schedule effective 07/01/2025 is listed at https://citruscollege.edu/hr/salaryschedules.html (files.citruscollege.edu/hr/salary/adjunct/adjunct-07012025-ada.pdf) but could not be fetched; replace these figures if it can be opened. | FIX: Adjunct agreement 2023-26, Appendix G, 'Effective July 1, 2025'. Min = Class I Steps 1-4; max = Class IV Step 6. 'These rates of pay apply to semester length courses that are designated as lecture or lab sections.' Art. 10.10: 'The hourly amount shall be determined by dividing the per LHE amount by 17.5'. So 1 LHE = 17.5 hours, and a 3-LHE lecture course = 3 x rate (52.5 hours). The standalone 07/01/2025 adjunct schedule PDF (files.citruscollege.edu/hr/salary/adjunct/adjunct-07012025-ada.pdf) could not be fetched."
  },
  {
   "district": "Coast Community College District",
@@ -202,12 +202,12 @@
   "ceo_total_pay_benefits": 473692.0,
   "ceo_total_pay": 383859.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/college-desert/laura-lee-hope",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "TC employer listed as 'College of the Desert'; 2024 is latest year on TC (stored copy retrieved 2026-10-20). CEO was interim in 2024. Adjunct rates not confirmed: CODAA CBA 2024-2027 (https://www.collegeofthedesert.edu/_web-items/documents/pdf-files/human-resources/contracts/2024-2027-codaa-cba-clean-october-2025.pdf) has Appendix A 'Adjunct Faculty Salary Schedule 2024/2025' but the table is an image/not extractable."
+  "adjunct_rate_min": 75.41,
+  "adjunct_rate_max": 97.4,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf",
+  "notes": "TC employer listed as 'College of the Desert'; 2024 is latest year on TC (stored copy retrieved 2026-10-20). CEO was interim in 2024. Adjunct rates not confirmed: CODAA CBA 2024-2027 (https://www.collegeofthedesert.edu/_web-items/documents/pdf-files/human-resources/contracts/2024-2027-codaa-cba-clean-october-2025.pdf) has Appendix A 'Adjunct Faculty Salary Schedule 2024/2025' but the table is an image/not extractable. | FIX: District Appendix A (CODAA CBA, https://www.collegeofthedesert.edu/_web-items/documents/pdf-files/human-resources/contracts/2024-2027-codaa-cba-clean-october-2025.pdf) table did not extract. Figures are from the CFT 2024-25 comparison: MA Step 1 = 75.41; highest = 97.40 (PhD, Col 3, Step 5, 72+ SIU). Office hours are not in the rate and are paid separately. The CODAA Art. 7 TA adds paid prep hours of 0.5/0.75/1.0 hr per week per SIU (Fall 2024/2025/2026). No hours-per-3-unit figure is printed."
  },
  {
   "district": "El Camino Community College District",
@@ -232,12 +232,12 @@
   "ceo_total_pay_benefits": 376479.3,
   "ceo_total_pay": 271965.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/feather-river-college/kevin-trutna",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "TC employer 'Feather River College'; figures read from TC aggregate page (stored copy retrieved 2026-11-24). Adjunct: FRC HR contracts page (https://www.frc.edu/humanresources/contracts) links a 2026-27 Associate Faculty schedule ('2627 AF.pdf') but the PDF could not be fetched, so rates unconfirmed."
+  "adjunct_rate_min": 59.52,
+  "adjunct_rate_max": 97.05,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf",
+  "notes": "TC employer 'Feather River College'; figures read from TC aggregate page (stored copy retrieved 2026-11-24). Adjunct: FRC HR contracts page (https://www.frc.edu/humanresources/contracts) links a 2026-27 Associate Faculty schedule ('2627 AF.pdf') but the PDF could not be fetched, so rates unconfirmed. | FIX: The district's 2026-27 Associate Faculty schedule (https://www.frc.edu/humanresources/files/documents/2627%20AF.pdf, linked from frc.edu/humanresources/contracts) could not be fetched. CFT 2024-25: MA Step 1 = 59.52; highest without PhD = 97.05. PhD gets a stipend of $900 x units/30. A Monster job posting (year not stated) lists $60.08-$92.26 per hour."
  },
  {
   "district": "Foothill-De Anza Community College District",
@@ -249,10 +249,10 @@
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/foothill-deanza-district/lee-lambert/",
   "adjunct_rate_min": 59362,
   "adjunct_rate_max": 98571,
-  "adjunct_rate_unit": "annual salary placement (not hourly): assignment pay = course load factor x placement",
+  "adjunct_rate_unit": "salary placement (annual-equivalent; unit not printed) x course load factor",
   "adjunct_schedule_year": "2025-26",
   "adjunct_source": "https://hr.fhda.edu/2025-26_fa_salaryschedule.pdf",
-  "notes": "Adjunct figures are NOT hourly: Appendix C (2025-26 Restructure) part-time faculty salary placements, Step A Col I = 59,362 to Step J Col V = 98,571; 'Compensation for each assignment is equal to the course load factor multiplied by the salary placement.' Not directly comparable to hourly rates."
+  "notes": "Adjunct figures are NOT hourly: Appendix C (2025-26 Restructure) part-time faculty salary placements, Step A Col I = 59,362 to Step J Col V = 98,571; 'Compensation for each assignment is equal to the course load factor multiplied by the salary placement.' Not directly comparable to hourly rates. | FIX: Appendix C Part-Time Faculty Salary Schedule, '2025-26 Restructure'. Min = Step A Column I; max = Step J Column V. 'Compensation for each assignment is equal to the course load factor multiplied by the salary placement' (includes office hours). Lecture load factor (FA MOU Lecture and Lab load, eff. Fall 2015): Category A lecture = 1/45 (~0.022) per weekly lecture hour; Category B = 1/40 (0.025). So a quarter course with 3 weekly lecture hours (Cat A) = 3/45 load x placement. FA 'ABCs of PT' example: 0.125 x 66,731.43 = 8,341.42 for a 5-unit course. CAUTION: hr.fhda.edu/faculty-association-agreement/_faculty_agreement_2026/Appendix_C.pdf, also labeled 2025-26, prints 65,107-108,111."
  },
  {
   "district": "Gavilan Joint Community College District",
@@ -277,12 +277,12 @@
   "ceo_total_pay_benefits": 417141.0,
   "ceo_total_pay": 327564.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/glendale-community-college/ryan-michael-cornner",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "TC stored copy retrieved 2026-12-03. Adjunct teaching rate not found: GCC 'academic hourly' PDFs (https://glendale.edu/about-gcc/human-resources/_documents/01_faculty/salary/academic-hourly-2025-2026.pdf) contain FT overload and an adjunct NON-teaching hourly schedule (Appendix B1, 59.13-73.04, 2025-26), not the adjunct lecture rate."
+  "adjunct_rate_min": 95.91,
+  "adjunct_rate_max": 118.12,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25 (eff 7/1/2024)",
+  "adjunct_source": "https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf",
+  "notes": "TC stored copy retrieved 2026-12-03. Adjunct teaching rate not found: GCC 'academic hourly' PDFs (https://glendale.edu/about-gcc/human-resources/_documents/01_faculty/salary/academic-hourly-2025-2026.pdf) contain FT overload and an adjunct NON-teaching hourly schedule (Appendix B1, 59.13-73.04, 2025-26), not the adjunct lecture rate. | FIX: The CFT rates include office hours (ex-office-hours: 71.93-88.59). 118.12 is MA+14, Class 4, Step 6, 21+ semesters. The district's academic-hourly-2025-2026.pdf holds only FT overload (68.14-91.41) and adjunct non-teaching schedules, not the adjunct teaching table. A 2024 Guild TA sets intersession credit pay = units x 18 x rate."
  },
  {
   "district": "Grossmont-Cuyamaca Community College District",
@@ -292,12 +292,12 @@
   "ceo_total_pay_benefits": 523249.0,
   "ceo_total_pay": 429840.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/grossmont-cuyamaca-ccd/lynn-neault",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "CEO figures read from TC aggregate page https://transparentcalifornia.com/salaries/grossmont-cuyamaca-ccd/ (2025 rows). Adjunct schedule not found on district site. A Fall 2026 job posting (https://www.academicjobs.com/university-jobs/part-time-instructor-pool-geography/685659) cites the 'Adjunct, Overload and Substitute Salary Schedule' starting range $70.84-$86.11/hr (Class II step 1 to Class VI step 1) - starting range only, not full schedule min/max, so left null."
+  "adjunct_rate_min": 74.38,
+  "adjunct_rate_max": 123.34,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2023-24 (eff 7/1/2023, still listed as current on GCCCD salary page)",
+  "adjunct_source": "https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf",
+  "notes": "CEO figures read from TC aggregate page https://transparentcalifornia.com/salaries/grossmont-cuyamaca-ccd/ (2025 rows). Adjunct schedule not found on district site. A Fall 2026 job posting (https://www.academicjobs.com/university-jobs/part-time-instructor-pool-geography/685659) cites the 'Adjunct, Overload and Substitute Salary Schedule' starting range $70.84-$86.11/hr (Class II step 1 to Class VI step 1) - starting range only, not full schedule min/max, so left null. | FIX: The district PDF (https://www.gcccd.edu/_resources/docs/human-resources/salary-schedules/aft-adjunct-overload-classroom-nonclassroom-07-01-2023-increase.pdf) is blocked by robots.txt. CFT: MA Step 1 = 74.38; highest = 123.34 (PhD or MA+60, Col 6, Step 15). An Aug 2026 salary sideletter exists but could not be read."
  },
  {
   "district": "Hartnell Community College District",
@@ -322,12 +322,12 @@
   "ceo_total_pay_benefits": 375791.83,
   "ceo_total_pay": 293551.27,
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/imperial-valley-college/lennor-m-johnson",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "TC employer 'Imperial Valley College'; read from aggregate page https://transparentcalifornia.com/salaries/imperial-valley-college/ (stored copy retrieved 2026-11-16). Adjunct schedule not found/fetchable on imperial.edu."
+  "adjunct_rate_min": 75.0,
+  "adjunct_rate_max": 75.0,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25 (CFT); same single rate in current 2026 job posting",
+  "adjunct_source": "https://www.edjoin.org/Home/JobPosting/2269435",
+  "notes": "TC employer 'Imperial Valley College'; read from aggregate page https://transparentcalifornia.com/salaries/imperial-valley-college/ (stored copy retrieved 2026-11-16). Adjunct schedule not found/fetchable on imperial.edu. | FIX: Single rate: 'Single Rate 75.00 Per Hour' (EdJoin posting). CFT 2024-25 confirms one rate for all, plus an extra 2.5% payment. The district's hr-26-27-faculty-salary-schedules.pdf has only full-time schedules."
  },
  {
   "district": "Kern Community College District",
@@ -339,10 +339,11 @@
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/kern-community-college-district/steven-e-bloomberg",
   "adjunct_rate_min": 67,
   "adjunct_rate_max": 67,
-  "adjunct_rate_unit": "per lecture hour equivalent (LHE); flat rate, no steps",
+  "adjunct_rate_unit": "per LHE (adjunct rate, Appendix D)",
   "adjunct_schedule_year": "2025-26",
   "adjunct_source": "https://www.kccd.edu/human-resources/_documents/contracts/faculty/FINAL%20KCCD%20CCA%20Contract%20%202023-2026%20CBA%20-%20revised%2012.13.23.pdf",
-  "notes": "CEO figures from TC 2025 district page (stored copy retrieved 2026-09-24); note BC president Jerry Fliger's 2025 total ($466,327.44) exceeded the chancellor's. Adjunct: KCCD-CCA 2023-2026 CBA Art. 11 Sec. H says adjuncts paid on LHE basis per Appendix D: $65 (2023-24), $66 (2024-25), $67 (2025-26) per LHE; no step schedule. 2026-27 adjunct rate not found."
+  "notes": "CEO figures from TC 2025 district page (stored copy retrieved 2026-09-24); note BC president Jerry Fliger's 2025 total ($466,327.44) exceeded the chancellor's. Adjunct: KCCD-CCA 2023-2026 CBA Art. 11 Sec. H says adjuncts paid on LHE basis per Appendix D: $65 (2023-24), $66 (2024-25), $67 (2025-26) per LHE; no step schedule. 2026-27 adjunct rate not found. | FIX: KCCD-CCA 2023-26 CBA, Appendix D: adjunct rate per LHE = $65 (2023-24), $66 (2024-25), $67 (2025-26). The table lists course pay by semester LHE; 3 LHE (a 3-unit lecture) = $3,517.50 in 2025-26 ($3,465.00 in 2024-25). $3,517.50 / $67 / 3 = 17.5 hours per LHE (arithmetic, not printed). The single flat rate has no steps. Counselors/librarians: $60/hr.",
+  "per_course_amount": 3517.5
  },
  {
   "district": "Lake Tahoe Community College District",
@@ -427,12 +428,12 @@
   "ceo_total_pay_benefits": 364958,
   "ceo_total_pay": 299678,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/college-marin/jon-d-eldridge",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": "https://hr.marin.edu/sites/default/files/UPM_MCCD_CBA_20241220.pdf",
-  "notes": "Agency is 'College Of Marin' on TC; 2024 is latest year. Prior S/P David W Coon also appears in 2024 with partial-year pay ($53,247 / $65,553). Adjunct: UPM CBA (Dec 2024) says part-time credit faculty are paid pro-rata on the credit salary schedule; no hourly lecture rate found. The only hourly lecture figure seen was $53.84/hr for noncredit/community ed (2022-23 schedule, hr.marin.edu UPM_AFT_SalarySchedule7.19.22.pdf), not used."
+  "adjunct_rate_min": 164.05,
+  "adjunct_rate_max": 266.93,
+  "adjunct_rate_unit": "per hour (CFT hourly equivalent, includes office hours)",
+  "adjunct_schedule_year": "2024-25 (eff 11/1/2024)",
+  "adjunct_source": "https://hr.marin.edu/sites/default/files/UPM_Salary_Schedule_Effective_11_1_24.pdf",
+  "notes": "Agency is 'College Of Marin' on TC; 2024 is latest year. Prior S/P David W Coon also appears in 2024 with partial-year pay ($53,247 / $65,553). Adjunct: UPM CBA (Dec 2024) says part-time credit faculty are paid pro-rata on the credit salary schedule; no hourly lecture rate found. The only hourly lecture figure seen was $53.84/hr for noncredit/community ed (2022-23 schedule, hr.marin.edu UPM_AFT_SalarySchedule7.19.22.pdf), not used. | FIX: The district prints no hourly lecture rate. Part-time credit pay = annual salary x units / 30 x 95% per semester, with annual cells running 80,887 (Step 1, Col 1) to 173,016 (Step 30, Col 5). The hourly figures are CFT 2024-25 equivalents: MA Step 1 = 164.05, PhD max = 266.93, and 134.22-214.24 without office hours. Not-for-credit/community ed is $53.84/hr."
  },
  {
   "district": "Mendocino-Lake Community College District",
@@ -442,12 +443,12 @@
   "ceo_total_pay_benefits": 371977.2,
   "ceo_total_pay": 281559.48,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/mendocino-college/timothy-j-karas",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": "https://www.mendocino.edu/about/administration/administrative-departments/human-resources",
-  "notes": "Figures from TC 2024 agency list page (https://transparentcalifornia.com/salaries/2024/mendocino-college). HR page links a 'Part Time Faculty Salary Schedule (Effective Fall 2026)' hosted on SharePoint, which could not be fetched; rates not confirmed."
+  "adjunct_rate_min": 71.53,
+  "adjunct_rate_max": 104.68,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf",
+  "notes": "Figures from TC 2024 agency list page (https://transparentcalifornia.com/salaries/2024/mendocino-college). HR page links a 'Part Time Faculty Salary Schedule (Effective Fall 2026)' hosted on SharePoint, which could not be fetched; rates not confirmed. | FIX: The Fall 2026 PT faculty schedule is a SharePoint link on mendocino.edu/employment that could not be fetched. CFT: MA Step 1 = 71.53; PhD max = 104.68 (Col 6, Step 5). A recruiter.com posting (year not stated) lists $66.79-$103.68 hourly."
  },
  {
   "district": "Merced Community College District",
@@ -487,12 +488,12 @@
   "ceo_total_pay_benefits": 396990.66,
   "ceo_total_pay": 305420.46,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/monterey-peninsula-college/marshall-t-fulbright",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Figures from TC 2024 agency list page. Adjunct schedule not located within search budget."
+  "adjunct_rate_min": 72.6,
+  "adjunct_rate_max": 98.84,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "current (2026 job posting)",
+  "adjunct_source": "https://www.edjoin.org/Home/JobPosting/2272471",
+  "notes": "Figures from TC 2024 agency list page. Adjunct schedule not located within search budget. | FIX: These are job posting pay range values ('Pay Range 72.60 - 98.84 Per Hour'), not the full schedule. The district's 2024-25 Faculty Schedule B (https://mpc.edu/home/showpublisheddocument/44031/638586318410170000) Step 1 runs 56.73 (Col I) to 81.95 (Col VI); its top cell could not be mapped reliably. CFT 2024-25: MA Step 1 = 67.12, PhD max = 113.47. 170 hours is cited only for athletics courses."
  },
  {
   "district": "Mt. San Antonio Community College District",
@@ -517,12 +518,12 @@
   "ceo_total_pay_benefits": 504507,
   "ceo_total_pay": 408491,
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/mt-san-jacinto-college/roger-w-schultz",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": "https://msjc.edu/humanresources/documents/salary_schedules/Associate-Faculty-Salary-Schedule-7-1-26.pdf",
-  "notes": "CEO figures from TC all-years agency page showing 2025 list (https://transparentcalifornia.com/salaries/mt-san-jacinto-college/). Adjunct: Associate Faculty Hourly schedule PDF text is garbled; 'Lecture Hourly Rates' table had no readable values. An unlabeled 7/1/2024 row runs 65.529-79.701; not recorded because it was not clearly the lecture rate."
+  "adjunct_rate_min": 75.55,
+  "adjunct_rate_max": 82.921,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2026-27 (2% eff 7/1/2026)",
+  "adjunct_source": "https://msjc.edu/humanresources/documents/salary_schedules/Associate-Faculty-Salary-Schedule-7-1-24.pdf",
+  "notes": "CEO figures from TC all-years agency page showing 2025 list (https://transparentcalifornia.com/salaries/mt-san-jacinto-college/). Adjunct: Associate Faculty Hourly schedule PDF text is garbled; 'Lecture Hourly Rates' table had no readable values. An unlabeled 7/1/2024 row runs 65.529-79.701; not recorded because it was not clearly the lecture rate. | FIX: Appendix A (board approved 8/8/2024) prints rows for 7/1/2024, 7/1/2025 and 7/1/2026. Lecture rates (1-6, 7-12, 13+ semesters) were mapped to the 3rd-5th values of each row. This matches CFT's 2024-25 lecture figures of 72.62/79.70 against the 2024 row (72.617/79.701). 2025-26 = 74.069-81.295. Mapping inferred because the extracted text did not tie rows to categories. The PDF titled 7-1-26 shows a 'Lab Lecture' table of 80.000-120.000 that is unexplained."
  },
  {
   "district": "Napa Valley Community College District",
@@ -562,12 +563,12 @@
   "ceo_total_pay_benefits": 492260.76,
   "ceo_total_pay": 399600.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/ohlone-college/charles-sasaki",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Figures from TC 2025 agency list page. Adjunct schedule not located within search budget."
+  "adjunct_rate_min": 97.33,
+  "adjunct_rate_max": 152.07,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25 (eff 7/1/2024)",
+  "adjunct_source": "https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf",
+  "notes": "Figures from TC 2025 agency list page. Adjunct schedule not located within search budget. | FIX: No Ohlone district salary page or PDF was found by search, and the EdJoin postings failed to load. CFT: MA Step 1 = 97.33; PhD max = 152.07 (Col 3, Step 12). Office hours are paid separately at $42."
  },
  {
   "district": "Palo Verde Community College District",
@@ -577,12 +578,12 @@
   "ceo_total_pay_benefits": 214544,
   "ceo_total_pay": 214544,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/palo-verde-college/robert-bryson-miller",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Interim CEO in 2024 (no benefits listed; total pay = total pay & benefits). Top 2024 row is Donald Gene Wallace, 'Separation Agreement', $326,511 / $350,780 (likely former S/P; not confirmed). Adjunct schedule not located within search budget."
+  "adjunct_rate_min": 74.96,
+  "adjunct_rate_max": 99.45,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://www.paloverde.edu/hr/docs/schedules/111-112%20CREDIT.NON%20CREDIT%20ADJUNCT%202024-2025.pdf",
+  "notes": "Interim CEO in 2024 (no benefits listed; total pay = total pay & benefits). Top 2024 row is Donald Gene Wallace, 'Separation Agreement', $326,511 / $350,780 (likely former S/P; not confirmed). Adjunct schedule not located within search budget. | FIX: Schedule 112 'ADJUNCT HOURLY/CREDIT', effective 07/01/2024. Min = AA+6e col, 1st-4th semester; max = Doctorate col, 9th+ step. No 2025-26 schedule found."
  },
  {
   "district": "Palomar Community College District",
@@ -622,12 +623,12 @@
   "ceo_total_pay_benefits": 430564.72,
   "ceo_total_pay": 421103.09,
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/peralta-community-college-district/tammeil-y-gilkerson",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": "https://www.peralta.edu/hr/titles-and-pay",
-  "notes": "HR page links 'PFT Part-time Faculty Salary Schedule - Effective 7-1-2024' PDF, but it could not be fetched. Placement doc says lab rates are 80% of lecture."
+  "adjunct_rate_min": 75.32,
+  "adjunct_rate_max": 139.2,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://www.careerbuilder.com/job-details/temporary-part-time-instructor-general-berkeley-ca--f4345a08-699a-4377-a21b-56b9680a88bd",
+  "notes": "HR page links 'PFT Part-time Faculty Salary Schedule - Effective 7-1-2024' PDF, but it could not be fetched. Placement doc says lab rates are 80% of lecture. | FIX: From a district job posting (open 02/12/2026): '$75.32 to $139.20 per hour' per PFT agreement; year inferred from posting date. District's posted PT schedule link (peralta.edu titles-and-pay) is 'Effective 7-1-2024' and could not be opened. CFT 2024-25 survey lists Peralta MA Step 1 75.32, highest 207.02. Lab = 80% of lecture rate (Salary-Placement-PT-MA.pdf)."
  },
  {
   "district": "Rancho Santiago Community College District",
@@ -637,12 +638,12 @@
   "ceo_total_pay_benefits": 558184.28,
   "ceo_total_pay": 447806.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/2025/rancho-santiago-community-college-district/marvin-martinez",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Figures from TC 2025 agency list page. 2025-26 FARSCCD PT Hourly Salary Schedule D PDF found in search, but URL returned 404."
+  "adjunct_rate_min": 85.66,
+  "adjunct_rate_max": 109.31,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://rsccd.edu/uploads/divisions/hr/operations/documents/salary-schedules/2025-2026-farsccd/2025-2026_FARSCCD_PTHourly_SalarySchedule_D.pdf",
+  "notes": "Figures from TC 2025 agency list page. 2025-26 FARSCCD PT Hourly Salary Schedule D PDF found in search, but URL returned 404. | FIX: FARSCCD Part-time Salary Schedule D 2025/2026, board approved 07/14/2025. Header: 'TEACHING (Lecture Hour Equivalent [LHE] = 18 times the hourly rate)'. Text extraction did not label rows; teaching rows identified by ratios (lab = 0.90, non-teaching = 0.5 of lecture) - verify layout."
  },
  {
   "district": "Redwoods Community College District",
@@ -652,12 +653,12 @@
   "ceo_total_pay_benefits": 414045,
   "ceo_total_pay": 333777,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/college-redwoods/keith-flamer",
-  "adjunct_rate_min": 1226,
-  "adjunct_rate_max": 2388,
-  "adjunct_rate_unit": "per TLU (teaching load unit), not hourly",
+  "adjunct_rate_min": 1217,
+  "adjunct_rate_max": 2371,
+  "adjunct_rate_unit": "TLU rate (unit not labeled on the page)",
   "adjunct_schedule_year": "2026-27",
-  "adjunct_source": "https://www.redwoods.edu/about/hr/documents/salary-schedules/2026/26-27%20ASSOCIATE%20FACULTY%205.59%20COLA%20%2079_%20Parity%20Salary%20Schedule.pdf",
-  "notes": "Figures from TC 2024 agency list page. Adjunct: Associate Faculty TLU Salary Schedule 2026-27 (board approved 8/22/2026): Step 1 Class 0 $1,226 to Step 13 Class IV $2,388 per TLU; no hourly rate. Doc says associate faculty advance to max Step 11, so practical max may be lower than $2,388."
+  "adjunct_source": "https://www.redwoods.edu/about/hr/documents/salary-schedules/26-27/26-27%20ASSOCIATE%20FACULTY%202_%202.87_%20COLA%20-%2079_%20Parity.pdf",
+  "notes": "Figures from TC 2024 agency list page. Adjunct: Associate Faculty TLU Salary Schedule 2026-27 (board approved 8/22/2026): Step 1 Class 0 $1,226 to Step 13 Class IV $2,388 per TLU; no hourly rate. Doc says associate faculty advance to max Step 11, so practical max may be lower than $2,388. | FIX: 'TLU Salary Schedule CRFO - Part-time (Adjunct) Faculty', Effective 2026-27 (2% + 2.87% COLA, 79% parity). Min = Step 1 Class 0; max = Step 13 Class IV. Note printed: 'Annual Lecture Rate: TLU Rate*525'. The page does not define a TLU per course; usually 1 lecture unit = 1 TLU, so a 3-unit lecture = 3 x TLU rate per semester, but that is not stated. Step +1 per 30 TLU, to max Step 11; initial placement limited to Step 2. No 2025-26 associate schedule was found; a 5.59% COLA 2026-27 version also exists (salary-schedules/2026/)."
  },
  {
   "district": "Rio Hondo Community College District",
@@ -667,12 +668,12 @@
   "ceo_total_pay_benefits": 504256.37,
   "ceo_total_pay": 380752.02,
   "ceo_source": "https://transparentcalifornia.com/salaries/2024/rio-hondo-college/marilyn-martinez-flores",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": "https://www.riohondo.edu/wp-content/uploads/2025/07/RHCFA-CBA-2025-2028.pdf",
-  "notes": "Figures from TC 2024 agency list page. RHCFA CBA 2025-2028 says part-time hourly rate = annual 10-month salary / hours per year x PTF (0.60); Appendix A tables had no extractable text."
+  "adjunct_rate_min": 88.14,
+  "adjunct_rate_max": 174.52,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf",
+  "notes": "Figures from TC 2024 agency list page. RHCFA CBA 2025-2028 says part-time hourly rate = annual 10-month salary / hours per year x PTF (0.60); Appendix A tables had no extractable text. | FIX: Secondary source (CFT 2024-25 survey): 88.14 = 'MA, Step 1' (not necessarily lowest cell), 174.52 = 'PhD Highest Rate'. District faculty salary PDFs (2025-26, 2026-27) contain only full-time schedules; RHCFA CBA 2025-2028 Appendix A is image-only."
  },
  {
   "district": "Riverside Community College District",
@@ -712,12 +713,12 @@
   "ceo_total_pay_benefits": 510323.02,
   "ceo_total_pay": 368320.16,
   "ceo_source": "https://transparentcalifornia.com/salaries/san-diego-community-college-district",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Adjunct schedule not found on district site within search budget."
+  "adjunct_rate_min": 95.95,
+  "adjunct_rate_max": 108.02,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2026-27",
+  "adjunct_source": "https://www.sdccd.edu/docs/HumanResources/employee%20relations/Salary%20Schedules/Adjunct%20Overload%20Salary%20Schedules%20eff%20July%201%202026.pdf",
+  "notes": "Adjunct schedule not found on district site within search budget. | FIX: 'AFT Guild Classroom Faculty Assignments Salary Schedule Effective July 1, 2026'. Steps A (<450 hrs) $95.95 to F (2,250 hrs) $108.02."
  },
  {
   "district": "San Francisco Community College District",
@@ -727,12 +728,12 @@
   "ceo_total_pay_benefits": null,
   "ceo_total_pay": null,
   "ceo_source": "https://transparentcalifornia.com/salaries/city-college-san-francisco",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
+  "adjunct_rate_min": 2163.36,
+  "adjunct_rate_max": 3653.39,
+  "adjunct_rate_unit": "per workload unit (1.0 load factor)",
   "adjunct_schedule_year": "2025-26",
   "adjunct_source": "https://www.ccsf.edu/sites/default/files/2025/document/faculty-salary-tables-ay25-26.pdf",
-  "notes": "TC agency 'City College of San Francisco', 2025 data: no Chancellor row on page 1 (top 25 by pay); later pages not reachable. CCSF salary tables AY25-26 show only an S51 Instructor, Hourly (Substitute) credit lecture rate of 123.62 (eff 7/1/25), not a stepped part-time range; office hours paid separately (52.98-89.47). Left null."
+  "notes": "TC agency 'City College of San Francisco', 2025 data: no Chancellor row on page 1 (top 25 by pay); later pages not reachable. CCSF salary tables AY25-26 show only an S51 Instructor, Hourly (Substitute) credit lecture rate of 123.62 (eff 7/1/25), not a stepped part-time range; office hours paid separately (52.98-89.47). Left null. | FIX: CCSF pays part-timers by load (pro rata), not an hourly lecture schedule. Exhibit C3-W 'WORKLOAD SALARY TABLE, 86% PRO RATA MIRROR SCALE (1.0 LOAD FACTOR)', methodology 'FT Annual * 0.86 / 30'. Exhibit C3 'ANNUALIZED 86% (100% FTE) PAY-BY-LOAD', effective Fall 2025: 64,900.76 (Step 1 F) to 109,601.84 (Step 14 G). Only hourly lecture figure: substitute rate S51 $123.62/hr. CFT 2024-25 survey lists CCSF hourly equivalents 121.20 (MA Step 1) to 204.67."
  },
  {
   "district": "San Joaquin Delta Community College District",
@@ -757,12 +758,12 @@
   "ceo_total_pay_benefits": 611106.16,
   "ceo_total_pay": 471560.46,
   "ceo_source": "https://transparentcalifornia.com/salaries/san-jose-evergreen-community-college-district",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": "2025-26",
-  "adjunct_source": "https://sjeccd.edu/sites/default/files/documents/2025-2026_Adjunct_Lecture_Salary_Schedule_Appendix_D-1_12-19-2023.pdf",
-  "notes": "Adjunct lecture schedule (Appendix D-1, eff 7/1/2025) gives per-semester amounts (Step 1 low 36,339 to Step 19 high 64,722), not hourly; column meaning unclear, so left null."
+  "adjunct_rate_min": 38658,
+  "adjunct_rate_max": 68853,
+  "adjunct_rate_unit": "per semester (pro-rata schedule)",
+  "adjunct_schedule_year": "2026-27",
+  "adjunct_source": "https://sjeccd.edu/sites/default/files/documents/2026-2029%20Adjunct%20Lecture%20-%20Appendix%20D-1.pdf",
+  "notes": "Adjunct lecture schedule (Appendix D-1, eff 7/1/2025) gives per-semester amounts (Step 1 low 36,339 to Step 19 high 64,722), not hourly; column meaning unclear, so left null. | FIX: '2026-2027 ADJUNCT LECTURE SALARY SCHEDULE (PER SEMESTER)', effective 7/1/2026, '77% Pro-Rata of Full-Time Salary Schedule'; Class II Step 1 to Class VI Step 19. Appears to be full-load semester amount prorated by assignment. 2025-26 version: 36,339-64,722 (76% pro-rata). CFT 2024-25 lists hourly 132.64 (MA Step 1) to 205.93, office hours included."
  },
  {
   "district": "San Luis Obispo County Community College District",
@@ -787,12 +788,12 @@
   "ceo_total_pay_benefits": 487486.0,
   "ceo_total_pay": 419798.08,
   "ceo_source": "https://transparentcalifornia.com/salaries/san-mateo-community-college-district",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": "https://smccd.edu/humanresources/compensation-benefits.php",
-  "notes": "HR page links an 'Instructional LECTURE Adjunct Faculty Salary Schedule' PDF (downloads.smccd.edu/pr/hr/HC...) but the fetch tool refused it; rates not confirmed."
+  "adjunct_rate_min": 103.85,
+  "adjunct_rate_max": 151.07,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://latest.careersingovernment.com/job/1585733/part-time-fire-technology-instructor-pool/",
+  "notes": "HR page links an 'Instructional LECTURE Adjunct Faculty Salary Schedule' PDF (downloads.smccd.edu/pr/hr/HC...) but the fetch tool refused it; rates not confirmed. | FIX: From District job posting (posted Jun 15, 2026): 'Lecture Course (Salary Schedule AJ) - $103.85 up to $151.07'. Year inferred. District HC Instructional LECTURE schedule PDF on downloads.smccd.edu could not be fetched (URL too long). HC schedule pays per semester per FLC per bargaining docs."
  },
  {
   "district": "Santa Barbara Community College District",
@@ -802,12 +803,12 @@
   "ceo_total_pay_benefits": 462655.34,
   "ceo_total_pay": 341478.28,
   "ceo_source": "https://transparentcalifornia.com/salaries/santa-barbara-city-college",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Adjunct schedule not found within search budget."
+  "adjunct_rate_min": 102.9,
+  "adjunct_rate_max": 144.0,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://frc.sbcc.edu/hr/Table%2011_Credit%20PT%202025-2026.pdf",
+  "notes": "Adjunct schedule not found within search budget. | FIX: Table 11 'Credit Instructional Faculty Salary Table (Overload/Summer/Part-Time), 2025-2026', effective July 1, 2025. Max is Step 11 PhD. Lab = 0.8 of lecture (82.33-115.20). Hourly unit confirmed by SBCC job postings ('$102.90 per hour-Lecture')."
  },
  {
   "district": "Santa Clarita Community College District",
@@ -832,12 +833,12 @@
   "ceo_total_pay_benefits": 503352.2,
   "ceo_total_pay": 388373.04,
   "ceo_source": "https://transparentcalifornia.com/salaries/santa-monica-college",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Adjunct schedule not found within search budget."
+  "adjunct_rate_min": 91.44,
+  "adjunct_rate_max": 247.5,
+  "adjunct_rate_unit": "per hour",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://www.academicjobs.com/university-jobs/pt-faculty-biotechnologybiology-adjunct-instructor-continuous-applicant-pool-santa-monica-california/575694",
+  "notes": "Adjunct schedule not found within search budget. | FIX: From SMC posting (published Feb 20, 2026): '$91.44 - $247.50 Hourly'; does not split lecture/lab. Rates include office hours (contract 6.4). Semester pay = 18 weeks x weekly load for hourly faculty (2022-25 contract 6.5.3). 2022 contract Appendix B-1 gives semester comp per LHE 1,690-4,162 (Fall 2022). CFT 2024-25: 106.58 (MA Step 1) to 247.50."
  },
  {
   "district": "Sequoias Community College District",
@@ -847,12 +848,12 @@
   "ceo_total_pay_benefits": 457288.75,
   "ceo_total_pay": 370750.02,
   "ceo_source": "https://transparentcalifornia.com/salaries/college-sequoias",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Adjunct schedule not found within search budget."
+  "adjunct_rate_min": 71.81,
+  "adjunct_rate_max": 95.67,
+  "adjunct_rate_unit": "per hour (\"Hourly Schedule\")",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://cos.edu/en-us/Governance/Academic-Senate/Distance-Ed-Committee/Documents/COSAFA%20TA%20(2024-2027).pdf",
+  "notes": "Adjunct schedule not found within search budget. | FIX: Adjunct Faculty Salary Schedule 2024-2025, eff. Aug 1, 2024 (COSAFA TA 2024-27). Min = Year 1 Column A (< BA); max = Year 20 Column D (doctorate). Two tables are printed (71.81-95.67 and 67.56-90.10); the extraction did not pair table labels (Lecture vs Lab/Activity), so taking the higher table as lecture is an inference. Per the TA, 2025-26 schedule = +1% + funded COLA; no 2025-26 figures were found. Master Agreement: lecture contact hour = 1.00 LHE."
  },
  {
   "district": "Shasta-Tehama-Trinity Joint Community College District",
@@ -862,12 +863,12 @@
   "ceo_total_pay_benefits": 427395.22,
   "ceo_total_pay": 332240.32,
   "ceo_source": "https://transparentcalifornia.com/salaries/2023/shasta-college/",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Shasta College. TC says latest year is 2024 but only the 2023 page was reachable. Adjunct schedule not found within search budget."
+  "adjunct_rate_min": 59.19,
+  "adjunct_rate_max": 84.2,
+  "adjunct_rate_unit": "per clock hour taught each semester (salaried flat rate)",
+  "adjunct_schedule_year": "2025-26",
+  "adjunct_source": "https://www.edjoin.org/Home/JobPosting/2252113",
+  "notes": "Shasta College. TC says latest year is 2024 but only the 2023 page was reachable. Adjunct schedule not found within search budget. | FIX: Range from the district's EdJoin posting for a part-time Agriculture Instructor, which links to the 2025-2026 PT faculty schedule. The posting does not say whether the range is lecture-only. The district's actual lecture schedule (Schedule 3, 2026-27, listed on shastacollege.edu/faculty-staff/human-resources/salary-schedules/) is hosted on S3 and could not be fetched."
  },
  {
   "district": "Sierra Joint Community College District",
@@ -877,12 +878,12 @@
   "ceo_total_pay_benefits": 455555.25,
   "ceo_total_pay": 379373.25,
   "ceo_source": "https://transparentcalifornia.com/salaries/2023/sierra-college",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Sierra College. TC says latest year is 2024 but only the 2023 page was reachable. Adjunct schedule not found within search budget."
+  "adjunct_rate_min": 83.45,
+  "adjunct_rate_max": 139.82,
+  "adjunct_rate_unit": "per hour (lecture)",
+  "adjunct_schedule_year": "2026-27",
+  "adjunct_source": "https://www.sierracollege.edu/wp-content/uploads/2022/07/hr-part-time-overload-hourly-schedule.pdf",
+  "notes": "Sierra College. TC says latest year is 2024 but only the 2023 page was reachable. Adjunct schedule not found within search budget. | FIX: 2026/27 Part-Time/Overload Faculty Hourly Salary Schedule, eff. 7/1/26 (4.31% increase). Min = Class B Step 1 lecture; max = Class E Step 14 lecture. Classes B-E; there is no Class A. The 2025-26 version was not found (the URL path says 2022, but the file is the 2026/27 schedule). No hours-per-unit rule is printed."
  },
  {
   "district": "Siskiyou Joint Community College District",
@@ -910,9 +911,9 @@
   "adjunct_rate_min": null,
   "adjunct_rate_max": null,
   "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Solano 2025 total pay is unusually high ($822,759.50); likely includes one-time payouts, not verified. Adjunct schedule not found within search budget."
+  "adjunct_schedule_year": "2026-27",
+  "adjunct_source": "https://solano.edu/administrative-offices/human-resources/employee-resources/salary-schedules.php",
+  "notes": "Solano 2025 total pay is unusually high ($822,759.50); likely includes one-time payouts, not verified. Adjunct schedule not found within search budget. | FIX: NOT READ. The HR page lists only a '2026 2027 CTA Adjunct Overload Salary Schedule' PDF under Faculty (Adjunct), with no 2025-26 version. The fetch tool refused that PDF link, so no rates were recorded."
  },
  {
   "district": "Sonoma County Junior College District",
@@ -967,12 +968,12 @@
   "ceo_total_pay_benefits": 496084.0,
   "ceo_total_pay": 395936.0,
   "ceo_source": "https://transparentcalifornia.com/salaries/state-center-community-college-district",
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Only a negotiation document ('SCFT salary schedule with proposed COLA') was found; not used. Adjunct schedule not confirmed."
+  "adjunct_rate_min": 68.98,
+  "adjunct_rate_max": 99.09,
+  "adjunct_rate_unit": "per hour (Schedule C - Hourly Amounts, Lecture C1)",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://scccd.edu/_uploaded-files/documents/2024-25-salary-schedule-c-6.07-lecture-and-lab-3.07-non.pdf",
+  "notes": "Only a negotiation document ('SCFT salary schedule with proposed COLA') was found; not used. Adjunct schedule not confirmed. | FIX: Part-time Faculty Salary Schedule C (Hourly Amounts), eff. July 1, 2024 (+6.07% lecture/lab). Min = Class I Step 1C; max = Class VI Step 7C (Class VI = doctorate/MFA). No approved 2025-26 schedule was found: SCFT/district 2025 negotiation proposals exist, and 'scft-salary-schedule-with-proposed-cola-1.pdf' shows a draft 2025-26 (COLA+1%) and different 2024-25 figures (71.26-102.36). No hours-per-unit footnote."
  },
  {
   "district": "Ventura County Community College District",
@@ -1016,8 +1017,8 @@
   "adjunct_rate_max": null,
   "adjunct_rate_unit": null,
   "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Adjunct schedule not found within search budget."
+  "adjunct_source": "https://newbb.westhillscollege.com/district/about/jobs-at-whc/documents/adjunct-salary-schedule.pdf",
+  "notes": "Adjunct schedule not found within search budget. | FIX: NOT READ. The adjunct salary schedule PDF redirects to westhillscollege.com, which the fetch tool refused. A career.com WHCCD adjunct posting (Art, posted 8/2/2026) says 'Salary : $73 - $80' with no unit or year and refers to the Adjunct Salary Schedule. It was not recorded as schedule data. The CTA contract shows only 2022-25 overload rates ($68-$70 per contract hour)."
  },
  {
   "district": "West Kern Community College District",
@@ -1027,12 +1028,12 @@
   "ceo_total_pay_benefits": null,
   "ceo_total_pay": null,
   "ceo_source": null,
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": null,
-  "adjunct_source": null,
-  "notes": "Taft College. Not listed in TC community colleges agency list (as fetched); not found. Adjunct schedule not found."
+  "adjunct_rate_min": 77.02,
+  "adjunct_rate_max": 90.5,
+  "adjunct_rate_unit": "per hour (\"HOURLY RATE (ADJUNCT, SUMMER SESSION AND OVERLOAD)\")",
+  "adjunct_schedule_year": "2024-25",
+  "adjunct_source": "https://www.taftcollege.edu/about/offices-departments/human-resources/_files/docs/2024-25%202.03%20Faculty%20Salary%20Schedule.pdf",
+  "notes": "Taft College. Not listed in TC community colleges agency list (as fetched); not found. Adjunct schedule not found. | FIX: WKCCD Academic Salary Schedule 2024-25 (2.03%), Appendix B-1 p.2. Step 1 to Step 3 (3 steps); footnote '* Includes equity'. A single hourly rate is used, not a separate lecture rate. The HR page lists a '2025-26 (2.39%) Faculty Salary Schedule', but its URL could not be obtained. No per-course conversion is printed."
  },
  {
   "district": "West Valley-Mission Community College District",
@@ -1042,12 +1043,12 @@
   "ceo_total_pay_benefits": null,
   "ceo_total_pay": null,
   "ceo_source": null,
-  "adjunct_rate_min": null,
-  "adjunct_rate_max": null,
-  "adjunct_rate_unit": null,
-  "adjunct_schedule_year": "2025-26 (effective Fall 2025)",
+  "adjunct_rate_min": 189.21,
+  "adjunct_rate_max": 380.82,
+  "adjunct_rate_unit": "per hour (Associate Faculty Hourly Salary Schedule, 'Lecture 13.1' column)",
+  "adjunct_schedule_year": "2025-26",
   "adjunct_source": "https://www.wvm.edu/forms-documents/human-resources/employee-resources/salary-schedules/faculty/2025-2026-academic-pt-faculty-sal-schedule.pdf",
-  "notes": "TC agency 'West Valley Mission CCD' (latest 2024) page 1 not reachable; chancellor not confirmed. Adjunct PDF is an hourly schedule but extracted text did not clearly map columns (reader suggested $189.21-$328.68, which looks implausible); left null pending manual check."
+  "notes": "TC agency 'West Valley Mission CCD' (latest 2024) page 1 not reachable; chancellor not confirmed. Adjunct PDF is an hourly schedule but extracted text did not clearly map columns (reader suggested $189.21-$328.68, which looks implausible); left null pending manual check. | FIX: 2025-2026 Associate Faculty Hourly Salary Schedule, eff. Fall 2025. Min = Schedule C Column A Step 1; max = Column E Step 24 (Lecture 13.1 column). A second 'Lecture 16.4' column is lower (Col A: 151.14-262.54). Footnote: rates = Schedule A Step 1 / lecture-lab load / 16.1 weeks; 'Salary based on 1.0 load (semester)'. Maximum entry is Step 6. The 2026-27 schedule (same folder) shows Lecture Col A 255.97-444.64 and Col F 307.70-534.50 under a column read as 'Lecture 9.8**'. Column headers were garbled in extraction, so verify the lecture column on the PDF."
  },
  {
   "district": "Yosemite Community College District",
@@ -1074,9 +1075,9 @@
   "ceo_source": "https://transparentcalifornia.com/salaries/yuba-community-college-district",
   "adjunct_rate_min": 1335.02,
   "adjunct_rate_max": 2991.48,
-  "adjunct_rate_unit": "per unit (column 'New PT/Unit'; not hourly)",
-  "adjunct_schedule_year": "Spring 2026",
+  "adjunct_rate_unit": "per unit ('New PT/Unit')",
+  "adjunct_schedule_year": "2025-26 (Spring 2026)",
   "adjunct_source": "https://www.yccd.edu/wp-content/uploads/2026/07/PTF-Salary-Schedules-ALL.pdf",
-  "notes": "Yuba pays part-time faculty per unit (Step 1 Class I to Step 33 Class VII), not per hour; not directly comparable to hourly rates."
+  "notes": "Yuba pays part-time faculty per unit (Step 1 Class I to Step 33 Class VII), not per hour; not directly comparable to hourly rates. | FIX: 'Salary Schedule for Part-Time Faculty - Spring 2026'. Min = Class I Step 1; max = Class VII Step 33. Footnote: '*Rate includes 2 hours of office hours per load unit'. A 3-unit lecture = 3 x per-unit rate per semester. The same file has an unlabeled (likely newer) table at 1,586.89-3,555.91, and the extraction alignment was unclear. No LEC/LAB split is printed."
  }
 ]
