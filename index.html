@@ -875,12 +875,13 @@ async function submitReview(){
   const err = $("#rv-err"); err.textContent = ""; step("submit_click");
   const f = S.form, text = $("#rv-text").value.trim();
   if(!S.db){ err.textContent = S.dbError || "The review database isn't connected. Reload the page and try again."; return; }
-  if(!f.inst || !(f.admin||f.newAdmin)){ err.textContent = "Choose an institution and an administrator."; return; }
+  const block = (k,msg)=>{ step("blocked_"+k); err.textContent = msg; try{ err.scrollIntoView({block:"center", behavior:"smooth"}); }catch(_){} };
+  if(!f.inst || !(f.admin||f.newAdmin)){ block("pick","Choose an institution and an administrator."); return; }
   const miss = METRICS.filter(m=>f.scores[m.k]==null).map(m=>m.t.toLowerCase());
-  if(miss.length){ err.textContent = "Give stars or tap N/A for: " + miss.join(", ") + "."; return; }
-  if(METRICS.filter(m=>typeof f.scores[m.k]==="number").length < 3){ err.textContent = "Rate at least three areas with stars. Mark the rest N/A."; return; }
-  if(!f.verdict){ err.textContent = "Choose Yes, No, or N/A on contract renewal."; return; }
-  if(text.length < 40){ err.textContent = "Write at least 40 characters so the review explains the scores."; return; }
+  if(miss.length){ block("scores","Give stars or tap N/A for: " + miss.join(", ") + "."); return; }
+  if(METRICS.filter(m=>typeof f.scores[m.k]==="number").length < 3){ block("three","Rate at least three areas with stars. Mark the rest N/A."); return; }
+  if(!f.verdict){ block("verdict","Choose Yes, No, or N/A on contract renewal."); return; }
+  if(text.length < 40){ block("text","Write at least 40 characters so the review explains the scores ("+text.length+" so far)."); try{ $("#rv-text").focus({preventScroll:true}); }catch(_){} return; }
   const btn = $("#rv-submit"); btn.disabled = true; btn.innerHTML = `${ic("lock")}Saving`;
   try{
     let adminId = f.admin;

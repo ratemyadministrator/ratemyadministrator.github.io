@@ -175,7 +175,7 @@ def main():
     # Review funnel (how far visitors get in the review form)
     order = [("open_submit", "Opened the review form"), ("pick_college", "Picked a college"), ("pick_admin", "Picked a person"),
              ("first_rating", "Gave a first rating"), ("start_text", "Started writing"), ("submit_click", "Tapped Submit"),
-             ("submit_ok", "Review saved"), ("submit_error", "Save failed (error)"), ("view_person", "Read someone's page"),
+             ("blocked_pick", "Stopped: no college/person"), ("blocked_scores", "Stopped: ratings not finished"), ("blocked_three", "Stopped: fewer than 3 star ratings"), ("blocked_verdict", "Stopped: renewal question skipped"), ("blocked_text", "Stopped: review text too short"), ("submit_ok", "Review saved"), ("submit_error", "Save failed (error)"), ("view_person", "Read someone's page"),
              ("open_institutions", "Browsed colleges")]
     fy = {r["step"]: r["n"] for r in funnel_rows if r["day"] == str(yday_pt)}
     fw = {}
