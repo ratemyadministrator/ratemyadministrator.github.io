@@ -54,18 +54,6 @@
     "kind": "editorial"
   },
   {
-    "id": "win-perb-ucb-review-file",
-    "kind": "win",
-    "not_before": "2026-12-01",
-    "text": "A win at UC Berkeley: UC admitted it interfered with labor rights by barring an employee, in writing, from sharing their own merit review file. In October, the state labor board upheld remedies, including rescinding the policy and notifying faculty. Read more\n#HigherEd",
-    "links": [
-      {
-        "text": "Read more",
-        "url": "https://perb.ca.gov/news/october-2026-board-decisions-summary/"
-      }
-    ]
-  },
-  {
     "id": "question-calendar",
     "kind": "question",
     "not_before": "2026-12-01",
