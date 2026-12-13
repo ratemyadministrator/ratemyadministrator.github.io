@@ -28,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: bluesky
@@ -57,3 +58,8 @@ jobs:
             git pull --rebase -X theirs origin main || git rebase --abort
             git push || (sleep 5 && git pull --rebase -X theirs origin main && git push)
           fi
+      - name: Start the email sender (GitHub often runs its schedule late)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run send-outbox.yml --repo ${{ github.repository }} || true
