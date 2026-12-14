@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-13T16:42",
+  "updated": "2026-12-14T05:21",
   "items": {
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3hoiig7ff2n": {
-      "type": "post",
-      "id": "news-berkeley-ai-grading",
-      "kind": "news",
-      "text": "UC Berkeley's business school is piloting an AI grading tool in the spring, raising questions about students and working conditions, the Chronicle reports. Faculty and TAs should have a say before too",
-      "at": "2026-11-29T16:52:04.241533Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3hoiig7ff2n",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3i3n2wf4k2i": {
-      "type": "post",
-      "id": "card-question-unpaid",
-      "kind": "question",
-      "text": "Reply with the task, not the names. We're listening.\n\n#AcademicSky #HigherEd",
-      "at": "2026-11-29T20:47:15.080082Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3i3n2wf4k2i",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0
-    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3k7wlykdi2j": {
       "type": "post",
       "id": "win-ventura-ta",
@@ -308,9 +284,9 @@
       "text": "Do you know what your college pays its leaders? Two places to look: the State Controller's public pay database, and a written public records request. California agencies have 10 days to respond.\n\nHow ",
       "at": "2026-12-11T17:35:49.666564Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4fwjsgusw2b",
-      "like": 0,
+      "like": 1,
       "repost": 0,
-      "reply": 0,
+      "reply": 1,
       "quote": 0
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4gc4rwutu2w": {
@@ -344,34 +320,10 @@
       "text": "A win at UC Berkeley: UC admitted it interfered with labor rights by barring an employee, in writing, from sharing their own merit review file. In October, the state labor board upheld remedies, inclu",
       "at": "2026-12-13T08:27:33.848146Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4jytash2222",
-      "like": 0,
+      "like": 1,
       "repost": 0,
       "reply": 0,
       "quote": 0
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3it5sl3x42j": {
-      "type": "reply",
-      "to_uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3fsarygt223",
-      "text": "Agreed. If there's no budget line for it, the plan assumes someone will do it for free. Ask to see that line before the decision, not after.",
-      "at": "2026-11-30T03:48:14.224850Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3it5sl3x42j",
-      "like": 1,
-      "repost": 0,
-      "reply": 1,
-      "quote": 0,
-      "replied_to": "davidsicairos.bsky.social"
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3it5stdmi2u": {
-      "type": "reply",
-      "to_uri": "at://did:plc:e2hwjrn5pa5i67anhvpysxev/app.bsky.feed.post/3n3hg55ri522d",
-      "text": "Tie the top salary to the lowest adjunct rate and watch how fast someone finds money for adjuncts. At minimum, publish the two numbers side by side.",
-      "at": "2026-11-30T03:48:14.495486Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3it5stdmi2u",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0,
-      "replied_to": "dr-g.myatproto.social"
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3mt737a3j2a": {
       "type": "reply",
