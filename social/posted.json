@@ -593,5 +593,26 @@
     ],
     "posted_at": "2026-12-13T08:27:33.848146Z",
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4jytash2222"
+  },
+  {
+    "id": "article-executive-pay-vs-adjunct-pay",
+    "kind": "site",
+    "not_before": "2026-12-14",
+    "priority": true,
+    "text": "In the typical California community college district, one year of the chief executive's pay and benefits equals what the district pays a new adjunct to teach about 100 courses.\n\nWe ran the numbers for every district, with sources:",
+    "links": [
+      {
+        "text": "We ran the numbers for every district, with sources",
+        "url": "https://ratemyadministrator.github.io/guides/executive-pay-vs-adjunct-pay/"
+      }
+    ],
+    "image": "media/guides/executive-pay-vs-adjunct-pay.jpg",
+    "alt": "A year of executive pay buys 100 adjunct courses. 100 courses is the median across 70 California community college districts, from 42 to 170. Typical chief executive pay and benefits: $444,004. Typical pay for one course taught by a new adjunct: $4,170.",
+    "aspect": [
+      1200,
+      675
+    ],
+    "posted_at": "2026-12-14T06:23:17.799362Z",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4mcdyeltx2h"
   }
 ]

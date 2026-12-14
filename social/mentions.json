@@ -107,5 +107,17 @@
     "root_cid": "bafyreia7y6w45kmpufqqui2rzlyelbhlk2pgdjelahtxqd7gpldreynsra",
     "answered": true,
     "url": "https://bsky.app/profile/larrycebula.bsky.social/post/3n4dhocg4j22g"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4lb5ittu22v",
+    "cid": "bafyreif6t5es3o2o22asl5doilpuyoif4wbe3oirfor7gqjw7dopbsb2du",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "Start with the pay database. Then file the request for the contract behind the number. Salary is only the headline. Benefits, bonuses and severance are where the real story usually sits.",
+    "at": "2026-12-13T20:29:07.721Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4fwjsgusw2b",
+    "root_cid": "bafyreibq4wjwef5kiadaxcvmci3z2ym4uoczmozawdlwajpjd5ljwainqu",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4lb5ittu22v"
   }
 ]
