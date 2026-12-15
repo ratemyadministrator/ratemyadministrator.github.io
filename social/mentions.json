@@ -119,5 +119,17 @@
     "root_cid": "bafyreibq4wjwef5kiadaxcvmci3z2ym4uoczmozawdlwajpjd5ljwainqu",
     "answered": false,
     "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4lb5ittu22v"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4mg46e2ok22",
+    "cid": "bafyreiglqdjev3qlssk5b6juognpy7somop57xcw6oub4biob5dqibqvou",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "Pay transparency is where accountability starts. The ten day response window matters only when agencies honor it and produce usable records. Students and taxpayers deserve both numbers without a fight.",
+    "at": "2026-12-14T07:30:31.610Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4fwjsgusw2b",
+    "root_cid": "bafyreibq4wjwef5kiadaxcvmci3z2ym4uoczmozawdlwajpjd5ljwainqu",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4mg46e2ok22"
   }
 ]
