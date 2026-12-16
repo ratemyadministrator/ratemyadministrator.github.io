@@ -500,7 +500,7 @@ def main():
         rows = "".join(f'<tr><td>{lbl}</td><td class="n">{fmt(s.get("avg_" + k))}</td></tr>' for k, lbl in METRICS if s.get("avg_" + k) is not None)
         renew = f'{round(100 * s["yes"] / s["votes"])}% would endorse renewal ({s["votes"]} votes)' if s["votes"] else ""
         revs = reviews.get(aid, [])
-        quotes = "".join(f'<blockquote>{esc(r["body"])}<div class="t">{esc(reviewer_line(r, len(revs)))}</div></blockquote>' for r in revs[:20])
+        quotes = "".join(f'<blockquote>{esc(r["body"])}<div class="t">{esc(reviewer_line(r, len(revs)))}</div></blockquote>' for r in [x for x in revs if (x.get("body") or "").strip()][:20])
         body = (f'<p class="crumb"><a href="/colleges/">Colleges</a> › <a href="/colleges/{slugs[a["inst_id"]]}/">{esc(i["name"])}</a></p>'
                 f'<h1>{esc(a["name"])}</h1><p class="sub">{esc(a["title"])} · {esc(i["name"])}</p>'
                 f'<p><b>{fmt(overall(s))} / 5</b> overall from {s["n"]} anonymous review{"s" if s["n"] != 1 else ""}. {renew}</p>'

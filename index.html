@@ -412,10 +412,10 @@ body.home .brandmark .stamp{font-size:.72em;transform:rotate(-3deg);padding:5px 
   </div>
 
   <div class="step" id="s4" aria-disabled="true">
-    <div class="stephd"><h3><i id="s4n">3</i>Ratings</h3><span class="label">Stars, or N/A</span></div>
+    <div class="stephd"><h3><i id="s4n">3</i>Ratings</h3><span class="label">Rate what you know, skip the rest</span></div>
     <div id="metrics" style="display:flex;flex-direction:column;gap:10px"></div>
     <div class="field"><span class="label">Your experience (optional; shown only as group percentages)</span><div id="exps" style="display:flex;flex-direction:column;gap:8px"></div></div>
-    <div class="field"><span class="label">Recommend contract renewal?</span>
+    <div class="field"><span class="label">Recommend contract renewal? (optional)</span>
       <div class="verdicts" id="verdicts">
         <button type="button" class="verdict" data-v="yes" aria-pressed="false"><svg class="icon lg"><use href="#i-up"/></svg>Yes</button>
         <button type="button" class="verdict" data-v="no" aria-pressed="false"><svg class="icon lg"><use href="#i-down"/></svg>No</button>
@@ -425,7 +425,7 @@ body.home .brandmark .stamp{font-size:.72em;transform:rotate(-3deg);padding:5px 
   </div>
 
   <div class="step" id="s5" aria-disabled="true">
-    <div class="stephd"><h3><i id="s5n">4</i>Written review</h3><span class="label num" id="chars">0 / 2000</span></div>
+    <div class="stephd"><h3><i id="s5n">4</i>Written review <span class="label" style="margin-left:6px">Optional</span></h3><span class="label num" id="chars">0 / 2000</span></div>
     <textarea class="txt" id="rv-text" rows="6" maxlength="2000" placeholder="Describe patterns and their effect on teaching and students: how questions about pay were answered, whether changes came with notice, how concerns and discipline were handled."></textarea>
     <div class="note warn"><svg class="icon"><use href="#i-flag"/></svg><span>Stick to conduct in the role. No student names, no medical or family details, no claims you can't support. Details only you would know, like a specific meeting date, a policy number cited against you, or a program you alone teach, can identify you at a small college. Reviews that read as personal attacks are removed.</span></div>
     <div class="grid2">
@@ -877,11 +877,7 @@ async function submitReview(){
   if(!S.db){ err.textContent = S.dbError || "The review database isn't connected. Reload the page and try again."; return; }
   const block = (k,msg)=>{ step("blocked_"+k); err.textContent = msg; try{ err.scrollIntoView({block:"center", behavior:"smooth"}); }catch(_){} };
   if(!f.inst || !(f.admin||f.newAdmin)){ block("pick","Choose an institution and an administrator."); return; }
-  const miss = METRICS.filter(m=>f.scores[m.k]==null).map(m=>m.t.toLowerCase());
-  if(miss.length){ block("scores","Give stars or tap N/A for: " + miss.join(", ") + "."); return; }
-  if(METRICS.filter(m=>typeof f.scores[m.k]==="number").length < 3){ block("three","Rate at least three areas with stars. Mark the rest N/A."); return; }
-  if(!f.verdict){ block("verdict","Choose Yes, No, or N/A on contract renewal."); return; }
-  if(text.length < 40){ block("text","Write at least 40 characters so the review explains the scores ("+text.length+" so far)."); try{ $("#rv-text").focus({preventScroll:true}); }catch(_){} return; }
+  if(METRICS.filter(m=>typeof f.scores[m.k]==="number").length < 1){ block("three","Give at least one area a star rating. Skip any you don't know."); return; }
   const btn = $("#rv-submit"); btn.disabled = true; btn.innerHTML = `${ic("lock")}Saving`;
   try{
     let adminId = f.admin;
@@ -896,7 +892,7 @@ async function submitReview(){
         S.admins.set(adminId, {name:f.newAdmin.name, title:f.newAdmin.title, level:f.newAdmin.level, instId:f.inst});
       }
     }
-    const body = {scores:Object.fromEntries(Object.entries(f.scores).filter(([,v])=>typeof v==="number")), exp:Object.fromEntries(Object.entries(f.exp).filter(([,v])=>v)), verdict:f.verdict, tags:[...f.tags], body:text, role:$("#rv-role").value, years:$("#rv-yrs").value, emp_status:$("#rv-status").value, last_year:$("#rv-last").value};
+    const body = {scores:Object.fromEntries(Object.entries(f.scores).filter(([,v])=>typeof v==="number")), exp:Object.fromEntries(Object.entries(f.exp).filter(([,v])=>v)), verdict:f.verdict||"abstain", tags:[...f.tags], body:text, role:$("#rv-role").value, years:$("#rv-yrs").value, emp_status:$("#rv-status").value, last_year:$("#rv-last").value};
     const mine = store.get("rma-mine") || {}; const prior = mine[adminId];
     let updated = false;
     if(prior?.id && prior?.key){ const up = await SB.rpc("update_review",{p_id:prior.id, p_key:prior.key, p_review:body}); updated = !up.error; }
