@@ -275,6 +275,50 @@ GUIDES.append((
     False,
     "/media/guides/executive-pay-vs-adjunct-pay.jpg"))
 
+GUIDES.append((
+    "adjunct-unpaid-hours-lawsuits",
+    "Paid for the Class, Not the Work: California Adjuncts' Unpaid-Hours Lawsuits | Rate My Administrator",
+    "Part-time community college faculty say grading, prep and student contact go unpaid. Long Beach agreed to pay $18 million. Where the statewide case stands, and what to ask your district.",
+    ARTICLE_STYLE + """<h1>Paid for the class, not the work</h1>
+<p class="byline">Rate My Administrator · December 16, 2026</p>
+<img class="hero" src="/media/guides/adjunct-unpaid-hours-lawsuits.jpg" width="1200" height="675" alt="Paid for the class, not the work. April 2022: Long Beach adjuncts sue. February 2025: a judge rules they should be paid for out-of-class work. March 2025: statewide board stays in a second case. February 2026: Long Beach agrees to an 18 million dollar settlement. June 2026: at least five other lawsuits active.">
+<p>A part-time instructor at a California community college is generally paid by the hour for time in front of a class. The lectures still have to be prepared, the exams graded and the student emails answered. Lawsuits across the state argue that this work has to be paid too.</p>
+<p>These instructors are not a side group. As of fall 2025, more than two-thirds of the system's 60,000 academic employees were temporary or part-time, according to Chancellor's Office data reported by the Sacramento Bee.</p>
+<h2>What happened in Long Beach</h2>
+<p>In April 2022, two part-time professors, Karen Roberts and Seija Rohkea, sued the Long Beach Community College District. In February 2025, Superior Court Judge Stuart Rice ruled that adjuncts should be paid for work outside the classroom, including preparing lectures, grading and meeting with students. He wrote that he found "a myriad of problems" with the district's arguments. He also stayed the decision, so it did not take effect right away.</p>
+<p>In February 2026 it was reported that the district had agreed to pay $18 million to settle the class action. The plaintiffs' court filing put the class at 1,456 members, each receiving more than $11,000. A district spokesperson said settling lets the district "avoid prolonged litigation and manage risk responsibly." A settlement needs a judge's approval, and a hearing was set for July 2026. We have not found a news report of how that hearing came out.</p>
+<h2>The statewide case</h2>
+<p>A separate case, brought by adjunct John Martin in Sacramento County, names community college districts and also the system's Board of Governors. The board argued that it is not the employer of part-time faculty, whose pay is bargained district by district.</p>
+<p>In March 2025, Judge Jill H. Talley refused to take the board out of the case, writing that its oversight role creates "an obligation that extends to faculty wages." EdSource reported the ruling as holding that adjuncts are employees of the Board of Governors. Martin described it as a major step but not a final resolution, saying the case could still have to be decided at trial. We found no report of a final judgment as of December 2026.</p>
+<h2>More districts in court</h2>
+<p>In June 2026, the Sacramento Bee reported at least five other active lawsuits over the same issue, against the Board of Governors or specific districts. Together they named about a third of the system's 73 districts. Responses differed: Santa Clarita had already negotiated a settlement, while others, including Mt. San Antonio and San Diego, denied the allegations.</p>
+<p>The Bee also showed what classroom-hour pay looks like. In the Shasta district, where part-time rates ran $67 to $85 an hour in 2025–26, someone teaching three three-unit classes would be paid about $600 to $765 a week.</p>
+<h2>What you can do</h2>
+<ul>
+<li><b>Read your contract.</b> Find out exactly which hours your district pays for, and whether prep, grading or office hours are among them.</li>
+<li><b>Ask your district in writing</b> whether pay for out-of-class work is being bargained, and whether the district is named in one of these lawsuits.</li>
+<li><b>Keep your own record of hours.</b> A plaintiffs' attorney told the Bee that many districts do not track what part-timers work outside class.</li>
+<li><b>Talk to your union</b> before acting on any of this. It is general information, not legal advice.</li>
+<li>If you work for or with a California community college, you can also rate its administrators anonymously on <a href="/">Rate My Administrator</a>. No account is needed.</li>
+</ul>
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://laist.com/news/education/community-college-adjunct-professors-optimistic-as-two-lawsuits-over-pay-progress" rel="noopener">EdSource via LAist: two lawsuits over adjunct pay progress (June 2025)</a></li>
+<li><a href="https://lbpost.com/news/education/lbcc-minimum-wage-part-time-professor-lawsuit-ruling" rel="noopener">EdSource via Long Beach Post: judge's ruling (February 2025)</a></li>
+<li><a href="https://lbpost.com/news/education/lbcc-adjunct-lawsuit-settlement" rel="noopener">EdSource via Long Beach Post: $18 million settlement (February 2026)</a></li>
+<li><a href="https://www.cta.org/educator/posts/lbcc-chi-part-time-faculty-lawsuit-update" rel="noopener">California Teachers Association: Long Beach case update (April 2026)</a></li>
+<li><a href="https://cpfa.org/a-third-of-california-community-college-districts-sued-by-part-time-faculty/" rel="noopener">Sacramento Bee, reprinted by the California Part-time Faculty Association (June 2026)</a></li>
+<li><a href="https://www.sdafa.org/part-time-lawsuits-cause-union-crisis/" rel="noopener">San Diego Adjunct Faculty Association: statement from John Martin (May 2025)</a></li>
+</ul>""",
+    {"@context": "https://schema.org", "@type": "NewsArticle",
+     "headline": "Paid for the class, not the work",
+     "image": ["https://ratemyadministrator.github.io/media/guides/adjunct-unpaid-hours-lawsuits.jpg"],
+     "datePublished": "2026-12-16", "dateModified": "2026-12-16",
+     "author": {"@type": "Organization", "name": "Rate My Administrator", "url": "https://ratemyadministrator.github.io/"},
+     "publisher": {"@type": "Organization", "name": "Rate My Administrator", "logo": {"@type": "ImageObject", "url": "https://ratemyadministrator.github.io/icons/icon-512.png"}}},
+    False,
+    "/media/guides/adjunct-unpaid-hours-lawsuits.jpg"))
+
 def config():
     src = open(os.path.join(ROOT, "config.js")).read()
     url = re.search(r'supabaseUrl:\s*"([^"]+)"', src).group(1)
