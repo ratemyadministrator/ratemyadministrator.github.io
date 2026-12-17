@@ -3031,15 +3031,145 @@
  },
  "ebpgenome.bsky.social": {
   "name": "Earth BioGenome Project \ud83c\udf0d",
-  "followers": 8572,
+  "followers": 8596,
   "bio": "\ud83e\uddec Sequencing biodiversity. Securing its future.\n\nThe Earth BioGenome Project (EBP) is a global moonshot for biology working to sequence, catalog, and characterize the genomes of Earth\u2019s eukaryotic biodiversity.\n\n\ud83c\udf0d Follow us:\nlinktr.ee/earthbiogenomeproject",
-  "checked": "2026-12-10T16:23:04.997453+00:00",
+  "checked": "2026-12-17T19:24:09.354077+00:00",
   "recent": [
+   {
+    "type": "repost",
+    "author": "bioplatformsaus.bsky.social",
+    "text": "Building momentum for Australia's biodiversity genomics! \ud83c\udf33\ud83e\uddec\n\nIn 2026, Bioplatforms Australia supported 160 projects, generating 172 high-quality reference genomes and hundreds of population-scale datasets.\n\nRead more: bioplatforms.com/building-mom...\n\n#NCRISimpact",
+    "likes": 9,
+    "reposts": 3,
+    "at": "2026-12-14",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "thebgacademy.bsky.social",
+    "text": "Looking for more training materials from the #biodiversity #genomics community over the holidays?\nCheck out ERGA Knowledge Hub (knowledge.erga-biodiversity.eu). Open and free training materials, from sampling to population genomic analysis!\n\nYou\u2019ll even find BGA: EU waiting under the \u201cEvents\u201d Tab.",
+    "likes": 6,
+    "reposts": 1,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "sonjavernes.bsky.social",
+    "text": "\ud83e\udd87 Bat1K's biggest paper yet is out. Largest bat genome + fossil study ever: 103 genomes, 44 fossils, 137 researchers. We rewrote the bat family tree! Bats likely originated in Europe ~65 million years ago, not Asia, Africa or Americas. @bat1kgenomes.bsky.social\n\ndoi.org/10.1038/s41586-026-11007-3",
+    "likes": 84,
+    "reposts": 35,
+    "at": "2026-09-23",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "kurakulabmsm.bsky.social",
+    "text": "www.science.org/content/arti...",
+    "likes": 9,
+    "reposts": 2,
+    "at": "2025-07-10",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "kurakulabmsm.bsky.social",
+    "text": "www.haaretz.com/science-and-...",
+    "likes": 3,
+    "reposts": 2,
+    "at": "2025-07-10",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "vertebrategenomes.bsky.social",
+    "text": "\ud83d\udea8 REMINDER: The deadline to submit an abstract for the 2027 VGP Conference is tomorrow, December 15th. After review, notifications will be sent out around January 15th, 2027.\n\n\ud83d\udd17 docs.google.com/forms/d/e/1F...",
+    "likes": 2,
+    "reposts": 2,
+    "at": "2026-12-14",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "ergabiodiv.bsky.social",
+    "text": "A pangenome graph has been built.\n\nBut what made it inside?\n\nIn our latest ERGA Pangenomes Working Group talk, Tristan Cumer introduces PG-SCUnK, a tool that uses k-mers to assess how well a graph represents its input genomes.\n\n\ud83c\udfa5 Watch the talk: youtu.be/-gq_YQ0uHL8\n\n#Pangenomics #ERGA",
+    "likes": 9,
+    "reposts": 4,
+    "at": "2026-12-11",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "ebpgenome.bsky.social",
+    "text": "\ud83e\udd8b Biodiversity genomics is helping researchers explore one of the largest branches of life on Earth.\n\nLepidoptera \u2014 butterflies and moths \u2014 make up nearly 10% of all known eukaryotic species, making them a key part of global biodiversity.\n\n#BiodiversityGenomics #Butterflies #Moths #GenomeSequencing",
+    "likes": 33,
+    "reposts": 14,
+    "at": "2026-05-29",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "ebpgenome.bsky.social",
+    "text": "\ud83c\udf0d\ud83e\uddec Interested in biodiversity genome updates?\n\nCheck out the EBP custom feed on Bluesky and help keep the conversation growing. Add your posts to the feed by referencing biodiversity genomics. \ud83c\udf31\ud83c\udf0e\ud83e\uddec\n\nbsky.app/profile/did:...",
+    "likes": 16,
+    "reposts": 8,
+    "at": "2026-06-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "ebpgenome.bsky.social",
+    "text": "go.bsky.app/CRvXDF4",
+    "likes": 12,
+    "reposts": 4,
+    "at": "2026-06-08",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "ebpgenome.bsky.social",
+    "text": "\ud83e\uddec We know how to generate high-quality reference genomes.\n\nThe bigger challenge is deciding which species to sequence next.\n\nAs biodiversity genomics scales, strategic species selection will have as much impact as sequencing technology itself.\n\n#Genomics #Biodiversity #EarthBioGenomeProject",
+    "likes": 30,
+    "reposts": 8,
+    "at": "2026-07-13",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "ebpgenome.bsky.social",
+    "text": "\ud83c\udf0d\ud83e\uddec Beyond the genomes, VGP Phase I helped establish quality standards now used across the Earth BioGenome Project network.\n\nA milestone powered by global collaboration \u2014 advancing the effort to sequence eukaryotic life on Earth.\n\n\ud83c\udf89 Congratulations to the VGP community!\n\n\ud83d\udcc4 tinyurl.com/VGPphase1",
+    "likes": 11,
+    "reposts": 2,
+    "at": "2026-08-13",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "ebpgenome.bsky.social",
+    "text": "\ud83e\udd87 What can 103 bat genomes tell us about bat evolution?\nA landmark study from EBP-affiliated Bat1K is rewriting the bat family tree, revealing new insights into their origins and the evolution of echolocation. \ud83e\uddec\ud83c\udf0d\n\nPhotos: D. Whitby\n\n#Bat1K #BiodiversityGenomics #Genomics #BatGenomics #BatEvolution",
+    "likes": 13,
+    "reposts": 4,
+    "at": "2026-10-05",
+    "has_link": false,
+    "has_image": true
+   },
    {
     "type": "repost",
     "author": "secretsluglab.bsky.social",
     "text": "My latest sea slug paper is out now, and it features a nice photo I took of the slug! link.springer.com/article/10.1...\n\n#sluglife #academicsky",
-    "likes": 21,
+    "likes": 23,
     "reposts": 4,
     "at": "2026-10-19",
     "has_link": true,
@@ -3069,8 +3199,8 @@
     "type": "post",
     "author": "ebpgenome.bsky.social",
     "text": "Biodiversity doesn't exist in isolation. Neither should genomics. \ud83d\udda5\ufe0f\ud83c\udf0d\n\nAcross the globe, EBP regional initiatives combine local knowledge, scientific expertise, and genomic technologies to:\n\ud83e\uddec Build vital genomic resources\n\ud83e\uddea Strengthen regional research capacity\n\ud83c\udf31 Support local conservation prioritie",
-    "likes": 15,
-    "reposts": 5,
+    "likes": 16,
+    "reposts": 6,
     "at": "2026-12-08",
     "has_link": false,
     "has_image": true
@@ -3089,7 +3219,7 @@
     "type": "post",
     "author": "ebpgenome.bsky.social",
     "text": "\ud83e\uddec \ud83d\udcbb Sequencing the Tree of Life takes more than one approach. \n\n\ud83e\uddea Every group of organisms presents its own scientific questions and genomic challenges. Taxon-specific collaborations bring together researchers with complementary skills and specialized expertise to address these challenges.",
-    "likes": 20,
+    "likes": 21,
     "reposts": 7,
     "at": "2026-12-02",
     "has_link": false,
@@ -3169,7 +3299,7 @@
     "type": "post",
     "author": "ebpgenome.bsky.social",
     "text": "\ud83c\udf0d Billions of years of evolution. Countless solutions.\n\nFrom gecko adhesion and kingfisher aerodynamics to poison dart frog chemical defenses and jellyfish bioluminescence, nature holds an extraordinary wealth of knowledge we are only beginning to understand.\n\n#BiodiversityGenomics #Evolution",
-    "likes": 32,
+    "likes": 33,
     "reposts": 10,
     "at": "2026-11-25",
     "has_link": false,
@@ -3504,136 +3634,6 @@
     "at": "2026-10-14",
     "has_link": true,
     "has_image": false
-   },
-   {
-    "type": "repost",
-    "author": "ergabiodiv.bsky.social",
-    "text": "\ud83d\udc06 This Monday at the #ERGAPlenary: Stefan Prost presents \u201cFrom Genomes to Conservation Policy\u201d, using endangered cheetahs to show how genetic data can inform conservation decisions \ud83e\uddec\n\ud83d\udd17 www.erga-biodiversity.eu/post/from-ge... \n@oulu.fi",
-    "likes": 7,
-    "reposts": 3,
-    "at": "2026-10-15",
-    "has_link": true,
-    "has_image": false
-   },
-   {
-    "type": "repost",
-    "author": "wiseancestors.bsky.social",
-    "text": "We're excited to share our vision for equitable #biodiversity #conservation & restoration at 4 events throughout @cop17arm.bsky.social, starting Monday! \n\nIf you want to support #Indigenous & community-led #genomic projects let's connect! \ud83e\uddec\n\nwww.wiseancestors.org/discover/wis...\n\n#COP17Armenia",
-    "likes": 4,
-    "reposts": 1,
-    "at": "2026-10-15",
-    "has_link": true,
-    "has_image": false
-   },
-   {
-    "type": "repost",
-    "author": "wiseancestors.bsky.social",
-    "text": "You're invited to our @cop17arm.bsky.social event @sthlmresilience.bsky.social on Tuesday! Despite its importance to #biodiversity research & international policy, the value chains of DSI remain opaque & its governance complex. \n\nJoin us: tockify.com/iucnevents/d...\n\n#COP17Armenia #Indigenous #data",
-    "likes": 5,
-    "reposts": 1,
-    "at": "2026-10-16",
-    "has_link": false,
-    "has_image": true
-   },
-   {
-    "type": "repost",
-    "author": "biobankssa.bsky.social",
-    "text": "Happy #WorldFoodDaY! Ask most people where their dinner comes from and they'll say the shop, market or farm down the road. Ask where the next dinner comes from, in twenty years, on a hotter and drier planet - and that's where #biodiversity #biobanks enter the picture...\n\nbbsa.org.za/2026/10/16/s...",
-    "likes": 7,
-    "reposts": 3,
-    "at": "2026-10-16",
-    "has_link": false,
-    "has_image": false
-   },
-   {
-    "type": "repost",
-    "author": "sangerinstitute.bsky.social",
-    "text": "Our PhD Applications are now open! Join a community nurturing the next generation of world-class genome scientists and clinicians.\n\nExplore our programme and how to apply:\nwww.sanger.ac.uk/about/study/...\n\n\ud83d\udcc5 Apply by 9am GMT on Tuesday 24 November 2026.\n\n#ScienceCareers",
-    "likes": 14,
-    "reposts": 11,
-    "at": "2026-10-13",
-    "has_link": false,
-    "has_image": true
-   },
-   {
-    "type": "repost",
-    "author": "rmwaterhouse.bsky.social",
-    "text": "Reference #genome assemblies are foundational resources across the biological sciences, the fundamental building blocks of each species & the molecular toolkits vital for adaptation & survival. arxiv.org/abs/2610.03075 @ergabiodiv.bsky.social @ebpgenome.bsky.social #biodiversity #genomics",
-    "likes": 15,
-    "reposts": 6,
-    "at": "2026-10-12",
-    "has_link": true,
-    "has_image": false
-   },
-   {
-    "type": "repost",
-    "author": "ggbnoutreach.bsky.social",
-    "text": "The Biodiversity Genomics Europe Plus project is organising an online course on Environmental DNA metabarcoding and its applications for policy & industry. \nOnly 20 places are available for Policy & Industry practitioners.\nMore info: biodiversitygenomics.eu/training/edn...\n20 November 2026",
-    "likes": 7,
-    "reposts": 4,
-    "at": "2026-10-07",
-    "has_link": true,
-    "has_image": false
-   },
-   {
-    "type": "post",
-    "author": "ebpgenome.bsky.social",
-    "text": "\ud83e\udd87 Bat1K takes the cover of Nature!\n\nA landmark study brings together 103 chromosome-level reference genomes across all 21 living bat families, offering new insights into bat evolution and biogeography. \ud83e\uddec\n\nCheck it out today: www.nature.com/articles/s41...\n\n#Bat1K #BiodiversityGenomics #batevolution",
-    "likes": 43,
-    "reposts": 9,
-    "at": "2026-10-09",
-    "has_link": false,
-    "has_image": true
-   },
-   {
-    "type": "repost",
-    "author": "physaliacourses.bsky.social",
-    "text": "Registrations are now open for the next edition of the online course on Genome Assembly and Annotation with Giulio Formenti & Guido Gallo!\n\nSave the dates:  19-23 April \n\nwww.physalia-courses.org/courses-work...\n\n @erichjarvis.bsky.social @nanoporetech.com @pacbio.bsky.social @ebpgenome.bsky.social",
-    "likes": 9,
-    "reposts": 1,
-    "at": "2026-10-08",
-    "has_link": false,
-    "has_image": true
-   },
-   {
-    "type": "post",
-    "author": "ebpgenome.bsky.social",
-    "text": "\ud83e\udd87\ud83e\uddec Genomes are rewriting the bat family tree.\n\nA landmark study from EBP-affiliated Bat1K brings together 103 chromosome-level genome assemblies spanning all 21 living bat families, shedding new light on where bats originated, how they are related, and the evolution of echolocation.\n\nPhoto: S. Olson",
-    "likes": 24,
-    "reposts": 8,
-    "at": "2026-10-05",
-    "has_link": false,
-    "has_image": true
-   },
-   {
-    "type": "post",
-    "author": "ebpgenome.bsky.social",
-    "text": "\ud83c\udf99\ufe0f How much of Earth\u2019s life is still undiscovered?\n\nFormer EBP Chair Harris Lewin joined NPR\u2019s Short Wave to talk about the incredible amount of biodiversity still waiting to be discovered and sequenced. \ud83c\udf0e\n\ntinyurl.com/npr-harrisle...\n\n@npr.org \n#Biodiversity #Genomics #BiodiversityGenomics #science",
-    "likes": 15,
-    "reposts": 2,
-    "at": "2026-10-05",
-    "has_link": true,
-    "has_image": false
-   },
-   {
-    "type": "repost",
-    "author": "biogeneurope.bsky.social",
-    "text": "New @biogeneurope.bsky.social plus course on the applications of environmental DNA #eDNA #metabarcoding on #biodiversity policy and the industry: biodiversitygenomics.eu/training/edn... @iboleurope.bsky.social @ergabiodiv.bsky.social @eurotaxonomy.cetaf.org @horizoneu.bsky.social #barcoding #DNA",
-    "likes": 14,
-    "reposts": 7,
-    "at": "2026-10-05",
-    "has_link": true,
-    "has_image": false
-   },
-   {
-    "type": "repost",
-    "author": "ebpgenome.bsky.social",
-    "text": "\ud83d\udc10 How do we decide what to sequence next?\nGenome on a Tree (GoaT) brings together taxonomy, phylogeny, sequencing progress, and sample availability to help identify the species that will have the greatest scientific impact.\nHas your favorite species been sequenced?\n\ud83d\udd0d goat.genomehubs.org\n#OpenScience",
-    "likes": 27,
-    "reposts": 10,
-    "at": "2026-07-13",
-    "has_link": false,
-    "has_image": true
    }
   ]
  },
