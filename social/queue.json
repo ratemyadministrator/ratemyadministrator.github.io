@@ -48,18 +48,6 @@
     ]
   },
   {
-    "id": "kyr-cpra-10-days",
-    "kind": "know-your-rights",
-    "not_before": "2026-12-08",
-    "text": "California public colleges answer to the Public Records Act. Ask in writing for a record, such as an administrator's contract, and the agency generally has 10 days to say whether it has disclosable records. Extensions are limited. Gov. Code 7922.535\n\n#HigherEd",
-    "links": [
-      {
-        "text": "Gov. Code 7922.535",
-        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7922.535"
-      }
-    ]
-  },
-  {
     "id": "question-publish-evals",
     "kind": "question",
     "not_before": "2026-12-09",
