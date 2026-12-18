@@ -131,5 +131,17 @@
     "root_cid": "bafyreibq4wjwef5kiadaxcvmci3z2ym4uoczmozawdlwajpjd5ljwainqu",
     "answered": false,
     "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4mg46e2ok22"
+  },
+  {
+    "uri": "at://did:plc:fpm4ch225naxyffn7aaui452/app.bsky.feed.post/3n4voiqgd4o2z",
+    "cid": "bafyreiergrmvlgdmfqhpa2362cameyjd4okpatzyvaro4y4laf5fda3gba",
+    "reason": "reply",
+    "author": "calemanurquiza.bsky.social",
+    "text": "Spot on. The gap between 'we'll talk' and actual veto power in a contract is where workers lose every time. Deadlines and clawback clauses matter.",
+    "at": "2026-12-17T23:54:40.681Z",
+    "root_uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n4qfijm4ri2w",
+    "root_cid": "bafyreifcln2tsic3vpzjoaxuzxc6s32w2z2ko46hh4jp624dkpibagbxie",
+    "answered": false,
+    "url": "https://bsky.app/profile/calemanurquiza.bsky.social/post/3n4voiqgd4o2z"
   }
 ]

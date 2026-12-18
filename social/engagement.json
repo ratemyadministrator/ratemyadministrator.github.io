@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:28",
+  "updated": "2026-12-18T08:50",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3ubqnxaem2a": {
       "type": "post",
@@ -313,6 +313,18 @@
       "reply": 0,
       "quote": 0
     },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4vn3bt5wr24": {
+      "type": "post",
+      "id": "ed-events",
+      "kind": "editorial",
+      "text": "\"It's been on the calendar for months. You should have planned for it.\"\n\nPlanning ahead doesn't make unpaid work paid. Knowing about it early just means you knew early you'd be working for free.\n\nRequ",
+      "at": "2026-12-17T23:29:15.422839Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4vn3bt5wr24",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3ubppsx2h2k": {
       "type": "reply",
       "to_uri": "at://did:plc:3ukfbpama7fxpr3uqrq3m7z3/app.bsky.feed.post/3n3ry2sne7r2d",
@@ -500,7 +512,7 @@
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4vd5ihw7a24",
       "like": 0,
       "repost": 0,
-      "reply": 0,
+      "reply": 1,
       "quote": 0,
       "replied_to": "calemanurquiza.bsky.social"
     },
