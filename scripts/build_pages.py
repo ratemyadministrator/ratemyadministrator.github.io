@@ -319,6 +319,76 @@ GUIDES.append((
     False,
     "/media/guides/adjunct-unpaid-hours-lawsuits.jpg"))
 
+COLL_PUB = "2026-12-18"
+GUIDES.append((
+    "weaponized-professionalism-collegiality",
+    "When \"Professionalism\" Becomes a Weapon: Collegiality, Civility and Dissent in Higher Ed | Rate My Administrator",
+    "Collegiality, civility and professionalism sound like virtues. Vague enough, they become tools for punishing dissent. What the AAUP and the courts say, recent cases, California's rules, and what to do if it happens to you.",
+    ARTICLE_STYLE + """<h1>When "professionalism" becomes a weapon</h1>
+<p class="byline">Rate My Administrator · """ + datetime.date.fromisoformat(COLL_PUB).strftime("%B %-d, %Y") + """</p>
+<img class="hero" src="/media/guides/weaponized-professionalism-collegiality.jpg" width="1200" height="675" alt="When professionalism becomes a weapon. 1999: the AAUP warns against collegiality as a separate criterion. $875,000: Illinois settlement after a job offer was withdrawn over civility. 90 days: written notice California requires before charges of unprofessional conduct against community college faculty.">
+<p>Nobody argues against collegiality. Working well with others, showing respect, keeping disagreements professional: these are part of the job, and most people in higher education value them. The trouble starts when the words stop describing behavior and start being used as a verdict. "Not collegial." "Unprofessional." "Uncivil." None of those names a specific act, and that vagueness is what makes them useful against someone who has raised a concern, filed a grievance or asked an inconvenient question in a meeting.</p>
+<h2>What the faculty profession's own standards say</h2>
+<p>The American Association of University Professors (AAUP) took this up in its 1999 statement <i>On Collegiality as a Criterion for Faculty Evaluation</i>, revised in 2016. It does not dismiss collegiality. It says collaboration and constructive cooperation matter, and that they already show up in how faculty are judged on teaching, scholarship and service. What it opposes is treating collegiality as a separate, fourth category.</p>
+<p>The reasons are blunt. "Historically, 'collegiality' has not infrequently been associated with ensuring homogeneity," the statement says. It warns that collegiality can be confused with expecting a faculty member to show enthusiasm, a "constructive attitude" that will "foster harmony," or excessive deference to administrators, and calls such expectations "flatly contrary to elementary principles of academic freedom, which protect a faculty member's right to dissent from the judgments of colleagues and administrators." A separate collegiality standard, it adds, "holds the potential of chilling faculty debate and discussion," and "criticism and opposition do not necessarily conflict with collegiality." Its conclusion: an absence of collegiality "ought never, by itself," be the basis for nonreappointment, denial of tenure or dismissal.</p>
+<p>The AAUP has said much the same about civility, warning that "lack of collegiality or incivility may easily become a pretext" for punishing faculty who hold unpopular views, and that the manner of someone's speech is rarely a fair measure of their fitness for the job.</p>
+<h2>The courts have mostly let it stand</h2>
+<p>Professional standards are one thing; the law is another. Courts have generally allowed colleges to weigh collegiality, even when it is not written into the criteria. In <i>University of Baltimore v. Iz</i> (1998), a business professor was denied tenure partly over her ability to work with colleagues. A jury had awarded her $425,000 for breach of contract. Maryland's appeals court reversed, holding that the university could consider collegiality because its tenure policy did not exclude it. Earlier federal cases, including <i>Mayberry v. Dees</i> (1981), point the same way.</p>
+<p>That is why the label matters so much. If "not collegial" can carry a tenure denial in court, it can carry a reprimand, a poor evaluation or a nonrenewal with even less scrutiny.</p>
+<h2>When "civility" made the news</h2>
+<p><b>University of Illinois, 2014.</b> Steven Salaita had accepted a tenured job when the chancellor withdrew the offer over his tweets criticizing Israel during the war in Gaza. The AAUP's investigation noted that statements by the chancellor and trustees "insisted that 'civility' was a standard by which the fitness of a scholar and teacher could be judged." The AAUP censured the university, the chancellor resigned in 2015, and Illinois paid $875,000 to settle his lawsuits.</p>
+<p><b>Collin College, Texas, 2021–2023.</b> The community college let go of several faculty members who had criticized its pandemic response, worked to organize a faculty association or spoke publicly on other issues. Historian Lora Burnett, who had tweeted criticism of the administration and of then–Vice President Mike Pence, accepted $70,000 plus attorney's fees to end her lawsuit in 2022. Education professor Suzanne Jones, a 20-year faculty member, was reinstated under a settlement that included a two-year, $230,000 contract and $145,000 for her lawyers. The AAUP censured the college in April 2023. A third professor, Michael Phillips, lost at trial that November: the jury found the president would have made the same decision even without the professor's speech. Different outcomes, one pattern: personnel language on one side, a record of speaking up on the other.</p>
+<h2>Who tends to get the label</h2>
+<p>Research suggests the burden does not fall evenly. A 2024 study in the <i>Review of Higher Education</i> by LaWanda Ward, Leandra Cate and Karly Ford interviewed 20 pre-tenure women faculty, both women of color and white women, at a public research university. Asked how collegiality worked in their careers, they described it with "weapon and survival metaphors," and the researchers found it made a race- and gender-linked difference in tenure decisions, applied inconsistently. It is one qualitative study, not proof of a national pattern, but it fits what the AAUP warned about: a standard nobody can define is easiest to apply to people who already stand out.</p>
+<h2>If you work at a California community college</h2>
+<p>State law gives community college faculty two protections worth knowing.</p>
+<ul>
+<li><b>"Unprofessional conduct" has a legal meaning and a notice requirement.</b> Education Code section 87732 lists "immoral or unprofessional conduct" as a cause for dismissal. Under section 87734, a district board cannot act on a charge of unprofessional conduct unless the employee got written notice at least 90 days earlier, specifying the conduct "with specific instances of behavior and with particularity," enough to give the employee a chance to correct it. A general complaint about tone or attitude is not that.</li>
+<li><b>Speech about teaching and governance has First Amendment weight.</b> In <i>Demers v. Austin</i> (2014), the Ninth Circuit, whose rulings bind federal courts in California, held that public college faculty speech "related to scholarship or teaching" can be protected even when it is part of the job. The case involved a professor's proposal to restructure his own school, the kind of governance speech that often draws "not a team player" criticism.</li>
+</ul>
+<p>Classified staff and managers are covered by different rules. Check your contract, your district's board policies and, for managers, your employment agreement.</p>
+<h2>Signs the label is doing the work</h2>
+<ul>
+<li>The criticism follows soon after you raised a concern, filed a grievance or disagreed in a meeting.</li>
+<li>No specific act is named: just "tone," "attitude," "negativity" or "not a team player."</li>
+<li>Others who behave the same way are not criticized.</li>
+<li>A new expectation or policy appears after you speak up.</li>
+<li>The complaint is about how you said something, while the substance goes unanswered.</li>
+</ul>
+<h2>What you can do</h2>
+<ul>
+<li><b>Ask for specifics in writing:</b> what was said or done, when, and which policy it violated.</li>
+<li><b>Keep your own record</b> of dates, meetings, emails and who was present, starting now.</li>
+<li><b>Ask whether you can bring a union representative</b> to any meeting that could lead to discipline, and talk to your union or senate before you respond.</li>
+<li><b>Answer in writing,</b> calmly and briefly, so your side is in the file.</li>
+<li><b>Read the discipline and evaluation articles of your contract.</b> Know what process is required before anything goes in your file.</li>
+<li>This is general information, not legal advice.</li>
+</ul>
+<p>Collegiality runs both ways. On <a href="/">Rate My Administrator</a>, faculty and staff rate administrators on respect, communication and retaliation, anonymously and without an account. If someone with power over your evaluations uses "professionalism" as a weapon, that is exactly the kind of experience the ratings are meant to record.</p>
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://www.aaup.org/sites/default/files/JA17_Collegiality.pdf" rel="noopener">AAUP: On Collegiality as a Criterion for Faculty Evaluation (1999, revised 2016)</a></li>
+<li><a href="https://www.aaup.org/civility" rel="noopener">AAUP: Civility</a></li>
+<li><a href="https://law.justia.com/cases/maryland/court-of-special-appeals/1998/828s97.html" rel="noopener">University of Baltimore v. Iz, Maryland Court of Special Appeals (1998)</a></li>
+<li><a href="https://www.insidehighered.com/news/2015/11/13/u-illinois-settles-professor-unhired-controversial-comments-twitter" rel="noopener">Inside Higher Ed: Illinois settles with Steven Salaita (2015)</a></li>
+<li><a href="https://www.courthousenews.com/mystery-in-professors-firing-unraveled/" rel="noopener">Courthouse News: the AAUP report on "civility" at Illinois</a></li>
+<li><a href="https://thefire.org/news/victory-collin-college-pay-thousands-history-professor-fired-tweets" rel="noopener">FIRE: Collin College to pay Lora Burnett (2022)</a></li>
+<li><a href="https://www.keranews.org/education/2022-11-03/former-professor-wins-back-job-and-money-in-victory-over-collin-college" rel="noopener">KERA: Suzanne Jones reinstated (2022)</a></li>
+<li><a href="https://www.texastribune.org/2023/11/14/collin-college-free-speech-lawsuit-2/" rel="noopener">Texas Tribune: jury rules against Michael Phillips (2023)</a></li>
+<li><a href="https://www.thefire.org/cases/phillips-v-collin-community-college-district-history-professor-fired-talking-about-history" rel="noopener">FIRE: Phillips v. Collin College, including the AAUP censure</a></li>
+<li><a href="https://pure.psu.edu/en/publications/culture-of-hegemonic-collegiality-pre-tenure-women-faculty-experi/" rel="noopener">Ward, Cate and Ford: Culture of Hegemonic Collegiality, Review of Higher Education (2024)</a></li>
+<li><a href="https://www.westhillscollege.com/district/administration/board-of-trustees/AP7360DisciplineandDismissalAcademicEmployees.pdf" rel="noopener">California Education Code 87732 and 87734, as quoted in a district discipline procedure</a></li>
+<li><a href="https://www.aaup.org/node/2821" rel="noopener">AAUP: Demers v. Austin (Ninth Circuit, 2014)</a></li>
+</ul>""",
+    {"@context": "https://schema.org", "@type": "NewsArticle",
+     "headline": "When \"professionalism\" becomes a weapon",
+     "image": ["https://ratemyadministrator.github.io/media/guides/weaponized-professionalism-collegiality.jpg"],
+     "datePublished": COLL_PUB, "dateModified": COLL_PUB,
+     "author": {"@type": "Organization", "name": "Rate My Administrator", "url": "https://ratemyadministrator.github.io/"},
+     "publisher": {"@type": "Organization", "name": "Rate My Administrator", "logo": {"@type": "ImageObject", "url": "https://ratemyadministrator.github.io/icons/icon-512.png"}}},
+    False,
+    "/media/guides/weaponized-professionalism-collegiality.jpg"))
+
 def config():
     src = open(os.path.join(ROOT, "config.js")).read()
     url = re.search(r'supabaseUrl:\s*"([^"]+)"', src).group(1)
