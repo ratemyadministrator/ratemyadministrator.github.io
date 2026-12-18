@@ -143,5 +143,17 @@
     "root_cid": "bafyreifcln2tsic3vpzjoaxuzxc6s32w2z2ko46hh4jp624dkpibagbxie",
     "answered": false,
     "url": "https://bsky.app/profile/calemanurquiza.bsky.social/post/3n4voiqgd4o2z"
+  },
+  {
+    "uri": "at://did:plc:h7f7rpz733r5ittt3m7osvnq/app.bsky.feed.post/3n4xzdpisjc27",
+    "cid": "bafyreiagtdgn5ek64rtqtdss5ibigaafp3tg4ghe3s53sjdtivxtx6dzc4",
+    "reason": "reply",
+    "author": "larrycebula.bsky.social",
+    "text": "Under our collective bargaining agreement, faculty cannot be rated or denied promotion for any of those. Scholarship, teaching, and service are the only things that can count, and they all have specific metrics.",
+    "at": "2026-12-18T22:14:01.442Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4xtsamm6s2v",
+    "root_cid": "bafyreicnnorzqnslpykd4d2kr2enk5kl7wwpdd5gjeotabifcmphrd7kjy",
+    "answered": false,
+    "url": "https://bsky.app/profile/larrycebula.bsky.social/post/3n4xzdpisjc27"
   }
 ]
