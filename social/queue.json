@@ -104,24 +104,5 @@
     "kind": "editorial",
     "not_before": "2026-12-18",
     "text": "Burnout often gets answered with a wellness email. Much of it is a workload problem: who assigns the extra work, whether it's paid, and whether anyone listens when people say it's too much. Compassion in leadership starts there. #HigherEd"
-  },
-  {
-    "id": "article-weaponized-professionalism",
-    "kind": "site",
-    "not_before": "2026-12-18",
-    "priority": true,
-    "text": "\"Not collegial.\" \"Unprofessional.\" \"Uncivil.\" None of those names a specific act, and that vagueness is what makes them easy to use against people who speak up.\n\nWhat the AAUP and the courts say, and what to do if it happens to you:",
-    "links": [
-      {
-        "text": "What the AAUP and the courts say, and what to do if it happens to you",
-        "url": "https://ratemyadministrator.github.io/guides/weaponized-professionalism-collegiality/"
-      }
-    ],
-    "image": "media/guides/weaponized-professionalism-collegiality.jpg",
-    "alt": "When professionalism becomes a weapon. 1999: the AAUP warns against collegiality as a separate criterion. $875,000: Illinois settlement after a job offer was withdrawn over civility. 90 days: written notice California requires before charges of unprofessional conduct against community college faculty.",
-    "aspect": [
-      1200,
-      675
-    ]
   }
 ]

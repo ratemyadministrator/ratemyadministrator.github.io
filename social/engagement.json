@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:28",
+  "updated": "2026-12-18T20:34",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3uo3kg5o22w": {
       "type": "post",
@@ -308,6 +308,18 @@
       "text": "\"It's been on the calendar for months. You should have planned for it.\"\n\nPlanning ahead doesn't make unpaid work paid. Knowing about it early just means you knew early you'd be working for free.\n\nRequ",
       "at": "2026-12-17T23:29:15.422839Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4vn3bt5wr24",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4xtjijl2l2s": {
+      "type": "post",
+      "id": "kyr-cpra-10-days",
+      "kind": "know-your-rights",
+      "text": "California public colleges answer to the Public Records Act. Ask in writing for a record, such as an administrator's contract, and the agency generally has 10 days to say whether it has disclosable re",
+      "at": "2026-12-18T20:29:54.085052Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4xtjijl2l2s",
       "like": 0,
       "repost": 0,
       "reply": 0,
