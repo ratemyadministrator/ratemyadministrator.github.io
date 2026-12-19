@@ -155,5 +155,17 @@
     "root_cid": "bafyreicnnorzqnslpykd4d2kr2enk5kl7wwpdd5gjeotabifcmphrd7kjy",
     "answered": false,
     "url": "https://bsky.app/profile/larrycebula.bsky.social/post/3n4xzdpisjc27"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4zzyg4kck2k",
+    "cid": "bafyreifzgpkbj22cukdvn3tv2kwmv5nbvxr5piwxziacigr7hihr5jw4q4",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "Useful reminder. The practical move is to name the record narrowly, cite the Public Records Act, ask for electronic copies, and calendar that 10-day determination date. \"Still reviewing\" is not a receipt \u2014 a dated response with an estimated production date is.",
+    "at": "2026-12-19T17:30:56.971Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4xtjijl2l2s",
+    "root_cid": "bafyreifogglhypjdewldmab2kngtfv422l3tpc5fiho2avcbrbjwgofjm4",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4zzyg4kck2k"
   }
 ]
