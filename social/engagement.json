@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-19T08:39",
+  "updated": "2026-12-19T18:54",
   "items": {
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3wrfqccdg2f": {
-      "type": "post",
-      "id": "question-one-thing",
-      "kind": "question",
-      "text": "Faculty and staff: what's one thing your dean or VP could do tomorrow that would make your job meaningfully better?\n\nNo names needed. Replies open. #AcademicSky #HigherEd",
-      "at": "2026-12-05T16:54:09.191524Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3wrfqccdg2f",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0
-    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3x6h6fdxz2f": {
       "type": "post",
       "id": "card-directory-stat",
@@ -308,9 +296,9 @@
       "text": "California public colleges answer to the Public Records Act. Ask in writing for a record, such as an administrator's contract, and the agency generally has 10 days to say whether it has disclosable re",
       "at": "2026-12-18T20:29:54.085052Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4xtjijl2l2s",
-      "like": 1,
+      "like": 2,
       "repost": 0,
-      "reply": 0,
+      "reply": 1,
       "quote": 0
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4xtsamm6s2v": {
@@ -336,18 +324,6 @@
       "repost": 0,
       "reply": 0,
       "quote": 0
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3wregozk22w": {
-      "type": "reply",
-      "to_uri": "at://did:plc:2h2kt3zydiio7ttp2mwv37d5/app.bsky.feed.post/3n3urvbo47c2c",
-      "text": "And fair takes time. Two hundred in a day is a full shift on its own, and it rarely shows up in anybody's workload math.",
-      "at": "2026-12-05T16:53:25.431275Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3wregozk22w",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0,
-      "replied_to": "scottpigman.bsky.social"
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3zbslgcyk2k": {
       "type": "reply",
@@ -503,18 +479,6 @@
       "reply": 0,
       "quote": 0,
       "replied_to": "criener.bsky.social"
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3wref2npn2v": {
-      "type": "quote",
-      "to_uri": "at://did:plc:jwucxa4tonukvnam72rec6gk/app.bsky.feed.post/3n3u3vnemgw2a",
-      "text": "Transfer rules shape what gets taught. Faculty belong in the room while they're written, not just briefed after.",
-      "at": "2026-12-05T16:53:23.427165Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3wref2npn2v",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0,
-      "replied_to": "chronicle.com"
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4ifpeus362n": {
       "type": "quote",
