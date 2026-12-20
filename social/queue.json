@@ -12,18 +12,6 @@
     "kind": "editorial"
   },
   {
-    "id": "site-two-way-2",
-    "kind": "site",
-    "not_before": "2026-12-07",
-    "text": "Accountability in higher ed mostly flows one way: down.\n\nFaculty get student evals, peer observations and tenure review. Administrators mostly answer to the person above them.\n\nFeedback should run both ways. Now it can, anonymously.",
-    "links": [
-      {
-        "text": "Now it can",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
     "id": "site-two-way-3",
     "kind": "site",
     "not_before": "2026-12-11",
