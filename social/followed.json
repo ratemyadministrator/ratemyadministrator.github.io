@@ -698,5 +698,20 @@
     "handle": "news.lochner.tech",
     "at": "2026-12-19T08:39:10.716751+00:00",
     "result": "followed"
+  },
+  {
+    "handle": "centeanes.bsky.social",
+    "at": "2026-12-20T19:57:52.845323+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "davidcorteso.bsky.social",
+    "at": "2026-12-20T19:57:53.464806+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "jamestmckraken.bsky.social",
+    "at": "2026-12-20T19:57:53.979661+00:00",
+    "result": "followed"
   }
 ]

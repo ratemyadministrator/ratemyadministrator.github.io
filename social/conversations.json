@@ -1,12 +1,82 @@
 [
   {
+    "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n54m3niiig2b",
+    "cid": "bafyreiez2yncbiv5nh5v6tekd43ibaf7egnwkapmrnys2qcopjj6t4xvq4",
+    "author": "apnews.com",
+    "created": "2026-12-20T18:00:12Z",
+    "text": "Fishermen say rising shark populations are stealing their catch. Is killing sharks the answer?",
+    "likes": 25,
+    "reposts": 7,
+    "replies": 32,
+    "url": "https://bsky.app/profile/apnews.com/post/3n54m3niiig2b",
+    "comments": [
+      {
+        "author": "megabeth18.bsky.social",
+        "text": "Stop eating shark food - it\u2019s their ocean.",
+        "likes": 17,
+        "uri": "at://did:plc:bq25gjlsjc4oatp4xvoq2hck/app.bsky.feed.post/3n54mcp7gz22j",
+        "cid": "bafyreiaoj6fgingvlt72nu7ay2uhks2ht5e5dbiwdgixs7znbii725msj4"
+      },
+      {
+        "author": "kathyinmn.bsky.social",
+        "text": "No. Fix the environment. Mother Nature is mad at us.",
+        "likes": 15,
+        "uri": "at://did:plc:hjonf7swcxtymf7p4llal6kk/app.bsky.feed.post/3n54m7vhio22l",
+        "cid": "bafyreifuzpcehcuwnzi36dc4e5ex7iztzjbrj6vgqthfy7upxafo6jbi3y"
+      },
+      {
+        "author": "diesofiedie.bsky.social",
+        "text": "No.\n\nHope this helps.",
+        "likes": 14,
+        "uri": "at://did:plc:uxki3zcze2zu5syia7fgt7k2/app.bsky.feed.post/3n54mbnxea22g",
+        "cid": "bafyreifnl27u7ec5mn3ted5e52pi7efknd5q6qls46qc5ez4jvm7xduqam"
+      },
+      {
+        "author": "christianeschotsch.bsky.social",
+        "text": "Simple answer, no. They are not stealing their food, eating what is on their menu. The opposite, humans are stealing their food by overfishing.",
+        "likes": 12,
+        "uri": "at://did:plc:cgaugei6qpooexh5zmfr4sk7/app.bsky.feed.post/3n54mhwc3rs2c",
+        "cid": "bafyreigjpw4ba5k2pzbt3a344w774sovatsfh5rzsw4zbr64ozxkadpmb4"
+      },
+      {
+        "author": "zackfeddich.bsky.social",
+        "text": "Sharks say fishermen are stealing their food. Is \u2026",
+        "likes": 11,
+        "uri": "at://did:plc:ijispkmryk5fl73ucqrkde43/app.bsky.feed.post/3n54mknrqnk2r",
+        "cid": "bafyreidl75niuorriui2cdl2hcpvrpie4mceyv2vxpaud4pkxvchgck5mu"
+      },
+      {
+        "author": "rofles.bsky.social",
+        "text": "when a headline asks a question, the answer is 100% always No\n\nAP knows this, very unprofessional",
+        "likes": 8,
+        "uri": "at://did:plc:ibskzcise2kxgzq3r3z77qyh/app.bsky.feed.post/3n54mi63n522g",
+        "cid": "bafyreibsnuojmcqvc7i67oa2dzjaxcg6lrwzvmd33h3qdxipcgzwml5x4m"
+      },
+      {
+        "author": "catherine292862.bsky.social",
+        "text": "Well maybe it\u2019s the sharks\nCatch after all.",
+        "likes": 4,
+        "uri": "at://did:plc:xfmv27js63nijkknlxxvcti6/app.bsky.feed.post/3n54n6xzuys2r",
+        "cid": "bafyreibmubwipd76ok5j2kk3odmnt2j36a3ceejl2n3eztdexcngeyxa3a"
+      },
+      {
+        "author": "probr0.bsky.social",
+        "text": "I think it's mainly their food anyways. We could eat other things, they can't?",
+        "likes": 4,
+        "uri": "at://did:plc:tzoypo2kyt5tlu3rsc325o5y/app.bsky.feed.post/3n54mpzx7f22y",
+        "cid": "bafyreiacksx2pw4uyc5cqda5kz26acexzpoxuqyhffiiw7jvgsgfeob2hy"
+      }
+    ]
+  },
+  {
     "source": "search: academic freedom",
     "uri": "at://did:plc:nyjm4ylfid2a7mjm6varxuiq/app.bsky.feed.post/3n4ygzrpb6s2a",
     "cid": "bafyreidkkabtajlezcivpitnji3v3vqgyl5lbiwro6zbscyt75pjedmap4",
     "author": "robertscotthorton.bsky.social",
     "created": "2026-12-19T02:19:01.832Z",
     "text": "The only thing mission from this report is the formal adaptation of the F\u00fchrereid.  It's predicated entirely on Carl Schmitt's Freund-Feind dichotomy, the core of the Nazi political theology.",
-    "likes": 305,
+    "likes": 307,
     "replies": 24,
     "url": "https://bsky.app/profile/robertscotthorton.bsky.social/post/3n4ygzrpb6s2a",
     "comments": [
@@ -69,13 +139,83 @@
     ]
   },
   {
+    "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n54h2no6in27",
+    "cid": "bafyreiayt2tm2562sy3nfcirk2ctkkmzbryykq53ulnncgymipb2oggfqa",
+    "author": "apnews.com",
+    "created": "2026-12-20T16:30:10Z",
+    "text": "Shark populations are beginning to rebound in U.S. waters after decades of conservation. Frustrated fishermen say they're throwing the ecosystem out of balance.",
+    "likes": 42,
+    "reposts": 4,
+    "replies": 21,
+    "url": "https://bsky.app/profile/apnews.com/post/3n54h2no6in27",
+    "comments": [
+      {
+        "author": "juicyb3rry.bsky.social",
+        "text": "The sharks say the same thing about the fishermen",
+        "likes": 27,
+        "uri": "at://did:plc:mypwwvj76ceeprhmc5bo4dpd/app.bsky.feed.post/3n54hists6k2b",
+        "cid": "bafyreiamakh54shtn6omur6p4ut5meij67c2y3qgfvsqis4k3vmfjrlmm4"
+      },
+      {
+        "author": "martinfff.bsky.social",
+        "text": "tl:dr no, the answer is no. Humans *have* thrown the ecosystem out of balance...",
+        "likes": 19,
+        "uri": "at://did:plc:x4ug4cbrc7divc32qiyumbul/app.bsky.feed.post/3n54hfayfcs2m",
+        "cid": "bafyreih2atdp6kf3uijs7vyw3jfj7qendmivrq7i534czzkhisgnaesrpe"
+      },
+      {
+        "author": "katmendo.bsky.social",
+        "text": "On the contrary, fishermen, especially industrial trawlers are completely destroying ecosystems.",
+        "likes": 10,
+        "uri": "at://did:plc:rj3opg2v4wdwsw5sutqsiycg/app.bsky.feed.post/3n54hkia37s2f",
+        "cid": "bafyreia7nsxx3exq5ovpsttvo5wiidxauprrpj65khwbzibd7uvmgf56ia"
+      },
+      {
+        "author": "paulgino.bsky.social",
+        "text": "OK, sorry but having your catch eaten by sharks is not throwing the ecosystem out of balance. In the ecosystem, people aren\u2019t supposed to eat the fish - sharks are.",
+        "likes": 8,
+        "uri": "at://did:plc:mli5ffhoj5elsts7w236y5sn/app.bsky.feed.post/3n54hnhuays2o",
+        "cid": "bafyreibowmv3qfzwaviaowhtzrju5urydsuz6ofbqnnir5jeuyrir646tu"
+      },
+      {
+        "author": "glossator.bsky.social",
+        "text": "Weird title when the actual ecosystem experts say something different. Also weird how the fishermen are given a far bigger voice in this article than the scientists.",
+        "likes": 7,
+        "uri": "at://did:plc:ehgnnc4endbye7a6bnkmkqrd/app.bsky.feed.post/3n54ied2h6s2b",
+        "cid": "bafyreihxrovvsswxbw7sef3xzotf5safkafl4d2f3vv5oq7uu4j3iug7fe"
+      },
+      {
+        "author": "smokeyjmirror.bsky.social",
+        "text": "We need healthy ecosystems. We do not need the cruel practice of fishing. We no longer require killing animals for sustenance. It's purely addiction at this point. #vegan \ud83c\udf31\ud83c\udf44",
+        "likes": 6,
+        "uri": "at://did:plc:q76jmfbnzs4oufnegxayjjs3/app.bsky.feed.post/3n54hf2t3tk2p",
+        "cid": "bafyreig76frnqs6yd2mifry35qlys5vwlgq2fhdanxjiy4nxj35knacyva"
+      },
+      {
+        "author": "insmett1elf.eurosky.social",
+        "text": "OR maybe the fishermen are the unnatural disturbance.",
+        "likes": 5,
+        "uri": "at://did:plc:uy4rnba2ev6i3johmhfcsnt3/app.bsky.feed.post/3n54hlfsv3224",
+        "cid": "bafyreib2h3hqibl7mte4xxl3uxnl5cl77u4fyma2filzbgsl5j4uxqjyfa"
+      },
+      {
+        "author": "colin25.bsky.social",
+        "text": "Is that marine life imitating humanity.\n\nThe sharks in business and politics have been throwing the ecosystem out for decades \ud83d\ude10",
+        "likes": 4,
+        "uri": "at://did:plc:rudwzj5uwhvocjdhltfuewmn/app.bsky.feed.post/3n54i276esc2i",
+        "cid": "bafyreihvyj6vwxzzwxy6whhsixt2p254igkolf3rtryyqg3hzfw33j3tbm"
+      }
+    ]
+  },
+  {
     "source": "search: college dean",
     "uri": "at://did:plc:zk4c7oxwdsw72v7u2njve7kh/app.bsky.feed.post/3n4xwflps2s2k",
     "cid": "bafyreieazdf5f3qxqtn7ym74d3vsbhid4xr2r6lorxxdcuotqeoh2qujpu",
     "author": "rooster.info",
     "created": "2026-12-18T21:21:24.603Z",
     "text": "Ohio State with its hand on the pulse as always.",
-    "likes": 62,
+    "likes": 63,
     "replies": 16,
     "url": "https://bsky.app/profile/rooster.info/post/3n4xwflps2s2k",
     "comments": [
@@ -144,7 +284,7 @@
     "author": "kevinmkruse.bsky.social",
     "created": "2026-12-19T17:16:53.284Z",
     "text": "\"The university is a vast public utility which turns out future workers in today's vineyard, the military-industrial complex.\" -- Mario Savio, 1964\n\n\"Yes, that's exactly right. Well said, thank you.\" -- Wichita State vice provost, 2026",
-    "likes": 454,
+    "likes": 466,
     "replies": 14,
     "url": "https://bsky.app/profile/kevinmkruse.bsky.social/post/3n4zz7bjc722x",
     "comments": [
@@ -177,6 +317,13 @@
         "cid": "bafyreibo3ch4pgbig5ypbmcxbnf6fqe2b66nkgtah7setr7lpqf2fr6r7e"
       },
       {
+        "author": "msisson.bsky.social",
+        "text": "Who doesn\u2019t have fond memories of that special educator who delivered them as human capital onto their partners?",
+        "likes": 1,
+        "uri": "at://did:plc:qe6yy3z3dgwwqogrniray7kp/app.bsky.feed.post/3n5247dep4227",
+        "cid": "bafyreiaubuxztdcnayeplaol23qgaswx55eibqbqxrygv4n3xxlgg2bxcm"
+      },
+      {
         "author": "placitas03.bsky.social",
         "text": "Savio was reflecting the CA Master Plan for higher education. I meant to write this earlier: one of the key arguments for expansion of higher ed after WWII was economic development.",
         "likes": 0,
@@ -191,18 +338,151 @@
         "cid": "bafyreiekvsimpjf3k6adidaehxjphwnbo3omfbewymadr5op6adncfoitu"
       },
       {
-        "author": "msisson.bsky.social",
-        "text": "Who doesn\u2019t have fond memories of that special educator who delivered them as human capital onto their partners?",
-        "likes": 0,
-        "uri": "at://did:plc:qe6yy3z3dgwwqogrniray7kp/app.bsky.feed.post/3n5247dep4227",
-        "cid": "bafyreiaubuxztdcnayeplaol23qgaswx55eibqbqxrygv4n3xxlgg2bxcm"
-      },
-      {
         "author": "nrbq.bsky.social",
         "text": "Mario Savio \u2014 That\u2019s a name I have not heard for a long time. \ud83d\ude09",
         "likes": 0,
         "uri": "at://did:plc:qatnblqsapehrzepjf3pkq7f/app.bsky.feed.post/3n523v75df223",
         "cid": "bafyreig2yld7mhpw7jwirau5a7jkxdxtjbp6lemmfirpisprtcf3ysq624"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n543dirijs2f",
+    "cid": "bafyreig3gtud26ef6c5h3j4j44yz3cycwiuiczadjsgzwoxewjmnnuabnu",
+    "author": "apnews.com",
+    "created": "2026-12-20T13:00:21Z",
+    "text": "China has canceled the premiere and some screenings of \"Dune: Part Three\" after the film's costume designer reportedly referenced the Dalai Lama as an inspiration.",
+    "likes": 52,
+    "reposts": 22,
+    "replies": 14,
+    "url": "https://bsky.app/profile/apnews.com/post/3n543dirijs2f",
+    "comments": [
+      {
+        "author": "carolalejandra-22.bsky.social",
+        "text": "Yeah sure China isn\u2019t an authoritarian dictatorship \ud83e\udd74",
+        "likes": 3,
+        "uri": "at://did:plc:nqspvj64tcciqnttp2y4xrta/app.bsky.feed.post/3n543le7ejk27",
+        "cid": "bafyreic4crofqizxefrbzv3kbqcnu2kllq2snu6pte3otctcwrsdlcm7i4"
+      },
+      {
+        "author": "jordie3000.bsky.social",
+        "text": "",
+        "likes": 3,
+        "uri": "at://did:plc:hasxfgkzq2wgupwcfds4ok5l/app.bsky.feed.post/3n543w7t5hk2d",
+        "cid": "bafyreihzfsv6uratjkd2noznrwb3oihe3qfzussgrqxhdupauujkov2ubi"
+      },
+      {
+        "author": "mccainsuzanne.bsky.social",
+        "text": "How stupid.",
+        "likes": 1,
+        "uri": "at://did:plc:pcn2stpuneyb3zhepkiskqzf/app.bsky.feed.post/3n54bnzi7t22e",
+        "cid": "bafyreiclzziw4nlf3yko4qocbiuwfnjevtvpvs4l56bmpkfkxetnworiz4"
+      },
+      {
+        "author": "maru9999.bsky.social",
+        "text": "Communists gonna communism.",
+        "likes": 1,
+        "uri": "at://did:plc:jhummoojz7qfytxfsdbmm6vm/app.bsky.feed.post/3n547eaj43c2w",
+        "cid": "bafyreid3jkswzoqfokd6das5ppjfrbddo2hlpgulvlkv3fg7z6cxekb7f4"
+      },
+      {
+        "author": "massivruss.bsky.social",
+        "text": "So it\u2019s not about the politics of a revolutionary messiah waging genocidal war on his own people in service to his revolutionary vision?",
+        "likes": 0,
+        "uri": "at://did:plc:yyec4owkgdkks5bouis26f2t/app.bsky.feed.post/3n544quztyc2m",
+        "cid": "bafyreifvkkrdt7dhe3xukki4uc4gokfjsljlonh36cvegpksumrtuomhri"
+      },
+      {
+        "author": "planetinperil.bsky.social",
+        "text": "That's just silly.  Good luck pirated copies will surface.",
+        "likes": 0,
+        "uri": "at://did:plc:ynkk7ay46n2eoupqhu7aq3fm/app.bsky.feed.post/3n545anira22r",
+        "cid": "bafyreifjt5bbvsdiu7vr5zmfvibpasvellu544hmbropeat77xk7speojy"
+      },
+      {
+        "author": "mwfield.bsky.social",
+        "text": "But Paul is not good",
+        "likes": 0,
+        "uri": "at://did:plc:y2j2lgrrc53ogp3kq2fxnqtl/app.bsky.feed.post/3n546onhbis22",
+        "cid": "bafyreidlccuqg3fp66cnaw4k2tvykwm2k7lh3t5d4liibpeifrfgqduslq"
+      },
+      {
+        "author": "seat108.bsky.social",
+        "text": "Whatever you do, don't mention how Winnie the Pooh inspired Sentry.",
+        "likes": 0,
+        "uri": "at://did:plc:prnq7d6s6rtgbjqbuzai5jfu/app.bsky.feed.post/3n54jbqnqec2e",
+        "cid": "bafyreidkgyqwdmypposb6a6ieqdtvmxpbvzwu373fzh2jqzwpbwhujbxv4"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n53fzluawa2h",
+    "cid": "bafyreibktyy6nzsoeysfahpvuvmbqfmjscsptzs3ac7azvkrfq7iejsvgy",
+    "author": "apnews.com",
+    "created": "2026-12-20T06:39:01Z",
+    "text": "The Senate confirmed more than 100 of President Donald Trump\u2019s executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year.",
+    "likes": 73,
+    "reposts": 36,
+    "replies": 11,
+    "url": "https://bsky.app/profile/apnews.com/post/3n53fzluawa2h",
+    "comments": [
+      {
+        "author": "libertyandsideeye.bsky.social",
+        "text": "The incoming Congress should scrutinize every one of these appointments, including their financial interests and conflicts of interest.\n\nThe American people voted to change the balance of power, not give the outgoing majority a clearance sale on public offices. \ud83d\udc40\n\n#USIN #INVESTIGATE",
+        "likes": 20,
+        "uri": "at://did:plc:k5leknxvuf3v6qnspklwlowp/app.bsky.feed.post/3n53gm2puic2h",
+        "cid": "bafyreicjaiqb42prtd37z4xizcvkqedo24reuvsn6lhfq5vv2qq5nzxhay"
+      },
+      {
+        "author": "gbwilliams1956.bsky.social",
+        "text": "Yes\u2014in a late-night 50\u201347 vote shortly after midnight on Sunday, December 20, 2026, the Republican-led Senate confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
+        "likes": 3,
+        "uri": "at://did:plc:djrlcnzd6octzwryjhubsl23/app.bsky.feed.post/3n53qg6jkf22g",
+        "cid": "bafyreihqnsledjtbu6kdmrpunqbzb6nxtkkcbvrh42uuts5wpgaholmaw4"
+      },
+      {
+        "author": "bachlvrdwb.bsky.social",
+        "text": "Those weren't confirmations; those were landmines, time bombs, and staked pits.",
+        "likes": 1,
+        "uri": "at://did:plc:xderqmaw47uemafnqu4t5ski/app.bsky.feed.post/3n53g5fztxk2p",
+        "cid": "bafyreigkky2kqur2pmymunrklwvfdstm4dgj5otwx3myeuo5sh7z7ldi4i"
+      },
+      {
+        "author": "jake200.bsky.social",
+        "text": "Trump has had TWO YEARS to make these appointments - and they need to be rushed through without the proper oversight now?",
+        "likes": 1,
+        "uri": "at://did:plc:6td62g32ukfv7y36azjh47l4/app.bsky.feed.post/3n544ow6zck24",
+        "cid": "bafyreie3sa4rkrkevd7tpolbt7zd4vpw7xackvois32ptphefjuc56sohy"
+      },
+      {
+        "author": "skyofred.bsky.social",
+        "text": "Career ending assignments.  Good luck.",
+        "likes": 1,
+        "uri": "at://did:plc:5bzax34vdhwlm66ebvrihqyn/app.bsky.feed.post/3n53vmvguic25",
+        "cid": "bafyreifuku7pmakhjeot3qjfu4aeciwvrzfdr7re54gwlacukp5grgvlke"
+      },
+      {
+        "author": "noellenews01.bsky.social",
+        "text": "\ud83d\ude23",
+        "likes": 1,
+        "uri": "at://did:plc:4i7egefffqj5ju5cnxj4ulk2/app.bsky.feed.post/3n53gwdigos2i",
+        "cid": "bafyreia3xrpkrui52ec5ufbkewhtj4z6kqnnvsg4n774saejxzou7zwvee"
+      },
+      {
+        "author": "hallietibbetts.bsky.social",
+        "text": "WHY",
+        "likes": 0,
+        "uri": "at://did:plc:v2gclzwphmttkoqq2qpn3nvz/app.bsky.feed.post/3n542zxjpg22c",
+        "cid": "bafyreihrpvnoije43uc6ynvhk662yr5q5j4kti6mqon5a3smtn5bbzfyka"
+      },
+      {
+        "author": "rowing56.bsky.social",
+        "text": "There exists political entitled benefits for politicians. Some are lifetime benefits.  Why should benefits be entitled and not earned, ex. Trump and his administration consider their outrageous conducts that are practically unconstitutional.",
+        "likes": 0,
+        "uri": "at://did:plc:q6r6drqhosvsbkoapazhov6w/app.bsky.feed.post/3n53zikr5ec2q",
+        "cid": "bafyreie3jwm352kd66d5y4mkmxbb4ze5buu7omlowgqynrsiso4glacd4a"
       }
     ]
   },
@@ -282,14 +562,14 @@
     "author": "zangerliberia.bsky.social",
     "created": "2026-12-18T23:21:45.115Z",
     "text": "Our military is destroyed from within. The people who did this should be expelled from the military. \n\nGifted: \nwapo.st/4fJSHt2\n\n#voices4victory #usDemocracy #dv1",
-    "likes": 107,
+    "likes": 113,
     "replies": 8,
     "url": "https://bsky.app/profile/zangerliberia.bsky.social/post/3n4y54rqaf223",
     "comments": [
       {
         "author": "latina4jesusdshw.bsky.social",
         "text": "",
-        "likes": 16,
+        "likes": 17,
         "uri": "at://did:plc:zufhnfs3q5koqy75ht7mb3ad/app.bsky.feed.post/3n4zvv4t7b22h",
         "cid": "bafyreie27xgqcz54owhs74kjk5wjyfbeahexl6xmjccfgm5ndi5igwywoq"
       },
@@ -421,7 +701,7 @@
     "author": "shipwreck75.bsky.social",
     "created": "2026-12-19T00:49:39.499Z",
     "text": "A task force established by Defense Secretary Pete Hegseth to scrutinize the military\u2019s war colleges called for dedicated studies of President Trump\u2019s political foes while discrediting the schools\u2019 faculty and past research on climate change.\n\nwww.washingtonpost.com/national-sec...",
-    "likes": 98,
+    "likes": 99,
     "replies": 8,
     "url": "https://bsky.app/profile/shipwreck75.bsky.social/post/3n4ybzxrnz22o",
     "comments": [
@@ -485,50 +765,71 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n53a2bu3dh2b",
-    "cid": "bafyreiavonohphfiemcwj3kdy635qkwqtxhz6ou5hrinc2jubukhrhmhba",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n53m5i7nyq2o",
+    "cid": "bafyreiat63vs52hom2ctstsz747gz7o6xryactikcsjncs5cwyzfvvmsja",
     "author": "apnews.com",
-    "created": "2026-12-20T04:52:01Z",
-    "text": "Josh Allen threw four touchdown passes and the Bills rallied from a 14-point first-half deficit to beat the Chicago Bears 34-28 and clinch Buffalo its sixth AFC East title in seven years.",
-    "likes": 80,
-    "reposts": 10,
+    "created": "2026-12-20T08:28:33Z",
+    "text": "The Senate approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and catching spies to President Donald Trump\u2019s desk.",
+    "likes": 40,
+    "reposts": 14,
     "replies": 8,
-    "url": "https://bsky.app/profile/apnews.com/post/3n53a2bu3dh2b",
+    "url": "https://bsky.app/profile/apnews.com/post/3n53m5i7nyq2o",
     "comments": [
       {
-        "author": "bandgfan.bsky.social",
-        "text": "Why in the world is the NFL playing today??",
-        "likes": 2,
-        "uri": "at://did:plc:qi5ilp7v6ksasju2mg5yd7mu/app.bsky.feed.post/3n53aidieq22w",
-        "cid": "bafyreiaxgpg3akqggz42sffar4rc2cx4mardm3uqbesmfqfo42ttqoy4yq"
-      },
-      {
-        "author": "sfcsly.bsky.social",
-        "text": "These last two Bears games have been painful to watch. The bears won\u2019t make it past the first round in playoffs!",
+        "author": "toireasaoflinn.bsky.social",
+        "text": "I suggest the Senate look at what goes on through 1600 Pennsylvania Ave. NVIDIA might be a starting point.",
         "likes": 1,
-        "uri": "at://did:plc:jivqweomyex5wucszpqhcmqf/app.bsky.feed.post/3n53gnoocq22o",
-        "cid": "bafyreicsu6xgrc2554te2kgj5adhtyweetuuhhpu22cicw3nbay6m4hqhm"
+        "uri": "at://did:plc:m23c5tbndxblqyi34kjgtauv/app.bsky.feed.post/3n53n47f6x22g",
+        "cid": "bafyreieg2yrimz3fxmebgskwtvexuzoteyvp5cf7ghixd7jwqtzpcl7seu"
       },
       {
-        "author": "cathyglass.bsky.social",
-        "text": "Boo!",
-        "likes": 0,
-        "uri": "at://did:plc:cgx4kdsqn7avj53cc2nlt3mu/app.bsky.feed.post/3n53a4vpk222f",
-        "cid": "bafyreigri6ihdt7aj366uvc6gvspagodcfmuvdhudrqccjh3n2ndb6axfy"
+        "author": "4boysnana.bsky.social",
+        "text": "Amazing how GOP actually can get shit done as they are losing the majority. This is the hardest they\u2019ve worked in 2 years. Imagine what may have been passed if they had done their job instead of kissing Trumps butt. Disgusting! Infuriating!",
+        "likes": 1,
+        "uri": "at://did:plc:dkkjk36p5jbopdnkimu4bih4/app.bsky.feed.post/3n53mo3c4ns2x",
+        "cid": "bafyreie2mru3twwziu2wtf5sc7rp2hg3r353hd26qcryrqvzs4wqeltwka"
       },
       {
-        "author": "grimaldi.tv",
-        "text": "Down 14, four TDs, division clinched anyway. Josh Allen didn't have a game, he dragged Buffalo into January by himself.",
-        "likes": 0,
-        "uri": "at://did:plc:bhci7om25qb6ae63dgccrbyw/app.bsky.feed.post/3n53gty5u2a26",
-        "cid": "bafyreidqpdfd2sp3iakkkmjp6ykawfb2mupobxfaewqij6ze5oezcdwn4m"
+        "author": "whoopsbuni.bsky.social",
+        "text": "I like how these are all caveated with \u201csent to Trumps desk\u201d because we all\nknow he is very likely to veto them purely because he\u2019s a pathetic, thin skinned man-baby waving his tiny, impotent dick around.",
+        "likes": 1,
+        "uri": "at://did:plc:a5fgqebaqcwwcua62pr5bpwi/app.bsky.feed.post/3n53tq52lns2y",
+        "cid": "bafyreieufplqojmu5zg7tyl7a42g5mhhkskiimut63fioz57mp32aekxla"
       },
       {
-        "author": "katherinemary.bsky.social",
-        "text": "Yes!! \ud83d\udc4f",
+        "author": "jake200.bsky.social",
+        "text": "Before this is renewed again in six months (by Democrats), let's see some proof that it actually produces results. That is, which spies and traitors have been exposed using this tool since January 2025?? Be specific. Don't accept excuses of national security to prevent getting classified information",
+        "likes": 1,
+        "uri": "at://did:plc:6td62g32ukfv7y36azjh47l4/app.bsky.feed.post/3n542yrnifk24",
+        "cid": "bafyreigze5h262qowbhuagsli6ojyiitu4wwdt75iw7v3edbpvpq5i6rxu"
+      },
+      {
+        "author": "jake200.bsky.social",
+        "text": "You wanna catch spies and traitors? Simple! Just get rid of Trump appointees. They're not there for the U.S. They're there for themselves and their handlers.",
+        "likes": 1,
+        "uri": "at://did:plc:6td62g32ukfv7y36azjh47l4/app.bsky.feed.post/3n542ulgwmk24",
+        "cid": "bafyreibzvhtbjhjnn2bdrd5bm5gyw62fflt5f56mmjajrtbnxur5qhl3xi"
+      },
+      {
+        "author": "aldamar.bsky.social",
+        "text": "Pretty sure he\u2019s not too concerned about catching spies. Call it a hunch. \ud83d\ude0f",
+        "likes": 1,
+        "uri": "at://did:plc:2vcuvqfahl33aeujhkp52krf/app.bsky.feed.post/3n543bjirqc2v",
+        "cid": "bafyreiesnomevp7vcjbyyzk23nltqel4mtz4x7cwquifxp6dkrcxde7u5u"
+      },
+      {
+        "author": "webrant.bsky.social",
+        "text": "\u201cAny renewal of this flawed surveillance law must include real reforms.\u201d - Sen. Ron Wyden\n\n\"The bill extends the FISA program for the short term, through June 17, 2027. That means lawmakers will have to revisit the issue next year in a Democratic-controlled Congress.\"\n\nbsky.app/profile/apne...",
         "likes": 0,
-        "uri": "at://did:plc:22w4xuatznlr2a65xslrqebv/app.bsky.feed.post/3n53br73pzs2r",
-        "cid": "bafyreigj5l5f6mkmyslesvwfc2yxisztopknd3wvufltrhbrzkkb5iipcy"
+        "uri": "at://did:plc:timiwni3hj3wxgjz3honwdkj/app.bsky.feed.post/3n54gmadwt227",
+        "cid": "bafyreifo74zhcnptyts5yx77bmym7a22obmk4rmapbeqlylr4sth5enhnu"
+      },
+      {
+        "author": "dailynestnews.bsky.social",
+        "text": "A short-term renewal only pushes the bigger privacy debate down the road \u2014 Congress will have to face the same arguments again soon.",
+        "likes": 0,
+        "uri": "at://did:plc:7qyhl7dux7zwo66xr5qk3pcx/app.bsky.feed.post/3n54dbkipmk2h",
+        "cid": "bafyreifsjhxnpyjoamyr3ua7c56rjqf6zdjiarbmz6edpxyjqgqrrcngce"
       }
     ]
   },
@@ -547,7 +848,7 @@
       {
         "author": "philplait.bsky.social",
         "text": "Normally you'd need safe search turned off to see that",
-        "likes": 10,
+        "likes": 11,
         "uri": "at://did:plc:6zp4cfbvk6cqi7vf6gzb7ayy/app.bsky.feed.post/3n4zwq52gzs2h",
         "cid": "bafyreiczmcm2ddpa5ouya7jcwk47m77fffbqa4opgk3j6hkyqrvoq3ydba"
       },
@@ -561,7 +862,7 @@
       {
         "author": "bowlerhatscience.org",
         "text": "",
-        "likes": 5,
+        "likes": 6,
         "uri": "at://did:plc:djtkxvmhxh4reyeenuu7w6n5/app.bsky.feed.post/3n4zwpzhkbk2l",
         "cid": "bafyreihkx5x5fs4rot3zqqia734l7q6sv5mtv7zvb4ntmlp2qxay33pc7q"
       },
@@ -604,64 +905,64 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n52pqko4jj2i",
-    "cid": "bafyreidfsqq5s623sgnb6ucarfwtuefsbgxx4hfiqcwojohjvjpklelawm",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n53h7zr7ii24",
+    "cid": "bafyreifkqczfhe22wzvhd5rm7yzjr2ouqm7gj57grlfsus4jtqaa2s3era",
     "author": "apnews.com",
-    "created": "2026-12-20T00:00:15Z",
-    "text": "A new land mammal has been identified in the U.S. for the first time in over 80 years. Here\u2019s everything you need to know about it.",
-    "likes": 127,
-    "reposts": 19,
+    "created": "2026-12-20T07:00:30Z",
+    "text": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers.",
+    "likes": 45,
+    "reposts": 16,
     "replies": 7,
-    "url": "https://bsky.app/profile/apnews.com/post/3n52pqko4jj2i",
+    "url": "https://bsky.app/profile/apnews.com/post/3n53h7zr7ii24",
     "comments": [
       {
-        "author": "marvbeatty.bsky.social",
-        "text": "I, for one, welcome our new shrew overlords.",
+        "author": "onemoney.bsky.social",
+        "text": "Democrats who cooperated with Ted Cruz and Donald Trump to make this horrible legislation become law should be ashamed of themselves. Maybe Trump will give them a pen at the signing ceremony. The money only became a problem when it started going to young black men. No cap on anyone else's earnings.",
+        "likes": 15,
+        "uri": "at://did:plc:ec5fk244amqdrnisdbijcjhv/app.bsky.feed.post/3n53hjpnwe22w",
+        "cid": "bafyreiaxebdfnf7p3ijreq6hhavzqtuaw645fnaceyimsbhze3o2bb5gga"
+      },
+      {
+        "author": "jamesfromqueens.bsky.social",
+        "text": "Wow so glad Congress has their finger on the pulse.",
+        "likes": 6,
+        "uri": "at://did:plc:gtr72olvkjjxtmhxqmbqcdim/app.bsky.feed.post/3n53jvikh7s24",
+        "cid": "bafyreifostopbggq7d622nvkbppqstdkg3lwq5ah53trn7bfoa52l2xvpq"
+      },
+      {
+        "author": "kitncaboodle.bsky.social",
+        "text": "But coaches can still do whatever the  fuck they want.",
+        "likes": 4,
+        "uri": "at://did:plc:l2w2iwtjyteegqzp7yfdzenk/app.bsky.feed.post/3n53rolmxyc22",
+        "cid": "bafyreigervpzvsq5rpnsw5gmtcdhjxy2djx2qappthmspdoy6pytfccqqa"
+      },
+      {
+        "author": "lokis222.bsky.social",
+        "text": "The US government is guilty of mass social murder, extreme domestic sociocide and international crimes against humanity, including genocide.\n\nHold them accountable. The Nuremberg Nazi trials set the precedent. It is the baseline punishment for scum like this.",
+        "likes": 2,
+        "uri": "at://did:plc:g3l7lw3grjii5g6kj5hsikmd/app.bsky.feed.post/3n53jrxgdhs2t",
+        "cid": "bafyreibpawjtrcgk62mxg5vcrd3p6kyzzw343gp6sgwkc75vsyal3f6ua4"
+      },
+      {
+        "author": "scotclose.com",
+        "text": "The party of small government.",
         "likes": 1,
-        "uri": "at://did:plc:p3g25fg6ygwx223pqpinojy2/app.bsky.feed.post/3n52vmvhu3s2x",
-        "cid": "bafyreiepfuw7img3f57h3dnwwyz3usskmygcr7gvsnvjof2vjd6doe6oym"
+        "uri": "at://did:plc:zkdpimeiguooeykptrbq7sn3/app.bsky.feed.post/3n5433aotu222",
+        "cid": "bafyreif7ssr6q74uptemn3yxzs3qefnkvfjez2k45tvhps7no4iux4k7cm"
       },
       {
-        "author": "deadeyedbirdman.bsky.social",
-        "text": "that's not a new animal, that's a paperclip",
+        "author": "98step98.bsky.social",
+        "text": "White supremacy bill.",
         "likes": 1,
-        "uri": "at://did:plc:gkz424tepwlbtt6s6kq7cpfi/app.bsky.feed.post/3n52ptbqyjc2p",
-        "cid": "bafyreidtd65xtwo4pijupukpkwmr4lfnzkz7bqn6ybuygnrn3u3bvpycqe"
+        "uri": "at://did:plc:xvqjotuqmtuu52hdbj526ypl/app.bsky.feed.post/3n53zrcqrek2e",
+        "cid": "bafyreiggpqgfytscftd2jt3ioe4bi6kywh5a3tmgxltpx4tongijafwifm"
       },
       {
-        "author": "webrant.bsky.social",
-        "text": "\"McCain, 56, says she first caught the shrew accidentally in an insect trap in 2012.\"\n\n\u201cThe insect traps are designed so mammals wouldn\u2019t go in them, but these were so small that they went in and were preserved with the insects,\u201d she said.\"",
-        "likes": 0,
-        "uri": "at://did:plc:timiwni3hj3wxgjz3honwdkj/app.bsky.feed.post/3n52schzeis27",
-        "cid": "bafyreiclbqiekk4l4vwa2q2q36g3qia4ngbph5hd7mfekkj5hnefk665im"
-      },
-      {
-        "author": "lovecircle.bsky.social",
-        "text": "We are all related-mammal power!!!!!",
-        "likes": 0,
-        "uri": "at://did:plc:lzdhkivkmtpz3ehmd6u43ffp/app.bsky.feed.post/3n52tmyb37s2b",
-        "cid": "bafyreif5u2edbtkk6mmogage3yuwgxteybw7iho4wf4nlwjekx4kkypbv4"
-      },
-      {
-        "author": "libertyandsideeye.bsky.social",
-        "text": "In 2016, scat tracking revealed an odd pile of shit: orange complexion, scabby hands, comb-over and a diaper-stuffed badonkadonk.\n\nIt was Trump.\n\nNow scientists have discovered a shrew, America\u2019s first new land mammal in 80+ years.\n\nFinally, a welcome addition to the ecosystem. \ud83d\udc40\n\n#Satire",
-        "likes": 0,
-        "uri": "at://did:plc:k5leknxvuf3v6qnspklwlowp/app.bsky.feed.post/3n52ribm5ds2u",
-        "cid": "bafyreihw3ye6frohb22gtqiodgqt5xld5x6j6k5wztucvcnvztz5auwzmq"
-      },
-      {
-        "author": "dailynestwire.bsky.social",
-        "text": "A new mammal smaller than a nickel is a lovely reminder that there is still plenty left to discover close to home.",
-        "likes": 0,
-        "uri": "at://did:plc:cy5qhnijfxbpgll55tvplnsh/app.bsky.feed.post/3n52wrsc5a226",
-        "cid": "bafyreigmf6fiwwrmubsqoqf4wbcp6hwnxyyyp6jmmybwhmg3hohif5fwmi"
-      },
-      {
-        "author": "dennis-see-sea.bsky.social",
-        "text": "that's a terrible photo- it looks like someone emptied a coat pocket and pulled out a nickel, a paperclip, and some lint.",
-        "likes": 0,
-        "uri": "at://did:plc:3xgmrgh73heuq4f7jxvd2gqy/app.bsky.feed.post/3n52zxhuxzs2q",
-        "cid": "bafyreiesgi3qcjnkczjyy52pcbud5jz4fwpamwcs55nlroxt63e743h7t4"
+        "author": "nilscoreboard.bsky.social",
+        "text": "For context on the bill's ~$48.8M/yr direct athlete-pay cap (CBS Sports): in FY2025 EADA filings, $48.8M exceeds the entire athletic revenue of 32 of 60 Group of Six FBS schools (median $47.0M) and equals 37% of the Big 12 median ($130.7M) vs 24% in the SEC ($204.9M).",
+        "likes": 1,
+        "uri": "at://did:plc:g4qdvturpq7khan3dal3qsqk/app.bsky.feed.post/3n54hkwct2c2a",
+        "cid": "bafyreie2feu2ek4mtzvtuae7hpmii2nmtjyatagyuintyngyurnga2ptfm"
       }
     ]
   },
@@ -672,7 +973,7 @@
     "author": "thebethocracy.bsky.social",
     "created": "2026-12-19T19:20:19.683Z",
     "text": "YAYAYAYAYAYAY!!! It is completely done! If you talk to me in real life, you know the depth of shit I\u2019ve waded through while trying to finish this degree. A year ago I had all about given up because of everything going on in my personal life. But here we are!",
-    "likes": 27,
+    "likes": 29,
     "replies": 7,
     "url": "https://bsky.app/profile/thebethocracy.bsky.social/post/3n52a3yssm22h",
     "comments": [
@@ -691,6 +992,20 @@
         "cid": "bafyreigj5dxini4k4fknzrg4fw37xt3347fukhkncqls4ug3svpnly3ngu"
       },
       {
+        "author": "azmazing1.bsky.social",
+        "text": "Congratulations !",
+        "likes": 1,
+        "uri": "at://did:plc:nr2yxhzt4z5neps5ixif75jj/app.bsky.feed.post/3n52ihrtp6c2w",
+        "cid": "bafyreihjt4pwsqctjwckegdrqgfoulgqo6kvtwd4hrxzva3vd72fnmcnxq"
+      },
+      {
+        "author": "lizsteen.bsky.social",
+        "text": "Congratulations!!!!",
+        "likes": 1,
+        "uri": "at://did:plc:ilvkcytucknirg3uckczdgkw/app.bsky.feed.post/3n53hno2h5s2s",
+        "cid": "bafyreifwb2tu36ewyx2tcvqemvolt3czeq6qfg2s3bfvp2iiv66ticfhcu"
+      },
+      {
         "author": "jessiedugan.bsky.social",
         "text": "Congratulations, Beth!!",
         "likes": 1,
@@ -705,20 +1020,6 @@
         "cid": "bafyreia7d2njch76nrswgepqpv2bvq3m322m6k5rz7fzmsj723gdjnbosa"
       },
       {
-        "author": "azmazing1.bsky.social",
-        "text": "Congratulations !",
-        "likes": 0,
-        "uri": "at://did:plc:nr2yxhzt4z5neps5ixif75jj/app.bsky.feed.post/3n52ihrtp6c2w",
-        "cid": "bafyreihjt4pwsqctjwckegdrqgfoulgqo6kvtwd4hrxzva3vd72fnmcnxq"
-      },
-      {
-        "author": "lizsteen.bsky.social",
-        "text": "Congratulations!!!!",
-        "likes": 0,
-        "uri": "at://did:plc:ilvkcytucknirg3uckczdgkw/app.bsky.feed.post/3n53hno2h5s2s",
-        "cid": "bafyreifwb2tu36ewyx2tcvqemvolt3czeq6qfg2s3bfvp2iiv66ticfhcu"
-      },
-      {
         "author": "jessicapancakes.bsky.social",
         "text": "yeah boyeeeeeee",
         "likes": 0,
@@ -729,211 +1030,85 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:yfjyxzzvqhjzkz6wtdxggmgd/app.bsky.feed.post/3n4y2feq5jk2t",
-    "cid": "bafyreies72dodyl2xvk22xogsqjz6ewjsgek7o3cpomngzatpfeptzfvl4",
-    "author": "reuning.bsky.social",
-    "created": "2026-12-18T22:32:52.244Z",
-    "text": "None of this strikes me we excessively vague? Except maybe the strengthen workers rights.\n\nSometimes I don't know what people actually want Democrats to do.",
-    "likes": 12,
-    "reposts": 2,
-    "replies": 7,
-    "url": "https://bsky.app/profile/reuning.bsky.social/post/3n4y2feq5jk2t",
-    "comments": [
-      {
-        "author": "banditelli.org",
-        "text": "we both want leadership to step back and also want them to do exactly what we want.",
-        "likes": 4,
-        "uri": "at://did:plc:555c53zqgqs55yh6gvttf5uv/app.bsky.feed.post/3n4y2tpbgh22d",
-        "cid": "bafyreigbs7vdgam7qnycngq7eqg5guynyscmt5spbtjg2ie7reirdg4oyq"
-      },
-      {
-        "author": "danhon.com",
-        "text": "what do we want! specifics! when do we want them! at a measurable time, bounded to an achievable expectation, with demonstrated relevancy!",
-        "likes": 2,
-        "uri": "at://did:plc:okcllivvkleedwsmroggepzd/app.bsky.feed.post/3n4y2hfvqrs23",
-        "cid": "bafyreidqnygspw67hlxrr4lf7mb7rb5rh7hfqim4lthxhdo5lw5dbq4yjy"
-      },
-      {
-        "author": "paulrosenberg.bsky.social",
-        "text": "the ICE language is cringe, imho.",
-        "likes": 0,
-        "uri": "at://did:plc:xy5et7tjp2m5vcse6ky23v2x/app.bsky.feed.post/3n4ycmdfrhc2g",
-        "cid": "bafyreib77msmsi2w6akdz2brv6lwhvaht5dxxb4okxvxcw4lhe32itccre"
-      },
-      {
-        "author": "peter-donnelly.bsky.social",
-        "text": "could have said\n\n\"substantially raise minimum wage\"\n\nfor example\n\nif they raise it by 20c they can say they met their goal",
-        "likes": 0,
-        "uri": "at://did:plc:p2buedwf2qmha3gq6c54h234/app.bsky.feed.post/3n4y6ojqpzc2m",
-        "cid": "bafyreig75dtwqaixyxjc443zmogppiml77ct4ioy4dsfsaadjw3xd3nhj4"
-      },
-      {
-        "author": "townsquare.bsky.social",
-        "text": "It strikes me that much of this agenda is VERY similar to the UK Labour Party's when they took over in 2024!! \ud83d\ude0d\n\nI bet they're collaborating. @zohrankmamdani.bsky.social housing policy in NYC, for example, may be very similar to UK Housing policies for renters in an American context.",
-        "likes": 0,
-        "uri": "at://did:plc:ns2vq23sws2yeuuayhi5ky23/app.bsky.feed.post/3n4yau4wa222e",
-        "cid": "bafyreifvnt5oezrdxnebpcmevcgqx4pxxng2ayma5sdtomolbsub5p7u3y"
-      },
-      {
-        "author": "islandofreil.northsky.social",
-        "text": "Putting Trump and his minions under the jail?",
-        "likes": 0,
-        "uri": "at://did:plc:noha2e74cfelnxozqpuo7orp/app.bsky.feed.post/3n4ydaka63k2y",
-        "cid": "bafyreierdgipur7fkgk4oytctp6as2oym56rdxhrad3dtfhyp7kupirgye"
-      },
-      {
-        "author": "paulaptb.bsky.social",
-        "text": "Especially since Trump still wields a veto pen and they will need Republican votes to override that for any legislation",
-        "likes": 0,
-        "uri": "at://did:plc:3ihevpcfxdj34ycrcrgp44v4/app.bsky.feed.post/3n4ycjq2nsc25",
-        "cid": "bafyreigdndcqvivlgtnpzitisw2ioiibrmj737q6dvmrqeg7llf3bdiozi"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n52ryixydb22",
-    "cid": "bafyreiccfudmzv6yahthz6laytltvjedevjcrw6ta5ryxfsjertoj4yosy",
-    "author": "apnews.com",
-    "created": "2026-12-20T00:40:29Z",
-    "text": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff.",
-    "likes": 28,
-    "reposts": 2,
+    "uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n547nfuzdk2z",
+    "cid": "bafyreifbcctf3jiethcmm4by4ite3w6lg6k4pnjiekkaqjugnbzinzkqfu",
+    "author": "aflcio.org",
+    "created": "2026-12-20T14:17:29.47707156Z",
+    "text": "We are deeply disappointed to see Congress pass the Protect College Sports Act and deliver this blow to college athletes.\n\nWe\u2019ll stand with athletes as they continue to organize for the rights and protections they deserve. https://bit.ly/4a9Oo70",
+    "likes": 89,
+    "reposts": 32,
     "replies": 6,
-    "url": "https://bsky.app/profile/apnews.com/post/3n52ryixydb22",
+    "url": "https://bsky.app/profile/aflcio.org/post/3n547nfuzdk2z",
     "comments": [
       {
-        "author": "josephrusso.bsky.social",
-        "text": "What is the payroll comparison?",
-        "likes": 0,
-        "uri": "at://did:plc:uswssia5nq6fp532zltexofh/app.bsky.feed.post/3n52tmybyjc2j",
-        "cid": "bafyreif6vl55qo5ofxawnhmlwib6hntjvj23stlyut63kptdewi4avy47e"
-      },
-      {
-        "author": "wrecked9n76e.bsky.social",
-        "text": "This dork is gonna get pummeled in the big leagues",
-        "likes": 0,
-        "uri": "at://did:plc:ptee5lriz25tg5axau3nr6kz/app.bsky.feed.post/3n52s2o75322n",
-        "cid": "bafyreihne4xjolxzaxlbgskewjh3uhps4pnliikgze3apaxpfgu4k76kqy"
-      },
-      {
-        "author": "slownomaguy.bsky.social",
-        "text": "And when they ditch the conference championships and add teams to the playoffs we can look forward to even more lopsided and predictable outcomes.  If the CFP thinks they can replicate March Madness, guess again.",
-        "likes": 0,
-        "uri": "at://did:plc:oeo7mgweaopvmn7b4dziew4c/app.bsky.feed.post/3n52s7n4mgc2j",
-        "cid": "bafyreidijkmzomyemodz4qwyskmoycaetwjgmqxdqixg2mouujcp2horgy"
-      },
-      {
-        "author": "theblobert.bsky.social",
-        "text": "Begging the question: Why TF was Boise State invited?",
-        "likes": 0,
-        "uri": "at://did:plc:knnuwb4gbbwt36gwnaq6fdug/app.bsky.feed.post/3n52s7evels2i",
-        "cid": "bafyreieaoc4mu2cddu2pal6pvbmfyhc3cpq5owjljzy7dqf4djdsdiulci"
-      },
-      {
-        "author": "bypass1.bsky.social",
-        "text": "Three Manning-to-Wingo touchdowns and 143 rushing yards from Cooper is a lot for any defense to absorb. Was Wingo winning every matchup, or did Boise State keep leaving him in single coverage?",
-        "likes": 0,
-        "uri": "at://did:plc:gckqcpowadte6qilu4ckvzyk/app.bsky.feed.post/3n52xgdy5v22m",
-        "cid": "bafyreihxwpu34k5mtrwly52uubgvii2erelytldezlpb7vlxu4wi2dhq7i"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n52t3sznhw2d",
-    "cid": "bafyreihi6ie6xvg7yv6q7pmurzcf7makllqlwwoinlo2fcewuvovui22si",
-    "author": "apnews.com",
-    "created": "2026-12-20T01:00:14Z",
-    "text": "The June earthquake survivors dug each other out of the rubble \u2014 without help from their government.",
-    "likes": 84,
-    "reposts": 19,
-    "replies": 5,
-    "url": "https://bsky.app/profile/apnews.com/post/3n52t3sznhw2d",
-    "comments": [
-      {
-        "author": "handofthekingz.bsky.social",
-        "text": "Where was Marco Rubio and the Trump administration.  Arent we the current sovereign power in Venezuela.  Or are we there just to steal oil ?",
-        "likes": 4,
-        "uri": "at://did:plc:hnrf235glgchsko36bxmk75h/app.bsky.feed.post/3n52tjwvc5c2b",
-        "cid": "bafyreihp6agiesg5bqjhkhoeyqcb5lxbtnsj3sub75iwkonesesb46g3pi"
-      },
-      {
-        "author": "theogleveller.bsky.social",
-        "text": "Yep, so much for helping Ven. These people r living in tents. Great job SArussianassetthief, 47 Admin, PMCs involved, the army unit (who are headed to Cuba now) and the congress and house (like Salazar).",
+        "author": "hubbardsellers.bsky.social",
+        "text": "Per the AFL-CIO, the college sports bill now headed to Trump's desk gives the NCAA an antitrust exemption that restricts athletes' collective bargaining. Coaches get multimillion-dollar buyouts. Players get told to be grateful. Flag on the play: unsportsmanlike conduct.",
         "likes": 1,
-        "uri": "at://did:plc:mxnvvit4wve3xhftwe327dvn/app.bsky.feed.post/3n52u5kmfas2f",
-        "cid": "bafyreih2a4o3do32chaczrrnr75rr66qjan63cbckdsb5dprcwvqrdw5oq"
+        "uri": "at://did:plc:h6vxybzrb5t4mrmaaegeyr57/app.bsky.feed.post/3n547sjwnh22j",
+        "cid": "bafyreihyiuhnf6b6rzbkenbxpgplcr3y6qdnhswsvelp3qqwcckoy6u4ae"
       },
       {
-        "author": "agrap.bsky.social",
-        "text": "Me nephew Diego Ramirez was rescued after 10 hours by his father, mother some law enforcement from the area, and neighbors using bare hands and basic household tools. Thank God he is doing better now, but we cannot simply blame the government for a natural disaster of such extraordinary magnitud.",
+        "author": "stef47.bsky.social",
+        "text": "We have one and a half major parties \nthat are clearly anti-worker. And we fired \nthe last president who was \nthe best workers president since FDR.\ufffc",
         "likes": 0,
-        "uri": "at://did:plc:slo5kent35npws6g67m3c7os/app.bsky.feed.post/3n52zjengm22u",
-        "cid": "bafyreihdvbw5ov4uxzowy5zcsfgln5b3vls5lolgpjbtaqioeq3a3t43su"
+        "uri": "at://did:plc:xxzigk6cayt34rori5hwstmy/app.bsky.feed.post/3n54pckigjc2w",
+        "cid": "bafyreibev6tjbetldq2ccm2cmrrizxrlzkx7jemnyjtpmngogjqaiamwr4"
       },
       {
-        "author": "heyrube.bsky.social",
-        "text": "Coming to a blue state near you",
+        "author": "60194.bsky.social",
+        "text": "Right",
         "likes": 0,
-        "uri": "at://did:plc:nyxugcwbovqwvmmotpa7cdtn/app.bsky.feed.post/3n52tgfg2wc2j",
-        "cid": "bafyreibf37klf3x5dfh3dqe7xk4fgchbkudwwoy3z4b4dj7chaleblc5jy"
+        "uri": "at://did:plc:pturiycmkweciyoxkx23kq2l/app.bsky.feed.post/3n54caxaug22h",
+        "cid": "bafyreibfklmvuyylkmi3zwja7oiwifenvbdx25cns664ylwbqm6sw3abvm"
       },
       {
-        "author": "globalnewsdaily24.bsky.social",
-        "text": "Survivors digging each other out with no government help says everything about both community resilience and state failure.",
+        "author": "suzannecummins.bsky.social",
+        "text": "bsky.app/profile/jona...",
         "likes": 0,
-        "uri": "at://did:plc:bgtnlu7rqigmussyf3hngn2k/app.bsky.feed.post/3n52x3pt4ls2c",
-        "cid": "bafyreie2pubnukh6veng5lan37hig2ntgvqomsfjctervavy5ejic777ve"
+        "uri": "at://did:plc:hqjtf43v37zrzcmvbify4qmt/app.bsky.feed.post/3n54jomy6222x",
+        "cid": "bafyreid4jn6or4oacov7ykwzfigeo5ymh3xzipj4al2ner54mzyovgupz4"
+      },
+      {
+        "author": "crimepower.bsky.social",
+        "text": "The labor question is the core of it \u2014 if athletes generate the revenue but are barred from organizing like other workers, that is a deliberate carve-out, not an accident of amateurism. Courts will likely be asked to test it.",
+        "likes": 0,
+        "uri": "at://did:plc:ddazrzhc3spm3bs7fit6egor/app.bsky.feed.post/3n54mskiync2u",
+        "cid": "bafyreiepph3hw3zm5ohpcon47h2ify7uxoj63fafivyt4qors7dhtuujvq"
+      },
+      {
+        "author": "johnny2hats.bsky.social",
+        "text": "Can you also publicly pressure the Dems who voted for it rather than continuing to endorse them?",
+        "likes": 0,
+        "uri": "at://did:plc:3ntz2jcnfeoxhyv57r5jcgcy/app.bsky.feed.post/3n54gna6pfs2v",
+        "cid": "bafyreif2gpkgygltohgyexlkvogsgcdabndljgogankgmdbizsoscqctky"
       }
     ]
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n53c6gwat52k",
-    "cid": "bafyreibdibiw7cvnzxpuwpji2dhly6ptszcymcntepflg4kgibndedw2j4",
-    "author": "apnews.com",
-    "created": "2026-12-20T05:30:08Z",
-    "text": "Ohio's Supreme Court on Saturday upheld the state's ban on gender-affirming care for minors, overturning a lower-court ruling that found it unconstitutional.",
-    "likes": 24,
-    "reposts": 12,
+    "uri": "at://did:plc:hz3thvwswybpm2jskkwl4hgv/app.bsky.feed.post/3n527suwxm223",
+    "cid": "bafyreibur6voyqml57ayw6ffjgbg4qf72cskz24lrehjypfhq5jjklohpa",
+    "author": "maciekhamela.bsky.social",
+    "created": "2026-12-19T19:15:13.640Z",
+    "text": "Russia's GRU reportedly blew up Serbia's Prva Iskra plant, leaving over 1,700 casualties (!) and Poland's Nitro-Chem as Europe's only major TNT producer. Amid a rearmament rush, Russia is killing people in the middle of Europe, and we're still debating which Russians to ban from the EU. Astonishing.",
+    "likes": 83,
+    "reposts": 21,
     "replies": 5,
-    "url": "https://bsky.app/profile/apnews.com/post/3n53c6gwat52k",
+    "url": "https://bsky.app/profile/maciekhamela.bsky.social/post/3n527suwxm223",
     "comments": [
       {
-        "author": "texohnyil.bsky.social",
-        "text": "Small government unless the right disagrees. Personal freedom unless the right disagrees. The deficit matters unless the right perpetually worsens it. So tired of the dumpster fires Republicans create with culture wars. GET THE FUCK OVER TRANS KIDS. You cannot legislate them out of existence.",
-        "likes": 11,
-        "uri": "at://did:plc:dsu6skcjaaqjh3scnxff3uwq/app.bsky.feed.post/3n53cl42cmk2z",
-        "cid": "bafyreiadrykkk3g67dhzctiyj2c7b6lombkjj4umh4ofvfiswrpahu2c5u"
+        "author": "nickwray.com",
+        "text": "And Farage, Trump on this...hello?",
+        "likes": 2,
+        "uri": "at://did:plc:awtonwo522vfo5smszwj6muj/app.bsky.feed.post/3n52cna5oac2k",
+        "cid": "bafyreig4gczhstt7tv6vrgirq55hr5nf6xekyfpqfcuob4stmjgykxjjmq"
       },
       {
-        "author": "drazowsky.bsky.social",
-        "text": "The number of intolerant Ohioans is staggering.",
-        "likes": 3,
-        "uri": "at://did:plc:t6u6snx2yb5upvy4cux75sw7/app.bsky.feed.post/3n53cvvzhxk2a",
-        "cid": "bafyreidxfk65ka5ck4jvtb3ikavwrtrzjwqeby3mes6s6gbhme33nixkqm"
-      },
-      {
-        "author": "dixonmaiass.bsky.social",
-        "text": "So no more TRT?",
+        "author": "petros-blogpoesie.wsocial.eu",
+        "text": "\u2026das h\u00f6rt sich gar nicht gut an",
         "likes": 0,
-        "uri": "at://did:plc:yw3t722umvudjlvm3zzgdx5j/app.bsky.feed.post/3n53caiur5c2p",
-        "cid": "bafyreib26evmaagi3vmo4m5ga6tcwn6h67bj7qhz4fpdicerbxeudczstq"
-      },
-      {
-        "author": "tomsellacar.bsky.social",
-        "text": "The law does not apply to those people who were already receiving gender affirming care prior to the it's passage.\n\nsouthernequality.org/oh/",
-        "likes": 0,
-        "uri": "at://did:plc:o5w3qkivau2wvphfwqbjja6j/app.bsky.feed.post/3n53jhag75c2n",
-        "cid": "bafyreigymdublj6zbtcvkpz5gjuockwoggok3lij7rdrewosamkci4od7i"
-      },
-      {
-        "author": "whoopsbuni.bsky.social",
-        "text": "But their freedom\u2026",
-        "likes": 0,
-        "uri": "at://did:plc:a5fgqebaqcwwcua62pr5bpwi/app.bsky.feed.post/3n53hm6iuq22y",
-        "cid": "bafyreiba7a3jnfisqd73ou62ukopcfbx2p3oiiw4j7rql2uwflgrpus3nu"
+        "uri": "at://did:plc:kxe4dssiesii4qwkdxys6wex/app.bsky.feed.post/3n53vpflwjc2x",
+        "cid": "bafyreieu74l4dy5k7nrivmsdovbjmucpuc3f5sh4dpi2vl7lruegngtnim"
       }
     ]
   },
@@ -944,7 +1119,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-19T19:22:05.138Z",
     "text": "People who love pets who don't like them are fascinating to me because they know they're pouring love into a creature that genuinely is apathetic to them or outright dislikes them, but it just doesn't matter. I'm not sure if that says something about them or humanity but I'm sure it is profound.",
-    "likes": 13,
+    "likes": 14,
     "reposts": 2,
     "replies": 5,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n52a75ew3s22",
@@ -993,14 +1168,14 @@
     "author": "komaniecki.bsky.social",
     "created": "2026-12-19T02:02:00.094Z",
     "text": "We always hear about administrative bloat in academia but this is absolutely ridiculous (source in next post)",
-    "likes": 49,
+    "likes": 51,
     "replies": 4,
     "url": "https://bsky.app/profile/komaniecki.bsky.social/post/3n4yg3dc4cs2w",
     "comments": [
       {
         "author": "komaniecki.bsky.social",
         "text": "\"Most administrative jobs at most colleges and universities have now been taken over by a professional managerial class, people with little or no teaching experience who spend their days building their resumes so that they can climb the administrative ladder.\"",
-        "likes": 40,
+        "likes": 41,
         "uri": "at://did:plc:bjyv5zs7jfrfffzvaunemzer/app.bsky.feed.post/3n4yg3fs5tk2w",
         "cid": "bafyreib34wys55j5usrp7gr672atvss3ti7zuytuxf75333otdzvg7ocuy"
       },
@@ -1024,48 +1199,6 @@
         "likes": 0,
         "uri": "at://did:plc:bhkid3okwaux2xp2raa2fbpu/app.bsky.feed.post/3n4yhu7y25k2a",
         "cid": "bafyreiasoxj4ngifj7pwbwxemskeizxcbicshao26oa7kh2nqazsldbcuy"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n53fzluawa2h",
-    "cid": "bafyreibktyy6nzsoeysfahpvuvmbqfmjscsptzs3ac7azvkrfq7iejsvgy",
-    "author": "apnews.com",
-    "created": "2026-12-20T06:39:01Z",
-    "text": "The Senate confirmed more than 100 of President Donald Trump\u2019s executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year.",
-    "likes": 43,
-    "reposts": 18,
-    "replies": 4,
-    "url": "https://bsky.app/profile/apnews.com/post/3n53fzluawa2h",
-    "comments": [
-      {
-        "author": "libertyandsideeye.bsky.social",
-        "text": "The incoming Congress should scrutinize every one of these appointments, including their financial interests and conflicts of interest.\n\nThe American people voted to change the balance of power, not give the outgoing majority a clearance sale on public offices. \ud83d\udc40\n\n#USIN #INVESTIGATE",
-        "likes": 14,
-        "uri": "at://did:plc:k5leknxvuf3v6qnspklwlowp/app.bsky.feed.post/3n53gm2puic2h",
-        "cid": "bafyreicjaiqb42prtd37z4xizcvkqedo24reuvsn6lhfq5vv2qq5nzxhay"
-      },
-      {
-        "author": "bachlvrdwb.bsky.social",
-        "text": "Those weren't confirmations; those were landmines, time bombs, and staked pits.",
-        "likes": 1,
-        "uri": "at://did:plc:xderqmaw47uemafnqu4t5ski/app.bsky.feed.post/3n53g5fztxk2p",
-        "cid": "bafyreigkky2kqur2pmymunrklwvfdstm4dgj5otwx3myeuo5sh7z7ldi4i"
-      },
-      {
-        "author": "lokis222.bsky.social",
-        "text": "The US government is guilty of mass social murder, extreme domestic sociocide and international crimes against humanity, including genocide.\n\nHold them accountable. The Nuremberg Nazi trials set the precedent. It is the baseline punishment for scum like this.",
-        "likes": 0,
-        "uri": "at://did:plc:g3l7lw3grjii5g6kj5hsikmd/app.bsky.feed.post/3n53jtffkl22t",
-        "cid": "bafyreighcatrh6m7dwsmnrvqqw2gb54z76n6w275nhizzmyii7u43x6qra"
-      },
-      {
-        "author": "noellenews01.bsky.social",
-        "text": "\ud83d\ude23",
-        "likes": 0,
-        "uri": "at://did:plc:4i7egefffqj5ju5cnxj4ulk2/app.bsky.feed.post/3n53gwdigos2i",
-        "cid": "bafyreia3xrpkrui52ec5ufbkewhtj4z6kqnnvsg4n774saejxzou7zwvee"
       }
     ]
   },
@@ -1112,43 +1245,43 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n52xjhhkt424",
-    "cid": "bafyreiarlkvisgs6gr34yeo6w4p76i37qwdqkmqeqk4pmd474e4bgzubga",
-    "author": "apnews.com",
-    "created": "2026-12-20T02:19:27Z",
-    "text": "The Milwaukee Bucks were fined $15 million and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer's signing of Gary Trent Jr., the NBA said.",
-    "likes": 31,
-    "reposts": 7,
+    "uri": "at://did:plc:siy7wymxwwwf2zqilmb24os5/app.bsky.feed.post/3n54criphis2p",
+    "cid": "bafyreihhmx3ngsmfhhz7dvgae7nmmxidv5a4bkasjxyemummnbzimgo32u",
+    "author": "themedievaldrk.bsky.social",
+    "created": "2026-12-20T15:13:27.956Z",
+    "text": "a.y.f.k.m.\nwhy? why isn't the hyperscaling automation of digital crime the top, the TOP of Interpol, UN, every. single. nation's agenda?? Just shut it down, use every. single. legislative and judicial lever to do so w/full enforcement.",
+    "likes": 32,
+    "reposts": 15,
     "replies": 4,
-    "url": "https://bsky.app/profile/apnews.com/post/3n52xjhhkt424",
+    "url": "https://bsky.app/profile/themedievaldrk.bsky.social/post/3n54criphis2p",
     "comments": [
       {
-        "author": "afelck.bsky.social",
-        "text": "Who is the idiot that allowed this to happen?? We want names!!",
-        "likes": 0,
-        "uri": "at://did:plc:kgot3asvedkwltvcbctwj67a/app.bsky.feed.post/3n536m4cm4c2k",
-        "cid": "bafyreib2d7lo4ba3zfxi5rkd6jtkrys7oi4ft4tnj3h3d7aruhzjrih7be"
+        "author": "themedievaldrk.bsky.social",
+        "text": "Like, I'm sorry, our entire, our ENTIRE society rests on The Digital being functional at this point, and it's not simply threatened, but under active, persistent, overwhelming attack on a daily, hourly basis and the ENTIRE global power structure shrugs.\n\nWTAF",
+        "likes": 14,
+        "uri": "at://did:plc:siy7wymxwwwf2zqilmb24os5/app.bsky.feed.post/3n54cu4dq4s2p",
+        "cid": "bafyreiguqse4oje6sepggtbrvpl6etfmaqkewl2a66i4aqaty2n74mk65u"
       },
       {
-        "author": "notabotalot.bsky.social",
-        "text": "Before anyone says, \"why did they do this for Gary Trent,\" it was actually to keep Trent AND pay other players without going over the salary cap. Keeping Trent on a low salary afforded more flexibility which they rewarded him for.\nStill, a horrible decision that will cost the team & the fans dearly.",
-        "likes": 0,
-        "uri": "at://did:plc:i52pqmyk3uwnijwckhsmoxk4/app.bsky.feed.post/3n52xzfings22",
-        "cid": "bafyreiaq2cfacavndi7tlkqpqjndfms4xxkewi4tbyxkkufbns7g27rqoa"
+        "author": "sonjadrimmer.bsky.social",
+        "text": "Wynkyn de Worde out of existence.",
+        "likes": 4,
+        "uri": "at://did:plc:ofzkhjyyh4kl4a35wxgmobmm/app.bsky.feed.post/3n54iyoun422u",
+        "cid": "bafyreifnqffm65dlp4pejvye5xy2273ssar4x2glnvitjppjtk2m5lvyre"
       },
       {
-        "author": "whistlingbatter.bsky.social",
-        "text": "they should have to relocate to Cincy.\nWe have an arena frozen in 1979 time ready for them",
-        "likes": 0,
-        "uri": "at://did:plc:cpmlqws22fkueh4phalwz4sz/app.bsky.feed.post/3n52xlwusec2t",
-        "cid": "bafyreihedilavvgbrn7uauw7gb7vqzoqn5bgb6o7rieccrxlsxaaxiojh4"
+        "author": "svanimpe.bsky.social",
+        "text": "'Personal data of thousands of early modern printers leaked.'",
+        "likes": 4,
+        "uri": "at://did:plc:2xv2m257eor5echrvwypf7to/app.bsky.feed.post/3n54i3wzuyk2x",
+        "cid": "bafyreibjaqgrlqwnxrmm25ia23dgr2wjxa4ssrolouy7awqy2fsssshimi"
       },
       {
-        "author": "theseeyes3000.bsky.social",
-        "text": "Good!!!! This was BLATANT.",
+        "author": "woolfianjosh.bsky.social",
+        "text": "Because it is a) hard and b) might momentarily inconvenience a rich guy, so a Big No for governments everywhere.",
         "likes": 0,
-        "uri": "at://did:plc:arwrr2xtn2cs7ym46sxxwsbe/app.bsky.feed.post/3n532szof2s2w",
-        "cid": "bafyreih3dg3li7wr3t4tejvbenmbb2wii72hzqilhzqls5xupij3q2gdma"
+        "uri": "at://did:plc:oamwovl7ekaxh65v4sxmtnmk/app.bsky.feed.post/3n54sk3c6222r",
+        "cid": "bafyreiawym7sm5djpjrryrpmcpgnzde2nnfl7n5igqfw3mmhfkqhicasdm"
       }
     ]
   }

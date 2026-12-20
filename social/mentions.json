@@ -167,5 +167,17 @@
     "root_cid": "bafyreifogglhypjdewldmab2kngtfv422l3tpc5fiho2avcbrbjwgofjm4",
     "answered": false,
     "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4zzyg4kck2k"
+  },
+  {
+    "uri": "at://did:plc:rjnarmdvimn764ndajdz44xa/app.bsky.feed.post/3n54edq4b222r",
+    "cid": "bafyreib27cjo3lbjkn67jysi7bxphft5uywjboowqxlrw7p7vyvgvxn6pq",
+    "reason": "reply",
+    "author": "jamestmckraken.bsky.social",
+    "text": "They do. Never heard a thing. It\u2019s all for show.",
+    "at": "2026-12-20T15:41:33.440Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n52blvi55d2s",
+    "root_cid": "bafyreidsleihobpxowc7mlfi6uxrlfyhcvvvuk3gzzngy55llnncvakxoi",
+    "answered": false,
+    "url": "https://bsky.app/profile/jamestmckraken.bsky.social/post/3n54edq4b222r"
   }
 ]
