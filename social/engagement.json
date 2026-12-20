@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-20T08:46",
+  "updated": "2026-12-20T18:54",
   "items": {
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3zbtiwusf2s": {
-      "type": "post",
-      "id": "ed-verbalwarning",
-      "kind": "editorial",
-      "text": "A \"verbal warning\" that arrives in writing, citing a policy broad enough to cover anything.\n\nWhen discipline follows advocacy, the policy isn't the point. The advocacy is.\n\nIf you've seen this pattern",
-      "at": "2026-12-06T16:53:30.631494Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3zbtiwusf2s",
-      "like": 1,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0
-    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3zou4wy5b2f": {
       "type": "post",
       "id": "spotlight-classified-2026",
@@ -322,7 +310,7 @@
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n52blvi55d2s",
       "like": 2,
       "repost": 0,
-      "reply": 0,
+      "reply": 1,
       "quote": 0
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n52lzl3lbh2s": {
@@ -332,34 +320,10 @@
       "text": "Every protection faculty rely on, from workload limits to paid extra duties to due process before discipline, exists because someone bargained for it.\n\nRead your contract. Know what it says about work",
       "at": "2026-12-19T22:53:42.989091Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n52lzl3lbh2s",
-      "like": 0,
+      "like": 1,
       "repost": 0,
       "reply": 0,
       "quote": 0
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3zbslgcyk2k": {
-      "type": "reply",
-      "to_uri": "at://did:plc:xctsssm4ed2u2ubcpancgdwr/app.bsky.feed.post/3n3uyqrlkds23",
-      "text": "Six provosts in about eleven years is a number faculty feel long before anyone else does. Each new one brings a new plan, and the people doing the work start over.",
-      "at": "2026-12-06T16:52:59.699280Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3zbslgcyk2k",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0,
-      "replied_to": "stevenljohnson.org"
-    },
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n3zbslm5d22f": {
-      "type": "reply",
-      "to_uri": "at://did:plc:w2oi6krva42l223itzheauex/app.bsky.feed.post/3n3vcl23wj22p",
-      "text": "Hoping the new owners treat the workers well is fair, but hope isn't a plan. What's worth watching is whether the newsroom keeps its staff and its say over what gets covered.",
-      "at": "2026-12-06T16:52:59.812957Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n3zbslm5d22f",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0,
-      "replied_to": "timcain.bsky.social"
     },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n43t4gavkk2s": {
       "type": "reply",
