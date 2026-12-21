@@ -123,6 +123,8 @@ def main():
     reviews_24h = n(f"reviews?select=id&created_at=gte.{q(DAY_AGO)}")
     reviews_7d = n(f"reviews?select=id&created_at=gte.{q(WEEK_AGO)}")
     reported = n("reviews?select=id&report_count=gt.0&hidden=is.false")
+    qv_total = n("quick_votes?select=id")
+    qv_24h = n(f"quick_votes?select=id&created_at=gte.{q(DAY_AGO)}")
     admins = n("admins?select=id&status=eq.active")
     fills_open = n("fill_requests?select=id&done_at=is.null")
     sent_24h = safe(lambda: rest(f"email_outbox?select=subject,to_email,sent_at,in_reply_to&sent_at=gte.{q(DAY_AGO)}&order=sent_at"), [])
@@ -162,6 +164,7 @@ def main():
     fmt = lambda v: "n/a" if v is None else str(v)
     glance = [
         ("Reviews", f"{fmt(reviews_total)} total ({fmt(reviews_visible)} visible) · {fmt(reviews_24h)} new today · {fmt(reviews_7d)} this week"),
+        ("One-tap votes", f"{fmt(qv_total)} total · {fmt(qv_24h)} new today"),
         ("Reported reviews", fmt(reported)),
         ("Site visits", f"{visits.get(str(yday_pt), 0)} yesterday · {visits.get(str(today_pt), 0)} so far today · {sum(visits.values())} in 7 days"),
         ("Directory listings", fmt(admins) + (f" · {fills_open} fill requests open" if fills_open else "")),
@@ -175,7 +178,7 @@ def main():
     # Review funnel (how far visitors get in the review form)
     order = [("open_submit", "Opened the review form"), ("pick_college", "Picked a college"), ("pick_admin", "Picked a person"),
              ("first_rating", "Gave a first rating"), ("start_text", "Started writing"), ("submit_click", "Tapped Submit"),
-             ("blocked_pick", "Stopped: no college/person"), ("blocked_scores", "Stopped: ratings not finished"), ("blocked_three", "Stopped: fewer than 3 star ratings"), ("blocked_verdict", "Stopped: renewal question skipped"), ("blocked_text", "Stopped: review text too short"), ("submit_ok", "Review saved"), ("submit_error", "Save failed (error)"), ("view_person", "Read someone's page"),
+             ("blocked_pick", "Stopped: no college/person"), ("blocked_scores", "Stopped: ratings not finished"), ("blocked_three", "Stopped: fewer than 3 star ratings"), ("blocked_verdict", "Stopped: renewal question skipped"), ("blocked_text", "Stopped: review text too short"), ("quick_vote", "One-tap renewal vote"), ("submit_ok", "Review saved"), ("submit_error", "Save failed (error)"), ("view_person", "Read someone's page"),
              ("open_institutions", "Browsed colleges")]
     fy = {r["step"]: r["n"] for r in funnel_rows if r["day"] == str(yday_pt)}
     fw = {}

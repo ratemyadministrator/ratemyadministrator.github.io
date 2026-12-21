@@ -768,6 +768,7 @@ function renderAdminDetail(){
   ${g?`<div class="card">${Object.entries(GROUPS).map(([gk,gl])=>`<span class="label">${gl} · <span class="num">${fmtNA(g.grp[gk])}</span></span><div class="bars">${METRICS.filter(m=>m.g===gk).map(m=>{const v=g.avg[m.k];return `<div class="bar"><span>${esc(m.t)}</span><span class="v t-${tone(v)}-ink num">${fmtNA(v)}</span><div class="track"><div class="fill" style="width:${(v/5*100).toFixed(0)}%;background:var(--${{crit:"red-soft",warn:"amber",ok:"blue",good:"green",none:"faint"}[tone(v)]})"></div></div></div>`}).join("")}</div>`).join("")}
    ${g.tags.size?`<div class="tags">${[...g.tags.entries()].sort((a,b)=>b[1]-a[1]).map(([t,c])=>`<span class="tag ${posSet.has(t)?"pos":"neg"}">${esc(t)} <span class="num" style="opacity:.7">${c}</span></span>`).join("")}</div>`:""}</div>`:""}
   ${g?expCard(g):""}
+  ${qvCard(id, ad)}
   <div class="sec-h"><h2 style="font-size:16px">Reviews${revs.length?` <span class="sub num" style="font-weight:400">(${revs.length})</span>`:""}</h2></div>
   ${revs.slice(0, S.ui.revLimit?.[id] || REV_PAGE).map(r=>`<article class="rv"><div class="rvh"><span>${revs.length>=MIN_DETAIL_N ? esc(reviewerLine(r)) : "Anonymous reviewer"}</span><span class="num">${dateStr(r.createdAt)}</span></div>
     ${r.text?`<p>${esc(r.text)}</p>`:""}
@@ -777,6 +778,21 @@ function renderAdminDetail(){
   </article>`).join("") || `<div class="empty"><p>No reviews yet.</p></div>`}
   ${revs.length > (S.ui.revLimit?.[id] || REV_PAGE) ? `<button class="btn block" data-act="more-reviews" data-admin="${esc(id)}">Show more reviews (${revs.length - (S.ui.revLimit?.[id] || REV_PAGE)} more)</button>` : ""}
   <button class="btn primary block" data-act="rate-admin" data-admin="${esc(id)}" style="margin-top:6px">${ic("pen")}Review ${esc(ad.name.split(" ")[0]||"this administrator")}</button>`;
+}
+
+function qvGet(id){ try{ return localStorage.getItem("rma_qv_"+id); }catch(e){ return null; } }
+function qvCard(id, ad){
+  S.qv = S.qv || {};
+  const st = S.qv[id];
+  if(S.db && !st){ S.qv[id] = {loading:true}; S.db.rpc("quick_vote_counts",{p_admin:id}).then(({data})=>{ S.qv[id] = data || {n:0}; if(S.view==="admin" && S.ui.adminDetail===id) renderAdminDetail(); },()=>{ S.qv[id] = {n:0}; }); }
+  const mine = qvGet(id), c = (st && !st.loading) ? st : null, first = esc((ad.name||"").split(" ")[0] || "this person");
+  const res = !c ? "" : (c.yes!=null
+    ? `<p class="sub num" style="margin:8px 0 0">${c.yes} yes · ${c.no} no <span style="opacity:.75">(${c.n} quick votes)</span></p>`
+    : `<p class="sub" style="margin:8px 0 0">${c.n?`${c.n} quick vote${c.n===1?"":"s"} so far. Results show once there are 3.`:"No quick votes yet. Be the first."}</p>`);
+  const body = mine
+    ? `<p style="margin:6px 0 0"><b>Thanks. Your vote (${mine==="yes"?"Yes":"No"}) is recorded.</b></p>${res}<button class="btn ghost" data-act="rate-admin" data-admin="${esc(id)}" style="align-self:flex-start;margin-top:8px">${ic("pen","sm")}Want to say more? Write a full review</button>`
+    : `<div class="row" style="gap:10px;margin-top:10px"><button class="btn" data-act="qv" data-admin="${esc(id)}" data-v="yes" style="min-width:88px;min-height:44px">Yes</button><button class="btn" data-act="qv" data-admin="${esc(id)}" data-v="no" style="min-width:88px;min-height:44px">No</button></div>${res}<p id="qv-err" class="sub" role="alert" style="color:var(--red);margin:6px 0 0"></p>`;
+  return `<div class="card qv"><span class="label">One tap · anonymous · no account</span><h3 style="margin:6px 0 0;font-size:17px">Would you recommend renewing ${first}'s contract?</h3>${body}</div>`;
 }
 
 function expCard(g){
@@ -989,6 +1005,14 @@ document.addEventListener("click", async e => {
         const c = $("#fill-card"); if(c) c.outerHTML = fillCard(t.dataset.inst); toast("Thanks! We'll add this college's leadership, usually within 24 hours.");
       }); return; }
     case "done-person": S.ui.adminDetail = S.ui.done?.adminId; go("admin"); return;
+    case "qv": {
+      const id = t.dataset.admin, v = t.dataset.v; if(!S.db || qvGet(id)) return;
+      t.closest(".qv").querySelectorAll("button").forEach(x=>x.disabled=true);
+      const {data, error} = await S.db.rpc("cast_quick_vote",{p_admin:id, p_vote:v});
+      if(error){ const e=$("#qv-err"); if(e) e.textContent = (error.message||"").includes("Too many")||(error.message||"").includes("busy") ? error.message : "That didn't go through. Please try again."; t.closest(".qv").querySelectorAll("button").forEach(x=>x.disabled=false); return; }
+      try{ localStorage.setItem("rma_qv_"+id, v); }catch(e){}
+      S.qv = S.qv || {}; S.qv[id] = data || {n:1}; step("quick_vote"); return renderAdminDetail();
+    }
     case "more-reviews": { S.ui.revLimit = S.ui.revLimit || {}; const k = t.dataset.admin; S.ui.revLimit[k] = (S.ui.revLimit[k] || REV_PAGE) + REV_PAGE; return renderAdminDetail(); }
     case "done-home": go("institutions"); return;
     case "rate-here": cstep(t.dataset.inst, "rate"); S.form.inst = t.dataset.inst; S.form.admin=null; S.form.newAdmin=null; go("submit"); return;
