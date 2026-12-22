@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:58",
+  "updated": "2026-12-22T02:00",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n46e2ug4bk2v": {
       "type": "post",
@@ -310,6 +310,18 @@
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n555prcngc2s",
       "like": 0,
       "repost": 1,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n57nbmvfyq2x": {
+      "type": "post",
+      "id": "ed-right-speech",
+      "kind": "editorial",
+      "text": "A fair test of a leader is how they speak to someone who can't push back. Honest, plain and respectful costs nothing, and the people on the receiving end remember which one they got.\n\n#HigherEd",
+      "at": "2026-12-21T22:59:25.723738Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n57nbmvfyq2x",
+      "like": 0,
+      "repost": 0,
       "reply": 0,
       "quote": 0
     },
