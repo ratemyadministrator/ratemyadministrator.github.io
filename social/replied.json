@@ -306,5 +306,16 @@
     "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4vd5incty2s",
     "at": "2026-12-17T20:31:32.261199Z",
     "result": "replied"
+  },
+  {
+    "to_uri": "at://did:plc:kh6h6c3d5crwuobfiw4ftdlm/app.bsky.feed.post/3n5af36g7w22h",
+    "to_cid": "bafyreigjmuukdtdcnbdsd25z7w4rnazhwrp7j5d64itgzpvnbkel7kzngq",
+    "root_uri": "at://did:plc:e5yna6cmvlsyrbc7ehtunvwc/app.bsky.feed.post/3n56yqsfxm22s",
+    "root_cid": "bafyreigr2idjiuzpzttmthz6sv5plb2z6foo25szouerq7isdoy2shrfva",
+    "text": "Necessary but not sufficient is fair. But dropping it makes the muzzle problem worse. Junior faculty already stay quiet because one bad review ends the job. The fix is more people who can speak without fear, not fewer.",
+    "uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n5byh7nxan23",
+    "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n5byh7nxan23",
+    "at": "2026-12-22T21:24:43.721117Z",
+    "result": "replied"
   }
 ]
