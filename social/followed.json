@@ -718,5 +718,15 @@
     "handle": "fedprocwatch.bsky.social",
     "at": "2026-12-21T22:58:25.603793+00:00",
     "result": "followed"
+  },
+  {
+    "handle": "chriscrandall.bsky.social",
+    "at": "2026-12-23T09:09:22.572807+00:00",
+    "result": "followed"
+  },
+  {
+    "handle": "kurtlazenberry783.bsky.social",
+    "at": "2026-12-23T09:09:23.121685+00:00",
+    "result": "followed"
   }
 ]
