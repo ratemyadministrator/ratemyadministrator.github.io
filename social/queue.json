@@ -12,18 +12,6 @@
     "kind": "editorial"
   },
   {
-    "id": "site-two-way-3",
-    "kind": "site",
-    "not_before": "2026-12-11",
-    "text": "If your students can rate you, you should be able to rate your dean.\n\nSame idea, pointed up the ladder: anonymous, no account, and focused on conduct, like respect, workload, shared governance and following the contract.",
-    "links": [
-      {
-        "text": "rate your dean",
-        "url": "https://ratemyadministrator.github.io/"
-      }
-    ]
-  },
-  {
     "id": "ed-news-in-writing",
     "kind": "editorial",
     "not_before": "2026-12-15",
