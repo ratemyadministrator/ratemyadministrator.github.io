@@ -389,6 +389,55 @@ GUIDES.append((
     False,
     "/media/guides/weaponized-professionalism-collegiality.jpg"))
 
+LAB_PUB = "2026-12-23"
+GUIDES.append((
+    "lab-vs-lecture-pay",
+    "Lab Hours, Lecture Hours: Why Some California Adjuncts Are Paid Less for Labs | Rate My Administrator",
+    "Many California community college districts pay a lab hour at a fraction of a lecture hour. What the union table shows, what faculty groups say about it, and what to ask your own district.",
+    ARTICLE_STYLE + """<h1>An hour in lab, an hour in lecture: not always paid the same</h1>
+<p class="byline">Rate My Administrator · December 23, 2026</p>
+<img class="hero" src="/media/guides/lab-vs-lecture-pay.jpg" width="1200" height="675" alt="An hour in lab, an hour in lecture: not always paid the same. Lab pay as a share of lecture pay, from a union-compiled table collected in October 2021: 100 percent in Los Angeles and Napa, 80 percent in San Mateo and Peralta, 75 percent in Gavilan, Pasadena, Rio Hondo and Shasta, about 67 percent in Hartnell, College of the Desert and Copper Mountain.">
+<p>At many California community colleges, a part-time instructor who teaches a lab is paid less per hour than one who teaches a lecture. The difference is built into pay schedules as a "load factor": a lab hour counts as some fraction of a lecture hour. Faculty groups say the fraction is out of date. Districts set it through bargaining, so it varies widely.</p>
+<h2>What the table shows</h2>
+<p>The most complete comparison we found is a table that AFT 1493 (the San Mateo faculty union) publishes. It says the table was collected in October 2021 by the Cuesta College Federation of Teachers from district websites and contracts, with some later updates, and warns that it may contain errors. It is a union document and several years old, so check your own district's current contract. Some examples from it:</p>
+<ul>
+<li><b>100%:</b> Los Angeles and Napa (all labs), Contra Costa, El Camino, Cerritos and Mt. San Antonio, among others.</li>
+<li><b>80%:</b> San Mateo ("most academic labs") and Peralta.</li>
+<li><b>75%:</b> Gavilan (listed as 75% for science and 65–75% for other labs), Pasadena, Rio Hondo, Shasta, State Center, Taft and others.</li>
+<li><b>About 67–71%:</b> Hartnell (66.7%), College of the Desert (67%), Copper Mountain (67%), Sierra (70%) and Ohlone (71%).</li>
+</ul>
+<p>Some districts split labs by type. Santa Rosa, for example, lists 100% for labs with experiments and written work, 80% for clinical labs and 75% for skills labs. The table lists San Diego under both 100% and 83%, so we have left it out of the chart.</p>
+<h2>What it looks like in dollars</h2>
+<p>Gavilan College publishes both schedules. For fall 2026, its part-time credit lecture schedule starts at $81.47 an hour (Track I, step 1) and its part-time lab schedule at $71.14, which is about 87% of the lecture figure. That is higher than the 75% listed for Gavilan in the 2021 table, so schedules may have changed or be structured differently from the table. Santa Rosa Junior College publishes a separate "0.75 laboratory" hourly schedule for adjunct, summer and overload work, effective August 2021. We did not compare it with a lecture rate.</p>
+<p>As a simple illustration only, not any district's actual rate: if lecture pays $80 an hour and a lab is paid at 75%, a 3-hour weekly lab over a 17.5-week term pays $3,150 instead of $4,200, a difference of $1,050 for one section.</p>
+<h2>Why labs are paid less, according to faculty groups</h2>
+<p>AFT 1493 says labs get smaller load factors "because they are presumed to be less work than lecture," and calls that presumption erroneous. It cites research by AFT 2121 (City College of San Francisco) describing the idea as an artifact of an older university model, in which professors lectured while others supervised students directly. It also points out that the state funds lab and lecture classes at the same level. These are the unions' arguments, and we did not find a district or primary source explaining the origin of the lower factor.</p>
+<p>The same page says the American Chemical Society (2009), the American Association of Physics Teachers (2002) and the Academic Senate for California Community Colleges (Resolution 19.02, Spring 2016) have supported equal weighting of lab and lecture. It says at least 19 California districts give equal credit for some disciplines. Faculty in career technical fields such as welding, automotive and horticulture often point out that their labs involve hands-on supervision, equipment and safety responsibilities. That is a common faculty argument, and the pay schedules above do not measure it.</p>
+<h2>What you can do</h2>
+<ul>
+<li><b>Find your district's lab factor.</b> Look in the part-time salary schedule and the contract article on pay for lab and activity hours.</li>
+<li><b>Ask what the factor is based on.</b> Ask in writing whether the district has reviewed it, and whether it differs by discipline.</li>
+<li><b>Raise it through your union or senate.</b> Compare your district's factor with neighboring districts using the sources below.</li>
+<li><b>Talk to your union</b> before acting. This is general information, not legal advice.</li>
+<li>If you work at a California community college, you can also rate its administrators anonymously on <a href="/">Rate My Administrator</a>. No account is needed.</li>
+</ul>
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://aft1493.org/load-factors-for-lab-vs-lecture-in-contract-language/" rel="noopener">AFT 1493: lecture-lab ratio percentages in California community colleges (table collected October 2021)</a></li>
+<li><a href="https://aft1493.org/action-update-smcccd-lab-rates-are-shamefully-low/" rel="noopener">AFT 1493: SMCCCD lab rates are shamefully low</a></li>
+<li><a href="https://www.gavilan.edu/jobs/salary/docs/Faculty-Salary-2026-2027.pdf" rel="noopener">Gavilan College: faculty salary schedules 2026–2027</a></li>
+<li><a href="https://hr.santarosa.edu/sites/hr.santarosa.edu/files/documents/Faculty%20Laboratory%20.75%20Hourly%20Schedule%20IV%20Fall%202021.pdf" rel="noopener">Santa Rosa Junior College: 0.75 laboratory hourly schedule (August 2021)</a></li>
+<li><a href="https://www.cft.org/sites/main/files/file-attachments/cft_part-time-cc-faculty-salaries-2024-25_final.pdf" rel="noopener">California Federation of Teachers: part-time community college faculty salaries 2024–25</a></li>
+</ul>""",
+    {"@context": "https://schema.org", "@type": "NewsArticle",
+     "headline": "An hour in lab, an hour in lecture: not always paid the same",
+     "image": ["https://ratemyadministrator.github.io/media/guides/lab-vs-lecture-pay.jpg"],
+     "datePublished": LAB_PUB, "dateModified": LAB_PUB,
+     "author": {"@type": "Organization", "name": "Rate My Administrator", "url": "https://ratemyadministrator.github.io/"},
+     "publisher": {"@type": "Organization", "name": "Rate My Administrator", "logo": {"@type": "ImageObject", "url": "https://ratemyadministrator.github.io/icons/icon-512.png"}}},
+    False,
+    "/media/guides/lab-vs-lecture-pay.jpg"))
+
 def config():
     src = open(os.path.join(ROOT, "config.js")).read()
     url = re.search(r'supabaseUrl:\s*"([^"]+)"', src).group(1)
