@@ -84,20 +84,5 @@
     "kind": "question",
     "not_before": "2026-12-30",
     "text": "Open question for faculty and staff: when was the last time leadership asked for your feedback and then told you what changed? No names, just what happened. #AcademicSky #HigherEd"
-  },
-  {
-    "id": "article-lab-vs-lecture",
-    "kind": "site",
-    "not_before": "2026-12-24",
-    "priority": true,
-    "text": "In some California community college districts, an hour in the lab is paid at 67% to 80% of an hour in lecture. Others pay the same.\n\nWhat a union-compiled table shows, what faculty groups say, and what to ask your own district:\n\n#CCCfaculty #Adjunct",
-    "links": [
-      {
-        "text": "What a union-compiled table shows, what faculty groups say, and what to ask your own district",
-        "url": "https://ratemyadministrator.github.io/guides/lab-vs-lecture-pay/"
-      }
-    ],
-    "image": "media/guides/lab-vs-lecture-pay.jpg",
-    "alt": "An hour in lab, an hour in lecture: not always paid the same. Lab pay as a share of lecture pay, from a union-compiled table collected in October 2021: 100 percent in Los Angeles and Napa, 80 percent in San Mateo and Peralta, 75 percent in Gavilan, Pasadena, Rio Hondo and Shasta, about 67 percent in Hartnell, College of the Desert and Copper Mountain."
   }
 ]
