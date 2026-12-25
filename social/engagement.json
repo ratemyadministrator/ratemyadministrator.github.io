@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:16",
+  "updated": "2026-12-25T23:49",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4ifqmra5o2x": {
       "type": "post",
@@ -309,6 +309,18 @@
       "at": "2026-12-25T00:01:08.354003Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n5hc4qhose2m",
       "like": 1,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n5jjhibj5m2d": {
+      "type": "post",
+      "id": "ed-burnout-workload",
+      "kind": "editorial",
+      "text": "Burnout often gets answered with a wellness email. Much of it is a workload problem: who assigns the extra work, whether it's paid, and whether anyone listens when people say it's too much. Compassion",
+      "at": "2026-12-25T21:17:44.546637Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n5jjhibj5m2d",
+      "like": 0,
       "repost": 0,
       "reply": 0,
       "quote": 0

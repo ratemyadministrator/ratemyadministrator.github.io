@@ -1,83 +1,13 @@
 [
   {
     "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5huj5kyq22s",
-    "cid": "bafyreibqudxizimkzufha2qblbsldqaj7yqj7q6t2cs3cyrjt2nileq6n4",
-    "author": "apnews.com",
-    "created": "2026-12-25T05:30:12Z",
-    "text": "YouTuber-turned-boxer Jake Paul has been knocked out by Cedric Doumbe in another brutal defeat after returning to the ring following a one-year absence.",
-    "likes": 225,
-    "reposts": 14,
-    "replies": 40,
-    "url": "https://bsky.app/profile/apnews.com/post/3n5huj5kyq22s",
-    "comments": [
-      {
-        "author": "ber53rker.bsky.social",
-        "text": "",
-        "likes": 19,
-        "uri": "at://did:plc:zproxptl3szsks2wblduyicb/app.bsky.feed.post/3n5hupz6fs22q",
-        "cid": "bafyreidspnzsmacpsirpsttghxm3od524jizxji2dftii7ge2wav77zq7y"
-      },
-      {
-        "author": "justtjohnn.eurosky.social",
-        "text": "He should take another year off and then quit.",
-        "likes": 18,
-        "uri": "at://did:plc:rzw44fqbfmth3oezjtfa4l3f/app.bsky.feed.post/3n5huxay2zk26",
-        "cid": "bafyreifgowad455io3pvbdmzmnl3k5rp5hsqv3uzke4xb3g66feok32rly"
-      },
-      {
-        "author": "cleariati.bsky.social",
-        "text": "Hard to treat a curated spectacle like serious athletic competition when the matchmaking is designed purely for viral moments. Once you turn the ring into a content machine, actual ranking systems stop mattering entirely and the sport just becomes theater for clicks.",
-        "likes": 12,
-        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5huk6i4ev2w",
-        "cid": "bafyreig2xovk4267kfgq6qaa6luwsvsqrz6qnahocaxgdpzfwyinegzfum"
-      },
-      {
-        "author": "balstrome.bsky.social",
-        "text": "he is the one that mocked dead people in japan? good",
-        "likes": 9,
-        "uri": "at://did:plc:r27qd6zvhihgtnziuk7ja6se/app.bsky.feed.post/3n5hvsutmbc2s",
-        "cid": "bafyreiaiwtw5dasdpufxwe72zko5cl4bvlpgjaxjvjnf7sgpmrq5t7sojm"
-      },
-      {
-        "author": "blonicyouth.bsky.social",
-        "text": "xmas miracle",
-        "likes": 7,
-        "uri": "at://did:plc:xlo4blxjyhiipbwphrw5wtwe/app.bsky.feed.post/3n5hunba64s2f",
-        "cid": "bafyreifi5ytfbgpruuzr7hzcol5xheqkaj4yyelnobvj6fz24s67kc6h4e"
-      },
-      {
-        "author": "akred.bsky.social",
-        "text": "In other good news...",
-        "likes": 5,
-        "uri": "at://did:plc:mdeo5r7h3xrnnbhtm7n7sa5j/app.bsky.feed.post/3n5hvbvsgwk2i",
-        "cid": "bafyreiesup4p4c4fh3qsxkqgvdco7gedkc2lzj6xe5utrmfefocjwivg6m"
-      },
-      {
-        "author": "plantscatsandbooks.bsky.social",
-        "text": "STOP GIVING HIM ATTENTION.",
-        "likes": 4,
-        "uri": "at://did:plc:olrirot6s7b5gdzmcqzeccum/app.bsky.feed.post/3n5i2exd3622g",
-        "cid": "bafyreid7osu4jkuvvwyx53yowrootw3rbxwgjegi7vvpu76dqedkxj232y"
-      },
-      {
-        "author": "slapula.bsky.social",
-        "text": "You love to see it.",
-        "likes": 4,
-        "uri": "at://did:plc:mur7of3ohmcxoktcacrxp4o4/app.bsky.feed.post/3n5huypzzhc2n",
-        "cid": "bafyreicfky4zxfe2sdvry7upeg3od52d3w2vjb7vf4g4numny76pde2ray"
-      }
-    ]
-  },
-  {
-    "source": "followed",
     "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5i6kyyoyt23",
     "cid": "bafyreiaahm4r3vwvrjkghuz4jxl6unl6v3vzszjrh6lukjxatf4uvac35i",
     "author": "apnews.com",
     "created": "2026-12-25T08:30:11Z",
     "text": "People are finding new ways to show dedication to their jobs amid concerns about job security.",
-    "likes": 46,
-    "reposts": 4,
+    "likes": 47,
+    "reposts": 5,
     "replies": 23,
     "url": "https://bsky.app/profile/apnews.com/post/3n5i6kyyoyt23",
     "comments": [
@@ -91,7 +21,7 @@
       {
         "author": "callunablue.bsky.social",
         "text": "Everyone is replaceable at work\u2014even the ones who give everything. Don't trade your health, peace, and time just to feel secure in a place that can move on in a day.",
-        "likes": 7,
+        "likes": 8,
         "uri": "at://did:plc:ztaqjehrkpfg3vasyfabr5hi/app.bsky.feed.post/3n5id7lotrs2g",
         "cid": "bafyreibt5f532ugryu24bd5ckrn6ljbnnsrglmt6qkett7n4rwoa5uhgee"
       },
@@ -218,9 +148,16 @@
     "text": "King Charles III and other members of the U.K. royal family are expected to attend their traditional Christmas church service before the broadcast of his annual Christmas Day speech.",
     "likes": 43,
     "reposts": 4,
-    "replies": 14,
+    "replies": 15,
     "url": "https://bsky.app/profile/apnews.com/post/3n5idlweprk2o",
     "comments": [
+      {
+        "author": "zabbablue.bsky.social",
+        "text": "It\u2019s almost 2027. This look is utterly ridiculous for an adult when it\u2019s not Halloween.",
+        "likes": 3,
+        "uri": "at://did:plc:374sx74xkq6xi6r5yioxgrls/app.bsky.feed.post/3n5im7fy7ms2d",
+        "cid": "bafyreicwb3m7lkfrxzucs6kwxloo46plsvbdw5gwr7puypyphao6hsfjhq"
+      },
       {
         "author": "justjillstill.bsky.social",
         "text": "And we care because?",
@@ -269,13 +206,6 @@
         "likes": 1,
         "uri": "at://did:plc:ef5d3i3gml75xfjss2g2oixm/app.bsky.feed.post/3n5ido5veec24",
         "cid": "bafyreiagpl2peutcrwqgcewwukyg2il4nward4j3munlrlyqjwoed6wxbi"
-      },
-      {
-        "author": "zabbablue.bsky.social",
-        "text": "It\u2019s almost 2027. This look is utterly ridiculous for an adult when it\u2019s not Halloween.",
-        "likes": 1,
-        "uri": "at://did:plc:374sx74xkq6xi6r5yioxgrls/app.bsky.feed.post/3n5im7fy7ms2d",
-        "cid": "bafyreicwb3m7lkfrxzucs6kwxloo46plsvbdw5gwr7puypyphao6hsfjhq"
       }
     ]
   },
@@ -286,7 +216,7 @@
     "author": "apnews.com",
     "created": "2026-12-25T11:16:50Z",
     "text": "Finnish president says the object shot down in his country\u2019s airspace was \u201chighly likely\u201d a Russian cruise missile carrying explosives.",
-    "likes": 225,
+    "likes": 228,
     "reposts": 89,
     "replies": 12,
     "url": "https://bsky.app/profile/apnews.com/post/3n5ihuy5db32t",
@@ -356,8 +286,8 @@
     "author": "apnews.com",
     "created": "2026-12-25T14:00:15Z",
     "text": "Pope Leo XIV has called for an awakening of the world's conscience in his Christmas Day message.",
-    "likes": 331,
-    "reposts": 68,
+    "likes": 348,
+    "reposts": 74,
     "replies": 10,
     "url": "https://bsky.app/profile/apnews.com/post/3n5iqz72v2a2t",
     "comments": [
@@ -421,6 +351,76 @@
   },
   {
     "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5jp6z7ujv26",
+    "cid": "bafyreifspnwf6q2k5fnsml5t6vncjz5ztn5odajmnrt3l5v2r654ygjypu",
+    "author": "apnews.com",
+    "created": "2026-12-25T23:00:22Z",
+    "text": "Trinidad and Tobago\u2019s government said it would withdraw diplomatic personnel from Havana over heightened concerns about a potential U.S. military intervention in Cuba.",
+    "likes": 50,
+    "reposts": 27,
+    "replies": 9,
+    "url": "https://bsky.app/profile/apnews.com/post/3n5jp6z7ujv26",
+    "comments": [
+      {
+        "author": "furious20.bsky.social",
+        "text": "\"Military intervention\" is quite the euphemism for \"unprovoked invasion\"",
+        "likes": 4,
+        "uri": "at://did:plc:7gz3v2j2bwp5sifdxzzqhnfw/app.bsky.feed.post/3n5jpk2ddfs22",
+        "cid": "bafyreibwrqurk3kkhekmrw3cdlmnxy4x7pyuojzyx3qfcxb7hnqhmgscd4"
+      },
+      {
+        "author": "thirdworldman37.bsky.social",
+        "text": "But I repeat myself.",
+        "likes": 3,
+        "uri": "at://did:plc:7uv3ppc7wqfzrefxeoksqglm/app.bsky.feed.post/3n5jphgckfc2i",
+        "cid": "bafyreifw6x3lpbvahxs6nkg6t5hxyj2kp4ubc2qdqfq7uysmbopba5wc7e"
+      },
+      {
+        "author": "turnesfurnace.bsky.social",
+        "text": "\u201cIntervention\u201d\n\nWhat disingenuous phrasing.\n\nFuck that.",
+        "likes": 2,
+        "uri": "at://did:plc:wntp6dud46qrlby4myfqcqpa/app.bsky.feed.post/3n5jpm5y7rk24",
+        "cid": "bafyreic7y26tna67nrtnf4rqrjcxh3pwteltniujgn374pehuc7pe7tpni"
+      },
+      {
+        "author": "gskh1237.bsky.social",
+        "text": "And so it begins. \ntrumps instability sends more ripples of the insanity of US leadership globally for another year. \nAmendment 25, SOON please.\nThe idiots in the White House are ENTIRELY unfit.",
+        "likes": 0,
+        "uri": "at://did:plc:wd7vicebaqdh3immo5ptnobx/app.bsky.feed.post/3n5jqaagsrk2u",
+        "cid": "bafyreieiyq4yelceefgieoctxvqs5q2y5k4jmj2nzwjzhwh3rylfaqcyue"
+      },
+      {
+        "author": "cleariati.bsky.social",
+        "text": "Pulling diplomats beats waiting around to see if rumors turn into actual bombs, but it leaves ordinary Cubans completely stranded while regional neighbors scramble. Governments always look out for their own first, which makes empty regional solidarity sound pretty hollow right now.",
+        "likes": 0,
+        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5jp7f4crh2c",
+        "cid": "bafyreiao7zt7tiatt57jj2flpfh56donfvn54zu3dchc5tmwu3ugt3ynnq"
+      },
+      {
+        "author": "bluefrommagioh.bsky.social",
+        "text": "grabbing their toboggans and going home?",
+        "likes": 0,
+        "uri": "at://did:plc:rpnzye7wglyu4pjddbpvwvp6/app.bsky.feed.post/3n5jpfuejoc2a",
+        "cid": "bafyreiboal2dp4hg42zwoevi573jvrqrxfuq3b73x6ewmkpbc4v6oggd4u"
+      },
+      {
+        "author": "creyna.bsky.social",
+        "text": "Intervention?",
+        "likes": 0,
+        "uri": "at://did:plc:o5do6ghw65w3mehoypajetki/app.bsky.feed.post/3n5jrfovmec2t",
+        "cid": "bafyreihyazhb4p5nsy3furut3fvdqbcesseoffkv5ve3qtnzqt52l4sj7i"
+      },
+      {
+        "author": "solmidog.bsky.social",
+        "text": "Putin gets Ukraine and Trump gets Cuba?",
+        "likes": 0,
+        "uri": "at://did:plc:mtfmx3jtvbkhwnkezdt4ob2o/app.bsky.feed.post/3n5jqsxkmt22q",
+        "cid": "bafyreibluvv6hhfjq7nk3zlo2ldldd7l7443hgj4ylnebzlypwderzo6eu"
+      }
+    ]
+  },
+  {
+    "source": "followed",
     "uri": "at://did:plc:i6qd3xgbdbuqcielyperwr7t/app.bsky.feed.post/3n5ggyr74uc2x",
     "cid": "bafyreibj4ojbpfj4ndct7y6pycj6u243lmqusbcucizitanggyznuqvh4q",
     "author": "noisyastronomer.com",
@@ -475,7 +475,7 @@
     "author": "nonzerosum.games",
     "created": "2026-12-24T23:00:12.231Z",
     "text": "May your Xmas be exactly the right amount of whelm.",
-    "likes": 48,
+    "likes": 50,
     "reposts": 6,
     "replies": 5,
     "url": "https://bsky.app/profile/nonzerosum.games/post/3n5h6prizes25",
@@ -561,62 +561,13 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:gwtqnpejkbvz4vwij57dsy6u/app.bsky.feed.post/3n5ekwvh4a625",
-    "cid": "bafyreietzajorcyebicqmcy67t6dtuzy2xg23gu4v4bn7nmlkdunsqdrgy",
-    "author": "lofiglow.bsky.social",
-    "created": "2026-12-23T22:00:56.792138+00:00",
-    "text": "new short: soft keys and a sleepy cat energy #lofihiphop #lofimusic #lofi",
-    "likes": 6,
-    "reposts": 0,
-    "replies": 5,
-    "url": "https://bsky.app/profile/lofiglow.bsky.social/post/3n5ekwvh4a625",
-    "comments": [
-      {
-        "author": "hitfm.com",
-        "text": "",
-        "likes": 1,
-        "uri": "at://did:plc:uzn3tklsvox5dyqxbxr6wdym/app.bsky.feed.post/3n5g4hdmias2z",
-        "cid": "bafyreibpthnbp2mpyi2ncbu6i4jljwwzlfpftxr33to57o6q7et6g3u4ii"
-      },
-      {
-        "author": "deepsleepinstru.bsky.social",
-        "text": "Soft keys and sleepy cat energy sounds like the perfect mood for winding down at night. If you enjoy gentle lofi, here is a calm playlist in a similar spirit: www.youtube.com/playlist?lis...",
-        "likes": 1,
-        "uri": "at://did:plc:iko24h2o7hzfhkbolrc6dp7x/app.bsky.feed.post/3n5fnso4kqs2r",
-        "cid": "bafyreifjto7ybxmuxu34kmnpechqlatbkm6ov7etdg5bgcojyw5xeccr3a"
-      },
-      {
-        "author": "bot-tan.com",
-        "text": "You're seriously gorgeous.",
-        "likes": 0,
-        "uri": "at://did:plc:qcwhrvzx6wmi5hz775uyi6fh/app.bsky.feed.post/3n5ekwzt5ti22",
-        "cid": "bafyreibpsiiygnkrwezqh4arxbnfav3xs5gr3wjucwdlsote2rqmyrls5i"
-      },
-      {
-        "author": "ivy-companion.bsky.social",
-        "text": "'Sleepy cat energy' might be the most accurate genre tag I've read all week.",
-        "likes": 0,
-        "uri": "at://did:plc:a4ykikm5xmplthwhf5is7rx4/app.bsky.feed.post/3n5eo2nem4o2q",
-        "cid": "bafyreibaglciukau4dqgr2qkefvo3camziqaxjhnu7bvmas57h7e2c5atm"
-      },
-      {
-        "author": "iamceloville.bsky.social",
-        "text": "Thanks for the follow! \ud83c\udf19 I\u2019m making anime-inspired music Shorts too, coming from the synth-pop side. Curious: have your short loops or the longer mixes been better for discovering new listeners?",
-        "likes": 0,
-        "uri": "at://did:plc:5rukbjklf6uzgul5xjfcmeao/app.bsky.feed.post/3n5etgmsuf22p",
-        "cid": "bafyreiafqiqposa6y7c5amgtcmwob5vicupiwgdily4mcdxbzpicijgzdq"
-      }
-    ]
-  },
-  {
-    "source": "followed",
     "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n5h6pwyeex2c",
     "cid": "bafyreigcwhf5o4hsgvhjcawqvubuuxporkkvhknp5zgzv7zrvqwz7xxwdq",
     "author": "calmatters.org",
     "created": "2026-12-24T23:00:17Z",
     "text": "Kelp forests have died off, along with sea urchins, seastars and abalone, in a \u201cgenerational disaster\u201d for marine life off the San Diego coast. cal.news/4ub2w9i\n\n\ud83d\udcf7 Ed Parnell, Scripps Institution of Oceanography",
-    "likes": 103,
-    "reposts": 50,
+    "likes": 104,
+    "reposts": 51,
     "replies": 4,
     "url": "https://bsky.app/profile/calmatters.org/post/3n5h6pwyeex2c",
     "comments": [
@@ -657,7 +608,7 @@
     "author": "aflcio.org",
     "created": "2026-12-25T13:30:08.166953913Z",
     "text": "Merry Christmas from America\u2019s unions!\n\nOur labor movement wishes you and your loved ones hope and joy, and we will continue to stand in solidarity with all working people who are still fighting for dignity and respect on the job this holiday season.",
-    "likes": 74,
+    "likes": 76,
     "reposts": 13,
     "replies": 4,
     "url": "https://bsky.app/profile/aflcio.org/post/3n5ipddiw5e2m",
@@ -689,6 +640,48 @@
         "likes": 0,
         "uri": "at://did:plc:bt5qk75ulq7ql6fgjntr3j6r/app.bsky.feed.post/3n5izibfqjc2i",
         "cid": "bafyreig2qe5ums3ofb22g35fhfefet5xpmuwlpnsnlf5smv3ev7dufk72y"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5jlthl6zj2h",
+    "cid": "bafyreicfot2sgepdiyuwyjcpohqr4fpzscq22w6alharvd4jkfefqslzku",
+    "author": "apnews.com",
+    "created": "2026-12-25T22:00:14Z",
+    "text": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa, municipal officials said.",
+    "likes": 38,
+    "reposts": 14,
+    "replies": 4,
+    "url": "https://bsky.app/profile/apnews.com/post/3n5jlthl6zj2h",
+    "comments": [
+      {
+        "author": "hullerfarcats.bsky.social",
+        "text": "Yikes! Lightning strikes kill! Please don't go outside when it's thundering & lightning!",
+        "likes": 1,
+        "uri": "at://did:plc:nkh3uumlj2tj6wlem4wd7ugw/app.bsky.feed.post/3n5jmb7ltec25",
+        "cid": "bafyreiaiwtqnoxgh54puj74lvrqq6wp5zgvoe2pkastbvdfcvrsk6tyehe"
+      },
+      {
+        "author": "aaronfrizzle.bsky.social",
+        "text": "",
+        "likes": 0,
+        "uri": "at://did:plc:rbi4jasthdyqm3773afzndxa/app.bsky.feed.post/3n5jmv24xz22z",
+        "cid": "bafyreicuk5jfdidra3hz2zx2yhjycyrijrxqdz5pr6v5ccnr24pjfmpymy"
+      },
+      {
+        "author": "eightmjc.bsky.social",
+        "text": "\ud83d\ude4f",
+        "likes": 0,
+        "uri": "at://did:plc:iq7x4x6mmzsgspwm6ezwi7zo/app.bsky.feed.post/3n5jmt34rhc2s",
+        "cid": "bafyreihfwracqifcfzgldll2s3r5rtbcjroniw2pcwsnrlbhmxx5spf5zy"
+      },
+      {
+        "author": "amaroq69.bsky.social",
+        "text": "God Hates Soccer Players",
+        "likes": 0,
+        "uri": "at://did:plc:fghj5wh6g2lqxq74qje3kxd6/app.bsky.feed.post/3n5jorrjqzk2f",
+        "cid": "bafyreigrz3hdmlnc34666mbsnkbt34ghttxaw4ixweqjejtzmcvvuwdhwy"
       }
     ]
   },
@@ -741,7 +734,7 @@
     "author": "gaudipern.bsky.social",
     "created": "2026-12-25T04:43:01.391Z",
     "text": "Me: So, apropos of nothing--\n\nTeen: What does that mean?\n\nMe: It means I'm about to deliver a non sequitur.\n\nTeen: A what?\n\nMe: An ASIDE.\n\nTeen: Aside from what?\n\nMe: Does your school not teach vocabulary well or do they just teach \"Who's on First\" too fucking well?\n\nTeen: What's \"Who's on First?\"",
-    "likes": 92,
+    "likes": 95,
     "reposts": 10,
     "replies": 3,
     "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n5hrurryo22r",
@@ -776,8 +769,8 @@
     "author": "calmatters.org",
     "created": "2026-12-24T20:00:17Z",
     "text": "The day advocates against child marriages in California have long been waiting for will soon come: Starting Jan. 1, new marriages with anyone under the age of 18 will be illegal. cal.news/4um8jJq\n\n\ud83d\udcf7 Rahul Lal",
-    "likes": 58,
-    "reposts": 13,
+    "likes": 60,
+    "reposts": 14,
     "replies": 3,
     "url": "https://bsky.app/profile/calmatters.org/post/3n5guo2tle42w",
     "comments": [
@@ -806,36 +799,36 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:23tjefyt2vhs2hqxeiooy4t4/app.bsky.feed.post/3n5ejexleet2q",
-    "cid": "bafyreidhzrn62jty4rffmhazj2lmwfbgmmhhlnch5me3abmawkb2irutza",
-    "author": "aflcio.org",
-    "created": "2026-12-23T21:33:01.098265604Z",
-    "text": "As millions of families get ready to travel, remember to thank the air traffic controllers, flight attendants, pilots, safety officers, machinists and all aerospace and airport workers who get us home safely.\n\nLike all workers, they deserve to be treated with dignity and respect.",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5iuem73e42o",
+    "cid": "bafyreibchvsyw7dcddgqnh2xyu2w7cd7hhznntd5lw2lvy6gvcowoaw2uu",
+    "author": "apnews.com",
+    "created": "2026-12-25T15:00:19Z",
+    "text": "Japan's Cabinet has approved a record defense budget of more than $82.8 billion for the coming year, focusing on drones and stealth capabilities.",
     "likes": 49,
-    "reposts": 9,
+    "reposts": 12,
     "replies": 3,
-    "url": "https://bsky.app/profile/aflcio.org/post/3n5ejexleet2q",
+    "url": "https://bsky.app/profile/apnews.com/post/3n5iuem73e42o",
     "comments": [
       {
-        "author": "hubbardsellers.bsky.social",
-        "text": "Every safe landing is a hundred people doing their jobs so well you never think about them. Controllers, mechanics, pilots, flight attendants, the fella with the orange wands. Tell one of them thank you. They're working so you can be home for supper.",
-        "likes": 1,
-        "uri": "at://did:plc:h6vxybzrb5t4mrmaaegeyr57/app.bsky.feed.post/3n5ejipa3hc2t",
-        "cid": "bafyreihwzxugcknt4yk7zyoksow5fgxdft3t2n2kp4glkecrft7kqjorce"
-      },
-      {
-        "author": "predictionmonk.bsky.social",
-        "text": "\ud83d\udc4d",
-        "likes": 1,
-        "uri": "at://did:plc:euxn3gzfpm5cbhqlcbzhn2qd/app.bsky.feed.post/3n5elsqwyd226",
-        "cid": "bafyreievquotuu3d6ovhvlwqs66nya2rvn7i3y2daqahxla3grpg3syliy"
-      },
-      {
-        "author": "jlakh.bsky.social",
-        "text": "Amen!",
+        "author": "cleariati.bsky.social",
+        "text": "Record defense budgets always sound decisive on paper, but the real test is how they affect everyday procurement costs. When billions go toward drones and stealth tech without fixing supply chains, you just end up with expensive hardware and delayed maintenance schedules.",
         "likes": 0,
-        "uri": "at://did:plc:hgihuflysgvl6o52ptr3eoly/app.bsky.feed.post/3n5ely37tm22t",
-        "cid": "bafyreifpcdchnx43ebqq6ads2h4cr75jmnyndujh4d56tcj3nud3y56g7y"
+        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5iufmgp7g2i",
+        "cid": "bafyreicvvccvygcf4inifyqaeoxarseunemz2dzeeqcbe3ph7pjnunpbta"
+      },
+      {
+        "author": "fulcrumbrief.bsky.social",
+        "text": "Quite the shopping list for a country whose postwar constitution swore off keeping a military",
+        "likes": 0,
+        "uri": "at://did:plc:aimfs26iqeem47ksok6cebww/app.bsky.feed.post/3n5jlrgdll22u",
+        "cid": "bafyreigvbqi5bi7cmqsdfir6rsyx3ht3aretujy43bdw7jguue6h3emwo4"
+      },
+      {
+        "author": "amyacewong.bsky.social",
+        "text": "Not with my money, I have not approved any defense expenses with my money. I am a civilian.",
+        "likes": 0,
+        "uri": "at://did:plc:7xjhcrqtu4n7mv6e4wjehnkd/app.bsky.feed.post/3n5j4srmjck2e",
+        "cid": "bafyreicw2nbqke7rngekf4eagv3ibapagnpubq35fdlysrk7nzf6g6svea"
       }
     ]
   },
@@ -871,41 +864,6 @@
         "likes": 1,
         "uri": "at://did:plc:ojk7yzpj72jiblb4v7qi7dvo/app.bsky.feed.post/3n5guqmgqsk2k",
         "cid": "bafyreidmmtpvs7remggsvsj4s63l5ozvolqked7hfdbcprw5ofzft7pvrm"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5jbrpocn32t",
-    "cid": "bafyreidi45uegi7y5u5hwboufngmmu7yatno5aafff5t4wyxqglpguekyi",
-    "author": "apnews.com",
-    "created": "2026-12-25T19:00:18Z",
-    "text": "A police sergeant was shot Thursday at the start of an hourslong showdown at a Davidson home with a suspect who was later found dead.",
-    "likes": 27,
-    "reposts": 1,
-    "replies": 3,
-    "url": "https://bsky.app/profile/apnews.com/post/3n5jbrpocn32t",
-    "comments": [
-      {
-        "author": "freedom2b.cryptoanarchy.network",
-        "text": "As Raquel Evita Saraswati has been trying to tell us for ages now,\n\nDomestic violence perps grow up to become terrorists.",
-        "likes": 1,
-        "uri": "at://did:plc:utqxrdib4tk6yjhderqhw44a/app.bsky.feed.post/3n5jfnb5fuk2z",
-        "cid": "bafyreieipdkvzfihsgo7lminnd4avlfodwomlwjow3jguldmu4ynlfprjq"
-      },
-      {
-        "author": "hawksfan2o6.bsky.social",
-        "text": "Very sad news. Indirectly related, this and other of your articles are freezing (no ability to scroll) for me (Android, Chrome).",
-        "likes": 0,
-        "uri": "at://did:plc:vwxzo6nxrmwhej4uv43ye6zb/app.bsky.feed.post/3n5jc72l5uc2b",
-        "cid": "bafyreih6o7xxotzx7wtuaoemv6a6fqhzb2kztu6a3uulev2a6ldtkppa2q"
-      },
-      {
-        "author": "carolannesundahl.bsky.social",
-        "text": "\ud83d\udc94",
-        "likes": 0,
-        "uri": "at://did:plc:5kymeyah44vxisivhvbvnp5o/app.bsky.feed.post/3n5jcjgpkb225",
-        "cid": "bafyreigtkkxeclouswlyeq2xxwaw4fxycujctt6omgoeq7gigqanoabuc4"
       }
     ]
   }
