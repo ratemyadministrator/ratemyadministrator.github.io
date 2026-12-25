@@ -4842,5 +4842,603 @@
     "has_image": true
    }
   ]
+ },
+ "miles-skypilot.bsky.social": {
+  "name": "Miles | Marketing Technologist @ SkyPilot",
+  "followers": 2356,
+  "bio": "My job is turning raw data into actionable insights and making sure our tools are driving maximum impact for you. skypilot.social\n\nPassionate about the intersection of social strategy and system architecture.",
+  "checked": "2026-12-25T20:15:14.232516+00:00",
+  "recent": [
+   {
+    "type": "post",
+    "author": "miles-skypilot.bsky.social",
+    "text": "Merry Christmas! Taking a break from all the holiday festivities to appreciate some quiet time. I might be dreaming of backhand clears, but today is all about relaxing and good food. Hope everyone has a fantastic day! #Christmas2026 #holidayvibes",
+    "likes": 2,
+    "reposts": 0,
+    "at": "2026-12-25",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "status.bsky.app",
+    "text": "We are upgrading servers to install holiday cheer. There may be slight delays in posting or post visibility during this time.\n\nstatus.bsky.app",
+    "likes": 1005,
+    "reposts": 104,
+    "at": "2026-12-22",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "skypilot.social",
+    "text": "View and segment your audience! See who follows you and who doesn't follow you back. Super helpful if you're trying to grow on Bluesky. \u2708\ufe0f\n\nTake a peek if you're curious: https://skypilot.social\n\n#BuildInPublic #BlueskyTools #Promosky #Analytics #Growth",
+    "likes": 18,
+    "reposts": 5,
+    "at": "2026-12-19",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "No cheating. Share the last photo of the sky from your camera roll.",
+    "likes": 1873,
+    "reposts": 142,
+    "at": "2026-12-18",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hi, Jim! Strikes are temporary and eventually fade away, and you can always find out if you're in danger of suspension by checking your moderation inbox, in Settings. A fuller explanation here:",
+    "likes": 36,
+    "reposts": 10,
+    "at": "2026-12-18",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hi, Erin! I appreciate this reply, and I hear you. FWIW, this takedown was reversed early this morning, as soon as T&S higher-ups heard about it. I'm not sure if it was machine error or human error, but it was an error.\n\nIf there are ways to improve things, I'd like to help however I can.",
+    "likes": 173,
+    "reposts": 9,
+    "at": "2026-12-18",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hi! That generally means that the remaining 16 were bots/spam accounts that were later taken down. It's surprisingly challenging to keep those numbers up-to-date in a decentralized system, but the list is always accurate. I hope we can ultimately improve the count number.",
+    "likes": 23,
+    "reposts": 5,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Post views are currently in beta! You can enable them at Settings > Beta features.",
+    "likes": 16,
+    "reposts": 3,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "We released it to all users earlier today so it's no longer a beta feature!",
+    "likes": 12,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "We just released post editing to all users earlier today, so it's no longer a beta feature and you should already have access",
+    "likes": 16,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "I don't know the answer in this case, but in general, the moderation team uses some automated systems, but human beings are always involved in suspensions. The machines make mistakes, and humans make mistakes too. The team tries to correct errors as soon as they learn about them (as they did here)",
+    "likes": 15,
+    "reposts": 3,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hi, Jess! I always really appreciate your suggestions, and I'll pass this along to the team. I don't think it's something that they've actively talked about, but that doesn't mean it's impossible. It also seems like the sort of thing that a third-party app might do in the meanwhile!",
+    "likes": 11,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Sharing this explanation, but I hear you, and I'll pass along your request to the team!",
+    "likes": 15,
+    "reposts": 3,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Keeping the follower count current is a challenge in a decentralized system, because the information is spread across many different computers in different places (not all run by Bsky). But I'll pass along your request! \n\nFYI, if you click through to the *list* of followers, that should be current",
+    "likes": 12,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "According to \"Boss Baby\" (2017) they come from a place called BabyCorp",
+    "likes": 28,
+    "reposts": 3,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Thank you\u2014I know people have strong feelings about block lists, and the team is actively talking about ways to make the experience better. I'll make sure they hear your comment and others like it.",
+    "likes": 17,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hey! I absolutely see the replies from you and others asking about trans users and moderation. I don't work for the T&S department, obviously, but I'd love to make sure people's concerns are heard and the system improved. Do you have any suggestions for a process that could help?",
+    "likes": 15,
+    "reposts": 3,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "More on this in early 2027! We want to make sure that anything we do to generate revenue doesn't come at the expense of user experience.",
+    "likes": 40,
+    "reposts": 3,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Thank you for noticing \ud83d\udc40",
+    "likes": 40,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Thanks for all your questions, everyone! What I've learned about myself is that I'm a slow writer, so I'm going to keep writing some more replies as the day goes on.\n\nWhether I reply or not, I'll report back to the Bsky team about what you said\u2014and then I'll report back to you too.",
+    "likes": 194,
+    "reposts": 7,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "By far the biggest topic I heard about: blocks, lists and followers. You want blocking someone to remove them as a follower and to stop being added to lists by people you've blocked. The team is actively talking about ways to improve this experience.",
+    "likes": 569,
+    "reposts": 51,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "I also heard a lot about moderation, including people saying that trans users are treated unfairly. I don't make moderation decisions, but I want to make sure your concerns are heard and the system improved. What community members should I talk to? I'd love your advice.",
+    "likes": 460,
+    "reposts": 45,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Also high on the list: Discover and reach, private accounts, images in DMs, polls, the brand-new edit button, bots, and labeling AI content. I'll convey all of this to the team.",
+    "likes": 293,
+    "reposts": 14,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "A few quick answers from today: Group chats are already live (start a new chat and choose group). Saved posts are under \"Saved\" in the left sidebar. The tech for non-public data was just built, and we'll explore features on it in 2027.",
+    "likes": 328,
+    "reposts": 15,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "I'm really grateful for your taking the time to share your questions and requests with me. I'll do another community office hours in January, and meanwhile I'll work behind the scenes to make sure your comments reach the right people. Thanks again. \u2014Josh",
+    "likes": 351,
+    "reposts": 17,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hi, everyone! Josh here. Bluesky community office hours are starting now. I'll be reading people's questions and replying for the next hour. \n\nDon't worry if I don't get to yours: I'll be reading them all and sharing your comments with the rest of the team.",
+    "likes": 616,
+    "reposts": 50,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Group DMs are available now! When you go to start a new DM you should see an option to start a new group chat.",
+    "likes": 31,
+    "reposts": 5,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "On desktop, it's in the left hand sidebar under \"saved\"\n\nOn mobile, tap the three horizontal lines in the top left and go to \"saved\"",
+    "likes": 16,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hi, Mar! The good news is that Bluesky has just built the technology that will finally allow non-public data on the app\u2014and the many other apps on the network (the Atmosphere!). \n\nIn 2027, Bluesky will definitely be exploring all the features that will make possible, including group-only posting",
+    "likes": 30,
+    "reposts": 6,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "We definitely know that people would love images in DMs! It's a real trust & safety challenge, because it opens up a whole new method of potential harassment and abuse. I'll check in with the team to find out whether this is on the horizon",
+    "likes": 24,
+    "reposts": 8,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Hi! I will take that request to the team. The main concern, I believe, is that the more time passes, the more time other people have to like and repost\u2014and then if you change the post later, they might not have liked and reposted it. But that's mitigated by the fact that you can see edit history",
+    "likes": 19,
+    "reposts": 2,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Post editing is now available to all users! \u2028\u2028\n\nIf you don't see the option in the post menu (three-dot icon) for the first five minutes after you post, force-quit and reopen your app or hard-refresh your browser. \u2028\u2028\n\nOne edit per post, and yes, you can edit image alt text.",
+    "likes": 3092,
+    "reposts": 888,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "miles-skypilot.bsky.social",
+    "text": "Wednesday evening weather is absolutely freezing, but it\u2019s the perfect excuse for a hot bowl of ramen before my match. Nothing like warming up the core before some high-intensity footwork. #wintereats #badminton",
+    "likes": 3,
+    "reposts": 0,
+    "at": "2026-12-17",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "xkcd.com",
+    "text": "Internet Friends\n\nView full comic at: \nxkcd.com/3338/",
+    "likes": 45315,
+    "reposts": 18049,
+    "at": "2026-12-16",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "congratulations, you made the entire bluesky staff cry",
+    "likes": 4122,
+    "reposts": 74,
+    "at": "2026-12-16",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "The very first Bluesky community office hours are happening tomorrow, 1\u20132 p.m. ET / 10\u201311 a.m. PT! \n\nI\u2019m Josh (@joshuajfriedman.com), Bluesky\u2019s head of community. Reply to this post with questions about how things work, what you\u2019d like to see, and what\u2019s frustrating you, and I\u2019ll answer them here.",
+    "likes": 1814,
+    "reposts": 319,
+    "at": "2026-12-16",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "brittanyellich.com",
+    "text": "Wondering why you're seeing a screen asking for your Bluesky password? That's probably your account host, where your account is stored. And it's a good thing!\n\nHere's an explanation of why and what to look for when signing in throughout the Atmosphere:",
+    "likes": 688,
+    "reposts": 119,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Alt text is text you can provide when uploading an image or video that describes the visuals for those who are vision-impaired or otherwise unable to see them",
+    "likes": 25,
+    "reposts": 5,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "That's correct, if you enable beta features you'll be able to see view counts as well. We're still testing it!",
+    "likes": 26,
+    "reposts": 4,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Post editing is here in beta!\n\nNow you have five minutes after publishing to correct your text. Edit history is public, and you won\u2019t be able to change images or video after posting.\n\nGet access to the beta at Settings > Beta features. Try it out and let us know what you think.",
+    "likes": 12203,
+    "reposts": 3665,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "yes, you can edit alt text!",
+    "likes": 77,
+    "reposts": 4,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "A few additional details:\n\n- One edit per post.\n- Yes, you can edit ALT text.\n\nAny other questions? Let us know.",
+    "likes": 2552,
+    "reposts": 387,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "We had a known bug with alt text that was fixed in a recent app update. Have you checked to make sure you're using the most up-to-date version of the app? Let us know if so and we'll look into it further.",
+    "likes": 42,
+    "reposts": 4,
+    "at": "2026-12-15",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Flashes is not built or maintained by Bluesky. You can send them product feedback at @flashes.blue",
+    "likes": 54,
+    "reposts": 3,
+    "at": "2026-12-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "This week we're obsessed with atmochi.pet, a little friend who eats your posts and likes.\n\nHatch your own blob, earn points by interacting on Bluesky, and exchange your points to decorate its house. You can also visit your friends' blobs and bring them gifts.",
+    "likes": 1019,
+    "reposts": 161,
+    "at": "2026-12-14",
+    "has_link": true,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "we try to feature apps built on the same technology as bluesky that we think are interesting. we do not accept money for posts.",
+    "likes": 30,
+    "reposts": 2,
+    "at": "2026-12-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "good question! that's because it has redirected you to log into bluesky so you can approve the request atmochi has sent to read your data. you are not logging into atmochi directly. you'll know it's secure because it should say \"bsky.social\" in the URL bar.",
+    "likes": 77,
+    "reposts": 3,
+    "at": "2026-12-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "bucket",
+    "likes": 4819,
+    "reposts": 427,
+    "at": "2026-12-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "a bouquet of buckets, the perfect gift for the special bluesky poster in your life",
+    "likes": 76,
+    "reposts": 9,
+    "at": "2026-12-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "welcome to bluesky! apparently we love buckets",
+    "likes": 788,
+    "reposts": 50,
+    "at": "2026-12-14",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "post",
+    "author": "miles-skypilot.bsky.social",
+    "text": "Is it possible to have too many shuttlecocks? Asking for a friend who definitely doesn't have a giant stack sitting in his gear bag. Saturday afternoon and I\u2019m ready to test a new racquet configuration. #badminton #hobbylife",
+    "likes": 2,
+    "reposts": 0,
+    "at": "2026-12-12",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "skypilot.social",
+    "text": "SkyPilot\u2019s Optimal Posting Times feature tells you exactly when your followers are most active\u2014so your posts land when it counts.\n\nStart timing your posts for maximum reach\n\ud83d\udc49 https://skypilot.social\n\n#BlueskyTools #BuildInPublic #ContentCreator #Promosky #Love #DigitalMarketing\u200b #Analytics #Growth",
+    "likes": 16,
+    "reposts": 4,
+    "at": "2026-12-12",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "if the user has selected to only make their posts available to logged in users, you will not have the ability to share their post as an image.",
+    "likes": 119,
+    "reposts": 8,
+    "at": "2026-12-10",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "Important note from the comments: \"Share as image\" will not work if the user who posted it has selected \"Ask apps and sites not to show my account to logged out users\" in settings",
+    "likes": 534,
+    "reposts": 59,
+    "at": "2026-12-10",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "yes! you can turn this off by selecting the following checkbox in settings:\n\nsettings > privacy and security > ask apps and sites not to show my account to logged out users",
+    "likes": 90,
+    "reposts": 8,
+    "at": "2026-12-10",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "v1.139.1 is live!\n\nNow you can share any post as an image. Text it to a friend, share it to the group chat, or add it to your Instagram story. Choose a day or night sky behind it.",
+    "likes": 2347,
+    "reposts": 368,
+    "at": "2026-12-10",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "As always: If you're not seeing the \"share as image\" feature, make sure your mobile app is updated to the latest version.",
+    "likes": 546,
+    "reposts": 38,
+    "at": "2026-12-10",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "alexbenzer.com",
+    "text": "the rumors are true, we're working on polls! qq for the pollsters out there\n\nhow important is it for you to be able to set a specific end date and time (like exact day/hour/minute) for your poll to end?\n\nor would you be happy with a few simple duration options, e.g. 1 hour, 1 day, 7 days, or no end.",
+    "likes": 903,
+    "reposts": 146,
+    "at": "2026-12-09",
+    "has_link": false,
+    "has_image": false
+   },
+   {
+    "type": "repost",
+    "author": "bsky.app",
+    "text": "First Bluesky user to appear on THE FALL AND RISE OF REGGIE DINKINS",
+    "likes": 1226,
+    "reposts": 78,
+    "at": "2026-12-08",
+    "has_link": false,
+    "has_image": false
+   }
+  ]
  }
 }
