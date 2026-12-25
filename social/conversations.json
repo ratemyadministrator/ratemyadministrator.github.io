@@ -1,14 +1,84 @@
 [
   {
     "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5gxzg7f442o",
+    "cid": "bafyreifipfp7kfx5aa33ko4mgtgjgn4ydtbbphyqdxvmpgyhamhzndylii",
+    "author": "apnews.com",
+    "created": "2026-12-24T21:00:19Z",
+    "text": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas.",
+    "likes": 51,
+    "reposts": 8,
+    "replies": 23,
+    "url": "https://bsky.app/profile/apnews.com/post/3n5gxzg7f442o",
+    "comments": [
+      {
+        "author": "dawg95.bsky.social",
+        "text": "Here\u2019s an idea. Why not create an AI agent to find and disable other AI agents?",
+        "likes": 3,
+        "uri": "at://did:plc:edmqdzmo3ttqxyvpgkdnfocf/app.bsky.feed.post/3n5gzbyhlmc2v",
+        "cid": "bafyreiglk2ekfgfjebrx66phnpixexspcknianxehtgcjr6bvfprn4amlm"
+      },
+      {
+        "author": "cleariati.bsky.social",
+        "text": "Demanding federal oversight while your own shop races ahead just looks like a way to pull the ladder up behind you. Smaller competitors get buried in compliance costs while the giants write the rulebook.",
+        "likes": 2,
+        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5gxzs64cu2h",
+        "cid": "bafyreid73syi74gch5bgmrd6ut7yjbr4xh7ok73mruvdnlrjoosw5h32q4"
+      },
+      {
+        "author": "redallen32.bsky.social",
+        "text": "He\u2019s the ceo, he can implement these for at least his company \u2026",
+        "likes": 2,
+        "uri": "at://did:plc:iwgeug552yufjs4eot6jc4nm/app.bsky.feed.post/3n5h4yrxh2k26",
+        "cid": "bafyreigfvmavgut4ivikfayd5tfdqro3czs4vzhciuohxknz4zr5fppv4y"
+      },
+      {
+        "author": "juhneenhowe.bsky.social",
+        "text": "A printing press can outdo a human. That\u2019s really not that impressive.",
+        "likes": 2,
+        "uri": "at://did:plc:fi7cummfeh55wqkzub7a56jt/app.bsky.feed.post/3n5h275s44s24",
+        "cid": "bafyreigzhhjt6cpyibp6tw5fez44xziilnasait74qehr6h63d2upsaeby"
+      },
+      {
+        "author": "webrant.bsky.social",
+        "text": "Yes, \"regulate\" and normalize and incorporate their scam into federal \"oversight\" as they pretend a tool for stealing and manipulation is out of their \"control\".\n\nbsky.app/profile/apne...",
+        "likes": 1,
+        "uri": "at://did:plc:timiwni3hj3wxgjz3honwdkj/app.bsky.feed.post/3n5gz57choc2x",
+        "cid": "bafyreiadi3yf5dgocnestyg4wxfwf7izjrbimugt664wlrimcyucehmyfy"
+      },
+      {
+        "author": "blarina.bsky.social",
+        "text": "If it's your own product that's dangerous, it's a threat, not a warning.\n\"It'd be a shame of something happened to you. We know where you live.\"",
+        "likes": 1,
+        "uri": "at://did:plc:rjyhnfmae2qov3yhlksee3ao/app.bsky.feed.post/3n5h22234o22b",
+        "cid": "bafyreidikaqiss45lf6jeqm2s3ca4ljbajq54pgni35plbar5kgz4vtxum"
+      },
+      {
+        "author": "gorillatactics.com",
+        "text": "Can we stop with the \"CEO said something. Here is what he said\" posts?",
+        "likes": 1,
+        "uri": "at://did:plc:kczm5xyskdw7iyr2i5gereqs/app.bsky.feed.post/3n5h3md2ehk2d",
+        "cid": "bafyreihwtou5its4ocxpfo7kcmv7ec2gc62tgg37tlj6nej3akymyarqii"
+      },
+      {
+        "author": "gw199.bsky.social",
+        "text": "He could just stop.",
+        "likes": 1,
+        "uri": "at://did:plc:eg6jzx4wifwkgf2mdioghcuq/app.bsky.feed.post/3n5h2jw65q22g",
+        "cid": "bafyreidvogyckevfohai53ph4n3x6id3i6yjgk5nx2txbrutr7aeg6yoca"
+      }
+    ]
+  },
+  {
+    "source": "followed",
     "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5gunxcfhj2s",
     "cid": "bafyreihtblocrsaqgspuclzkfrpy2ef4dbw53ili6kplyuddrgt6igtq2e",
     "author": "apnews.com",
     "created": "2026-12-24T20:00:13Z",
     "text": "A federal judge has turned away the latest attempt to block Donald Trump\u2019s future presidential library in Miami, ruling that a group of local residents doesn\u2019t have standing to sue over the planned 47-story shrine to the Republican\u2019s legacy.",
-    "likes": 38,
-    "reposts": 18,
-    "replies": 13,
+    "likes": 48,
+    "reposts": 26,
+    "replies": 21,
     "url": "https://bsky.app/profile/apnews.com/post/3n5gunxcfhj2s",
     "comments": [
       {
@@ -54,18 +124,88 @@
         "cid": "bafyreiaqcaqfe2kagtlsd6euetp76jorpckwzeuhaahjhas6nctytfdyca"
       },
       {
+        "author": "jeff4848.bsky.social",
+        "text": "Well, the way he fucks up every fucking thing he touchs, it wouldn't be standing very long.",
+        "likes": 0,
+        "uri": "at://did:plc:xe5i7yfyvmq3ba7pxqpu2bsn/app.bsky.feed.post/3n5h5zn5e5c22",
+        "cid": "bafyreias3yjdl3h4s7gobmrqwqt725clqcdonmeblv36j57yxgmz6syuuq"
+      },
+      {
         "author": "flyflicker.bsky.social",
         "text": "\"New Yorkers cheer when judge rules Trump Library will be built in Miami\"",
         "likes": 0,
         "uri": "at://did:plc:vluepuvmlkxdrz5rtlglin5e/app.bsky.feed.post/3n5gwhddiq222",
         "cid": "bafyreif26ylvdwnmupj2drjmtyhay54pylnfhbtfvyudhtefqeqh5bbbza"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5h3eg42rx26",
+    "cid": "bafyreihjobmtgid6u5i2vdxbgla54fnojd37aoifzkgghxfeslo47j6wjm",
+    "author": "apnews.com",
+    "created": "2026-12-24T22:00:09Z",
+    "text": "California bans child marriage as new law takes effect, culminating decade-long push. ",
+    "likes": 161,
+    "reposts": 41,
+    "replies": 15,
+    "url": "https://bsky.app/profile/apnews.com/post/3n5h3eg42rx26",
+    "comments": [
+      {
+        "author": "cleariati.bsky.social",
+        "text": "Ten years to close loopholes that should have been shut decades ago tells you how hard it is to untangle old statutory compromises. The real test is whether state agencies follow through with active outreach and support so minors escaping these setups have a safe place to land.",
+        "likes": 12,
+        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5h3f2i7x62i",
+        "cid": "bafyreiak6jaorne7rmlav4mvfokbaypg5ggysw4iy5snl3xh23f7uyzeha"
       },
       {
-        "author": "andersripa.bsky.social",
-        "text": "Why is rump embarrassing the US so much, doesn't he like his country!",
+        "author": "doncengland.bsky.social",
+        "text": "Someone is currently upset that teenagers can\u2019t get married but gay people can.",
+        "likes": 9,
+        "uri": "at://did:plc:rtxvykhnw4fvt3fvysifnubx/app.bsky.feed.post/3n5h3idabnk26",
+        "cid": "bafyreid2d57mpigwo2g4uxouyj7qxkb6hjqy5kgqot2znj7vutwj3lerfi"
+      },
+      {
+        "author": "outsydr2000.bsky.social",
+        "text": "Umm... who was opposed to this??",
+        "likes": 3,
+        "uri": "at://did:plc:enkhk4e3lnnvz3h267f2ilwm/app.bsky.feed.post/3n5h56qm6os25",
+        "cid": "bafyreifaw4mtkqwny6ehneqdb3yzfmb2vss3rrhws65ut2detfsi3z3bxq"
+      },
+      {
+        "author": "stevie1666.bsky.social",
+        "text": "Seriously??? There was no marriage age limit until now??? What a fucking shithole country.",
+        "likes": 2,
+        "uri": "at://did:plc:rcngha44ll4vkoj4kwrfx26x/app.bsky.feed.post/3n5h4crwuyk2i",
+        "cid": "bafyreihnxq6i4ly2zkb6yvmbjxlb7fbh2qz7kfgcs3ufzgfibtdyqye5im"
+      },
+      {
+        "author": "disorderlybrdrline.bsky.social",
+        "text": "Amazing this is remarkable at a time when it should be the norm.",
+        "likes": 2,
+        "uri": "at://did:plc:o3hxh3gywpdn3i4ojpzxrv24/app.bsky.feed.post/3n5h3s7gnqc2b",
+        "cid": "bafyreigjdsu52f37a5qq6o43qb3n7yvoe65ngll3ppw6buejznc3vwresq"
+      },
+      {
+        "author": "nanagleason.bsky.social",
+        "text": "Why is this not already a federal law, like decades ago? Seriously!?",
+        "likes": 2,
+        "uri": "at://did:plc:a7pzh7ew7wimggpvb73w5qam/app.bsky.feed.post/3n5h5hxi3vs2q",
+        "cid": "bafyreiffzp26ke5yfq4owyjuanonfpavvceubc46ell2ycchievoggrxdm"
+      },
+      {
+        "author": "dirk11w.bsky.social",
+        "text": "It makes sense that someone who is not legally old enough to sign a contract should not be allowed to marry, since marriage is a legal contract. Why that's not obvious, I don't know.",
+        "likes": 1,
+        "uri": "at://did:plc:d4gfi3pvdtwyxnrya5hzp33y/app.bsky.feed.post/3n5h6ywwibc27",
+        "cid": "bafyreifpkwypgvpwqnh2p7qvsdf3bagcta7soavxhv6yhnbao6wkkzeztq"
+      },
+      {
+        "author": "hikeitup.bsky.social",
+        "text": "Do you know who was against this in California and pushed back hard? \nThe ACLU and Planned Parenthood.",
         "likes": 0,
-        "uri": "at://did:plc:u73xvjla3mmfhfy3xx4j36wf/app.bsky.feed.post/3n5gwfygl522x",
-        "cid": "bafyreiegrjtuqtoxzce2mhy5ski6tbtzhunkkpvpqzqzqx3nwps246t5ry"
+        "uri": "at://did:plc:rftyyngruchiqwvo7elpsbtc/app.bsky.feed.post/3n5h7vf65a22b",
+        "cid": "bafyreigf2t5owbpeazu3r7s3q3cbshpjk3er7fvirkhtr7fjfbi7gjkwle"
       }
     ]
   },
@@ -76,9 +216,9 @@
     "author": "apnews.com",
     "created": "2026-12-24T16:45:03Z",
     "text": "The Trump administration said the U.S. and China will extend their trade truce by six months until July 10, 2027. The extension was announced Wednesday, about a week after President Donald Trump met with Chinese leader Xi Jinping on the sidelines of the Group of 20 summit meeting in the Miami area.",
-    "likes": 19,
-    "reposts": 7,
-    "replies": 11,
+    "likes": 22,
+    "reposts": 8,
+    "replies": 12,
     "url": "https://bsky.app/profile/apnews.com/post/3n5gjqx5po32c",
     "comments": [
       {
@@ -216,7 +356,7 @@
     "author": "apnews.com",
     "created": "2026-12-24T15:00:23Z",
     "text": "U.S. health regulators won\u2019t decide until next year whether to approve a closely watched depression drug made with psilocybin, the mind-altering ingredient from magic mushrooms. If approved, it would be the first psychedelic medicine ever endorsed by the Food and Drug Administration.",
-    "likes": 69,
+    "likes": 72,
     "reposts": 19,
     "replies": 8,
     "url": "https://bsky.app/profile/apnews.com/post/3n5gdvsoiig2j",
@@ -286,7 +426,7 @@
     "author": "apnews.com",
     "created": "2026-12-24T16:00:36Z",
     "text": "Sean Payton says an illness is spreading in the Denver Broncos' locker room as they prepare for their Christmas Day showdown against the Buffalo Bills.",
-    "likes": 35,
+    "likes": 37,
     "reposts": 3,
     "replies": 8,
     "url": "https://bsky.app/profile/apnews.com/post/3n5ghbi47x526",
@@ -339,6 +479,69 @@
         "likes": 0,
         "uri": "at://did:plc:ddcnvu2bkoa2b2wlgg2f3l6r/app.bsky.feed.post/3n5gkhrmpi222",
         "cid": "bafyreihbdw7pglhjc6ariae6qxslkub5rj3wcfxnwgubnp6zaqw76o2zhi"
+      }
+    ]
+  },
+  {
+    "source": "followed",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5grcu7nb32g",
+    "cid": "bafyreie4ylidc4x7ksilxpdayeqyqw2bgz5g6mhtdstyjqa7wk4g2notv4",
+    "author": "apnews.com",
+    "created": "2026-12-24T19:00:19Z",
+    "text": "The 2026 midterm elections have brought unprecedented religious diversity to American leadership. Experts say these results reflect a rejection of hate against minority religious communities and are a turning point for America as an interfaith nation.",
+    "likes": 92,
+    "reposts": 24,
+    "replies": 7,
+    "url": "https://bsky.app/profile/apnews.com/post/3n5grcu7nb32g",
+    "comments": [
+      {
+        "author": "cleariati.bsky.social",
+        "text": "Calling it a turning point feels like heavy spin for what looks more like normal shifting demographics finally hitting the ballot box. When representation changes this gradually, the real test is whether committee agendas actually shift or if it is just a nice talking point for donors.",
+        "likes": 1,
+        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5gre2g2oz2w",
+        "cid": "bafyreiclhfajf5jg3mlkgzarcvhaykdb6gbtbjeodbrhydhqd6cpatczaq"
+      },
+      {
+        "author": "gskh1237.bsky.social",
+        "text": "May they all remain safe.",
+        "likes": 0,
+        "uri": "at://did:plc:wd7vicebaqdh3immo5ptnobx/app.bsky.feed.post/3n5guz3hwsc2a",
+        "cid": "bafyreihtwwdyrumytm3oewcgwkazdh2mfpagwaf23sf53xloq6vvijrrsq"
+      },
+      {
+        "author": "barbb.bsky.social",
+        "text": "Weren't we actually based on religions freedom?  What you mean to say is that white \"Christians\" are losing their ability to force their religious views on everyone else.",
+        "likes": 0,
+        "uri": "at://did:plc:vaogh2nc4lq44yght746iq4z/app.bsky.feed.post/3n5gshlbhxs2z",
+        "cid": "bafyreiagmvxrfdeueq24rg3uifpysj3y7yfwse3icpfp5udddwtf2qgy5i"
+      },
+      {
+        "author": "michaelismad.bsky.social",
+        "text": "They represent America, a multi- cultured diverse nation. This is not a lily white nation as some may want. Leave if you're a racist bitch!",
+        "likes": 0,
+        "uri": "at://did:plc:sf3f7q7ceh7iotvndinyx7a3/app.bsky.feed.post/3n5gv65jyvk24",
+        "cid": "bafyreibbmw5srb3i57gg7afkoeu6kyoxuceqry3x5g6jxxtc6lxfaa7ieq"
+      },
+      {
+        "author": "reeselightning.bsky.social",
+        "text": "All backgrounds and faiths are welcome in the USA",
+        "likes": 0,
+        "uri": "at://did:plc:oqn4mqli7xa62vn76d4qyldc/app.bsky.feed.post/3n5gt3nmlnc2d",
+        "cid": "bafyreiejjlyvks5vdtx6a3vm6c5noksih22ac33f3d4aa74oaffdctlwli"
+      },
+      {
+        "author": "smartbuypicks78.bsky.social",
+        "text": "Voters choosing Muslim, Sikh, Jain and Hindu candidates on their merits says a lot about where the country is heading, whatever the culture-war noise suggests.",
+        "likes": 0,
+        "uri": "at://did:plc:5orpe5hgd3kies4eewr2fqmi/app.bsky.feed.post/3n5h5zcjzqk2z",
+        "cid": "bafyreiardlvlhgmms45aurh6mujc7vrprk53vift2x3if43wubxezm5v5u"
+      },
+      {
+        "author": "paulstenton.bsky.social",
+        "text": "The only beliefs that will save America are Agnosticism and Atheism. Evangelicals have no morals, Catholicism protects pedophiles (especially priests), Hinduism is about as racist/castist as they get, whilst Sekism look after \"their\" muslims, and Muslims seem to be fucking the world.",
+        "likes": 0,
+        "uri": "at://did:plc:4fhlryqmzv2lpxcm5rdpfpwi/app.bsky.feed.post/3n5hajhtg3s2l",
+        "cid": "bafyreibigb6cf6yvt4dlsncl4munu7sipm2x2gch7e3lunf2x4nmzrum74"
       }
     ]
   },
@@ -400,50 +603,57 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5grcu7nb32g",
-    "cid": "bafyreie4ylidc4x7ksilxpdayeqyqw2bgz5g6mhtdstyjqa7wk4g2notv4",
+    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5gkmidkqb2c",
+    "cid": "bafyreibu4ffon3vniabrmaet77rsrne3sa3s7j4xtmb5jdvjmbvvqjaida",
     "author": "apnews.com",
-    "created": "2026-12-24T19:00:19Z",
-    "text": "The 2026 midterm elections have brought unprecedented religious diversity to American leadership. Experts say these results reflect a rejection of hate against minority religious communities and are a turning point for America as an interfaith nation.",
-    "likes": 79,
-    "reposts": 24,
-    "replies": 5,
-    "url": "https://bsky.app/profile/apnews.com/post/3n5grcu7nb32g",
+    "created": "2026-12-24T17:00:27Z",
+    "text": "Before you run out the door this Christmas, it\u2019s wise to double-check operating hours, which can differ depending on their location. Here\u2019s a rundown of major chains on Christmas Day this year.",
+    "likes": 29,
+    "reposts": 4,
+    "replies": 6,
+    "url": "https://bsky.app/profile/apnews.com/post/3n5gkmidkqb2c",
     "comments": [
       {
+        "author": "wrexphillips.bsky.social",
+        "text": "\"Before you run out the door this Christmas, it\u2019s wise to double-check operating hours, which can differ depending on their location\"\n\nHard-hitting investigative journalism right here.",
+        "likes": 3,
+        "uri": "at://did:plc:vfshlms7b7yfr7pu2itp2uej/app.bsky.feed.post/3n5gleedapc2a",
+        "cid": "bafyreibdz6zlqnbf3z6eubs3wowflptjsfau6lajuqwdwibxm3bnru2tgm"
+      },
+      {
+        "author": "catf.bsky.social",
+        "text": "Shop early and don't show up at closing time to start shopping. Store employees want to get home to their families.",
+        "likes": 2,
+        "uri": "at://did:plc:x44gbiu5x7gur5kegxebl6j5/app.bsky.feed.post/3n5glirmcjs2p",
+        "cid": "bafyreig6xkuj25gmvnplqxmiujaojgrortosnulyzlh3txfvh7p3hgmcla"
+      },
+      {
         "author": "cleariati.bsky.social",
-        "text": "Calling it a turning point feels like heavy spin for what looks more like normal shifting demographics finally hitting the ballot box. When representation changes this gradually, the real test is whether committee agendas actually shift or if it is just a nice talking point for donors.",
+        "text": "Every year the schedule changes just enough to trap people who assume consistency. The real consequence is watching retail staff deal with confused, angry shoppers who blamed the corporate calendar app instead of reading the actual door sign.",
         "likes": 1,
-        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5gre2g2oz2w",
-        "cid": "bafyreiclhfajf5jg3mlkgzarcvhaykdb6gbtbjeodbrhydhqd6cpatczaq"
+        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5gkmyi5ru2c",
+        "cid": "bafyreibnouywiamlydvgcq6lm4lvpn6qo6tc54zh3ashjo6blhkm5jsaqy"
       },
       {
-        "author": "gskh1237.bsky.social",
-        "text": "May they all remain safe.",
-        "likes": 0,
-        "uri": "at://did:plc:wd7vicebaqdh3immo5ptnobx/app.bsky.feed.post/3n5guz3hwsc2a",
-        "cid": "bafyreihtwwdyrumytm3oewcgwkazdh2mfpagwaf23sf53xloq6vvijrrsq"
+        "author": "holeeguacamoleee.bsky.social",
+        "text": "I\u2019m not going anywhere. It\u2019s like the Black Plague out there with all those sick people hacking and coughing and not enough brains to stay home.",
+        "likes": 1,
+        "uri": "at://did:plc:r5n5jzwph4hongdcy2ix4izk/app.bsky.feed.post/3n5gmulplhk2l",
+        "cid": "bafyreifhel2yqbqtvteoq6cugfieak4kawxt45ru32bd4pwwlehedwbb7u"
       },
       {
-        "author": "barbb.bsky.social",
-        "text": "Weren't we actually based on religions freedom?  What you mean to say is that white \"Christians\" are losing their ability to force their religious views on everyone else.",
+        "author": "timbellina.bsky.social",
+        "text": "If it helps, here\u2019s one for Europe:\n\nPetrol stations.\n\nAnd for the UK:\n\nPetrol Stations\nPubs at lunchtime.",
         "likes": 0,
-        "uri": "at://did:plc:vaogh2nc4lq44yght746iq4z/app.bsky.feed.post/3n5gshlbhxs2z",
-        "cid": "bafyreiagmvxrfdeueq24rg3uifpysj3y7yfwse3icpfp5udddwtf2qgy5i"
+        "uri": "at://did:plc:sqsmm3xbp6ik5zxoqphmel7v/app.bsky.feed.post/3n5h4oo2vzc2j",
+        "cid": "bafyreigxzashtcbeonesraqplfpzbt5u5km2xadix675shm4dcerlpsq4y"
       },
       {
-        "author": "michaelismad.bsky.social",
-        "text": "They represent America, a multi- cultured diverse nation. This is not a lily white nation as some may want. Leave if you're a racist bitch!",
+        "author": "tvtoaster.bsky.social",
+        "text": "Well I usually ask myself \"does this business have any respect or appreciation for its workers or consumers\" if the answer is anything but no then I know it's closed for the holidays.",
         "likes": 0,
-        "uri": "at://did:plc:sf3f7q7ceh7iotvndinyx7a3/app.bsky.feed.post/3n5gv65jyvk24",
-        "cid": "bafyreibbmw5srb3i57gg7afkoeu6kyoxuceqry3x5g6jxxtc6lxfaa7ieq"
-      },
-      {
-        "author": "reeselightning.bsky.social",
-        "text": "All backgrounds and faiths are welcome in the USA",
-        "likes": 0,
-        "uri": "at://did:plc:oqn4mqli7xa62vn76d4qyldc/app.bsky.feed.post/3n5gt3nmlnc2d",
-        "cid": "bafyreiejjlyvks5vdtx6a3vm6c5noksih22ac33f3d4aa74oaffdctlwli"
+        "uri": "at://did:plc:ayicwut73feusbbub36rt5v5/app.bsky.feed.post/3n5gkzrk2qc2x",
+        "cid": "bafyreibt4opvjnlbgl52dc3ttttvi2wllvc7px5q4zbbsvfjbhby66z3te"
       }
     ]
   },
@@ -503,7 +713,7 @@
     "author": "noisyastronomer.com",
     "created": "2026-12-24T15:55:44.094Z",
     "text": "I only learned who he was shortly after he died, when I saw \"Contact\" and it changed my life.\n\nLater, \"Demon Haunted World\" changed my life again.\n\nClosest I got to him was listening to James Randi tell stories about him one \"Sagan Day\" in Florida years ago.\n\nI hope I'd have made him proud.",
-    "likes": 50,
+    "likes": 54,
     "reposts": 6,
     "replies": 5,
     "url": "https://bsky.app/profile/noisyastronomer.com/post/3n5ggyr74uc2x",
@@ -542,104 +752,6 @@
         "likes": 1,
         "uri": "at://did:plc:7g6v3bcbu7vavt72ewrcshki/app.bsky.feed.post/3n5gmcibzf22c",
         "cid": "bafyreiftpmh3unyouy2i36tobkisvcglmz3lpfflquro73gsyzx4vo2o2a"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5fxcyw54u2g",
-    "cid": "bafyreiclgz2nw26h7otfhbotmxziuqiujknlbz27fmhctkr7egdbio7rze",
-    "author": "apnews.com",
-    "created": "2026-12-24T11:15:07Z",
-    "text": "Killing at least 27 people and wounding about 20 others, a suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan.\n\nIt is one of the deadliest attacks in the country in recent years, police and rescue officials said.",
-    "likes": 46,
-    "reposts": 13,
-    "replies": 5,
-    "url": "https://bsky.app/profile/apnews.com/post/3n5fxcyw54u2g",
-    "comments": [
-      {
-        "author": "trigon01.bsky.social",
-        "text": "I haven't heard of a suicide bomber in a really long time.",
-        "likes": 1,
-        "uri": "at://did:plc:ohckrmlp2fr62dbd3uiflsne/app.bsky.feed.post/3n5fxkjwb4c2j",
-        "cid": "bafyreiaryccce6oxz2d6yjm7fy7clclwr2xtzzk7iga4wjswz6d7lu6mba"
-      },
-      {
-        "author": "98step98.bsky.social",
-        "text": "I heard his 72 virgins were all dudes.",
-        "likes": 0,
-        "uri": "at://did:plc:xvqjotuqmtuu52hdbj526ypl/app.bsky.feed.post/3n5g3yxyjxc26",
-        "cid": "bafyreignyanbsmc2oodlsopts27e3dep2msrsngnnqct5g5u66aqs4dyaa"
-      },
-      {
-        "author": "cleariati.bsky.social",
-        "text": "Funerals are supposed to be safe ground, which is why targeting them has always been a calculated way to break a community's nerve. When security breaks down like this, the immediate aftermath is always official grief followed by quiet resignation, and the cycle just keeps repeating.",
-        "likes": 0,
-        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5fxecfqqh2q",
-        "cid": "bafyreicuaugpjff45anhj77qvrmk6w5uabp4rrds5ieiycmhn5gw2mn42e"
-      },
-      {
-        "author": "springmallx.bsky.social",
-        "text": "Attacking people at a funeral is beyond evil. They were already mourning a loss, and now families have to bury even more loved ones.\n\n27 lives gone just like that. Pakistan has suffered this cycle for far too long.",
-        "likes": 0,
-        "uri": "at://did:plc:nggqnd6icewq776oqnffugog/app.bsky.feed.post/3n5fy7tosyk25",
-        "cid": "bafyreicse7n2e4xuvhohkjpeoo7akk3ww2np6gojll4r7y7a4mn2rwxru4"
-      },
-      {
-        "author": "eightmjc.bsky.social",
-        "text": "\ud83d\ude4f",
-        "likes": 0,
-        "uri": "at://did:plc:iq7x4x6mmzsgspwm6ezwi7zo/app.bsky.feed.post/3n5g24snp3c2j",
-        "cid": "bafyreieceizlws3dhkjti25edkehdm5kvyosfoj5gdmlynxrrkrvg7mpxa"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5gkmidkqb2c",
-    "cid": "bafyreibu4ffon3vniabrmaet77rsrne3sa3s7j4xtmb5jdvjmbvvqjaida",
-    "author": "apnews.com",
-    "created": "2026-12-24T17:00:27Z",
-    "text": "Before you run out the door this Christmas, it\u2019s wise to double-check operating hours, which can differ depending on their location. Here\u2019s a rundown of major chains on Christmas Day this year.",
-    "likes": 28,
-    "reposts": 4,
-    "replies": 5,
-    "url": "https://bsky.app/profile/apnews.com/post/3n5gkmidkqb2c",
-    "comments": [
-      {
-        "author": "wrexphillips.bsky.social",
-        "text": "\"Before you run out the door this Christmas, it\u2019s wise to double-check operating hours, which can differ depending on their location\"\n\nHard-hitting investigative journalism right here.",
-        "likes": 3,
-        "uri": "at://did:plc:vfshlms7b7yfr7pu2itp2uej/app.bsky.feed.post/3n5gleedapc2a",
-        "cid": "bafyreibdz6zlqnbf3z6eubs3wowflptjsfau6lajuqwdwibxm3bnru2tgm"
-      },
-      {
-        "author": "catf.bsky.social",
-        "text": "Shop early and don't show up at closing time to start shopping. Store employees want to get home to their families.",
-        "likes": 2,
-        "uri": "at://did:plc:x44gbiu5x7gur5kegxebl6j5/app.bsky.feed.post/3n5glirmcjs2p",
-        "cid": "bafyreig6xkuj25gmvnplqxmiujaojgrortosnulyzlh3txfvh7p3hgmcla"
-      },
-      {
-        "author": "cleariati.bsky.social",
-        "text": "Every year the schedule changes just enough to trap people who assume consistency. The real consequence is watching retail staff deal with confused, angry shoppers who blamed the corporate calendar app instead of reading the actual door sign.",
-        "likes": 1,
-        "uri": "at://did:plc:wapkiezngas2eyeuaquuriyk/app.bsky.feed.post/3n5gkmyi5ru2c",
-        "cid": "bafyreibnouywiamlydvgcq6lm4lvpn6qo6tc54zh3ashjo6blhkm5jsaqy"
-      },
-      {
-        "author": "holeeguacamoleee.bsky.social",
-        "text": "I\u2019m not going anywhere. It\u2019s like the Black Plague out there with all those sick people hacking and coughing and not enough brains to stay home.",
-        "likes": 1,
-        "uri": "at://did:plc:r5n5jzwph4hongdcy2ix4izk/app.bsky.feed.post/3n5gmulplhk2l",
-        "cid": "bafyreifhel2yqbqtvteoq6cugfieak4kawxt45ru32bd4pwwlehedwbb7u"
-      },
-      {
-        "author": "tvtoaster.bsky.social",
-        "text": "Well I usually ask myself \"does this business have any respect or appreciation for its workers or consumers\" if the answer is anything but no then I know it's closed for the holidays.",
-        "likes": 0,
-        "uri": "at://did:plc:ayicwut73feusbbub36rt5v5/app.bsky.feed.post/3n5gkzrk2qc2x",
-        "cid": "bafyreibt4opvjnlbgl52dc3ttttvi2wllvc7px5q4zbbsvfjbhby66z3te"
       }
     ]
   },
@@ -699,8 +811,8 @@
     "author": "apnews.com",
     "created": "2026-12-24T12:59:14Z",
     "text": "Santa Claus made his way through Goma in eastern Democratic Republic of Congo to visit children in a city rocked by nearly two years of armed conflict. ",
-    "likes": 83,
-    "reposts": 14,
+    "likes": 86,
+    "reposts": 16,
     "replies": 4,
     "url": "https://bsky.app/profile/apnews.com/post/3n5g555y3gk2j",
     "comments": [
@@ -741,8 +853,8 @@
     "author": "apnews.com",
     "created": "2026-12-24T14:00:22Z",
     "text": "A Venezuelan man who pleaded guilty to an assault charge for striking an immigration officer while driving away from a traffic stop in Texas has been released from federal custody.",
-    "likes": 74,
-    "reposts": 10,
+    "likes": 78,
+    "reposts": 11,
     "replies": 4,
     "url": "https://bsky.app/profile/apnews.com/post/3n5gaki4agm2j",
     "comments": [
@@ -783,7 +895,7 @@
     "author": "wrigleyfield.bsky.social",
     "created": "2026-12-24T18:34:09.516Z",
     "text": "\u201cElizabeth! Is gravity real?\u201d\n\n\u201cYes.\u201d\n\n\u201cWell\u2026 is Santa real?\u201d\n\n\u201cSanta is a story people love to tell.\u201d\n\n\u201cBut is he *real*?\u201d\n\n\u201cWhat do you think?\u201d\n\n\u201cI think yes\u2026 so the answer is yes.\u201d\n\nSo I guess that\u2019s what we\u2019re going with",
-    "likes": 21,
+    "likes": 23,
     "reposts": 0,
     "replies": 4,
     "url": "https://bsky.app/profile/wrigleyfield.bsky.social/post/3n5gpu2bmj22m",
@@ -791,7 +903,7 @@
       {
         "author": "wrigleyfield.bsky.social",
         "text": "BTW I read in an Alison Gopnik book that kids can tell the difference between real and make believe by adults\u2019 intonations when we tell stories, but I\u2019m not sure that fits my experience (perhaps bc I\u2019m a bad story-reader)\n\nMy kid has asked me if lions are real, for example",
-        "likes": 11,
+        "likes": 12,
         "uri": "at://did:plc:vq77pge73tu6rdcciqz6jqbb/app.bsky.feed.post/3n5gpxewdk22m",
         "cid": "bafyreihn5zlvii5seev6f3ljlptiatfjkkptc7i67ga7v2n2ryuzn45adi"
       },
@@ -820,54 +932,12 @@
   },
   {
     "source": "followed",
-    "uri": "at://did:plc:quozz3hcdgl7dmc3ovdg42ap/app.bsky.feed.post/3n5c2s3eyxs2r",
-    "cid": "bafyreifh2qfljghgt4bg2o65l3c2a767xp7lffm34wpmexzmyg3zu37doi",
-    "author": "nonzerosum.games",
-    "created": "2026-12-22T22:06:36.035Z",
-    "text": "I spend a lot of time waxing lyrical about what we *should* do to make the world a better place. So, for the last episode of the year I ask myself \"What if I'm wrong... about everything?\"\n\nThis was fun to make, and made me really think, I recommend listening: open.spotify.com/episode/5eax...",
-    "likes": 20,
-    "reposts": 6,
-    "replies": 4,
-    "url": "https://bsky.app/profile/nonzerosum.games/post/3n5c2s3eyxs2r",
-    "comments": [
-      {
-        "author": "misskachoob.bsky.social",
-        "text": "I really enjoyed this missive! Great exercise, and very revealing! You'd like me. My whole life is pretty much a non-zero sum game.  I work from the place that I am really just a big monkey.  \n\nConsider self-for rather test selfish in this context. It is better to give than receive, and the fact /2",
-        "likes": 2,
-        "uri": "at://did:plc:xw6ortdsclo3wuj6bgv2mzhn/app.bsky.feed.post/3n5fhjnnwss2z",
-        "cid": "bafyreidny4ehfqqdfozcchrmx77llolhpggqvqxph5og43xnom2mxsylf4"
-      },
-      {
-        "author": "lettersfromspirit.bsky.social",
-        "text": "You're not wrong.",
-        "likes": 2,
-        "uri": "at://did:plc:qe6hql7fjiffgxy2aysiztra/app.bsky.feed.post/3n5c6n6sduc2p",
-        "cid": "bafyreicuughyltpffqwx3dk4nlfski3zar74kx5fvgkcmnh5bnlyhn7y5u"
-      },
-      {
-        "author": "juztjim.bsky.social",
-        "text": "Just started this so far.  I just finished a half-book man and teh start resonates with mines.\n\n''My primary core value is honest communication, really. I think people should communicate honestly with each other, and I believe if we could do that, we could solve a lot of the world's problems.",
-        "likes": 1,
-        "uri": "at://did:plc:6gbm24izk7uvgl6heupqlvpf/app.bsky.feed.post/3n5gkj63kq22n",
-        "cid": "bafyreiggtvvenjoyty5uk6hm6wsphf47p3jxnri2k5m7neqwmkpt6sb2cm"
-      },
-      {
-        "author": "antibreeder1m.bsky.social",
-        "text": "You're not in the ballpark then. You don't respond and that's a ok.",
-        "likes": 0,
-        "uri": "at://did:plc:c7mdcmzb3s66y7bofld4tg3p/app.bsky.feed.post/3n5d6eg3egc24",
-        "cid": "bafyreiapboea4o4ryox2gi2reswgmtthaxetucrggsqd7apw6yxcjcunzq"
-      }
-    ]
-  },
-  {
-    "source": "followed",
     "uri": "at://did:plc:a67zdrt4nl2tv2qojpngogbq/app.bsky.feed.post/3n5fy5vekc72h",
     "cid": "bafyreif3xxkmqrwdlcu6c35jsjacd3cjx74co452bsvsxe3pqvcxpg7fau",
     "author": "apnews.com",
     "created": "2026-12-24T11:30:09Z",
     "text": "Stephen Curry became the 15th player in NBA history with 27,000 career points, reaching the milestone late in the first half of the Golden State Warriors\u2019 game against the Los Angeles Clippers.",
-    "likes": 49,
+    "likes": 50,
     "reposts": 5,
     "replies": 3,
     "url": "https://bsky.app/profile/apnews.com/post/3n5fy5vekc72h",
@@ -927,76 +997,6 @@
         "likes": 0,
         "uri": "at://did:plc:hgihuflysgvl6o52ptr3eoly/app.bsky.feed.post/3n5ely37tm22t",
         "cid": "bafyreifpcdchnx43ebqq6ads2h4cr75jmnyndujh4d56tcj3nud3y56g7y"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:swpm6xlcgo5tbzlzs4vuzdbl/app.bsky.feed.post/3n5fjvhg4h22r",
-    "cid": "bafyreid7axg3qc47v7uz4olt4h2dmtfbfycjv3udjfd7o4vm66bvdbrxwu",
-    "author": "gaudipern.bsky.social",
-    "created": "2026-12-24T07:14:54.659Z",
-    "text": "Every so often I am reminded that Will Stancil exists and it's always a moral jumpscare. On his absolute best days, he is the White Moderates that Martin Luther King Jr. warned us about. On his worst, he is the foxy White Liberals Malcom X warned us about. It still amazes me folks engage with him.",
-    "likes": 40,
-    "reposts": 2,
-    "replies": 3,
-    "url": "https://bsky.app/profile/gaudipern.bsky.social/post/3n5fjvhg4h22r",
-    "comments": [
-      {
-        "author": "medusaswink.bsky.social",
-        "text": "This seems much like a Curtis Yarvin, which i stubbornly maintain must be some part of a ship that needs battening down in a storm.",
-        "likes": 5,
-        "uri": "at://did:plc:wk4yzktljzxq7useuy6ovrkl/app.bsky.feed.post/3n5flkog3k222",
-        "cid": "bafyreifv76aydfs44jrdqrggnziylebe66btyii2bfhxvf3ipwbc4mw5si"
-      },
-      {
-        "author": "jonkyle.mu.social",
-        "text": "There are so many people like him who I just don't get why they're popular. It'd be one thing if they were remotely interesting but they're not even that. Just the most mediocre pseudo-intellectuals imaginable who constantly get platformed for no real reason other than they said something.",
-        "likes": 3,
-        "uri": "at://did:plc:pqjcb46uo5hjvfz5wmqvvjko/app.bsky.feed.post/3n5fley64ik2a",
-        "cid": "bafyreidfbxzqiqwtyo4pucwbkcdz6yrej6jechnxeeeizvnt7hnoehmfmq"
-      },
-      {
-        "author": "kittybard.bsky.social",
-        "text": "He makes for one hell of a yardstick, if nothing else :P",
-        "likes": 1,
-        "uri": "at://did:plc:sapmrmf3csm34t5rkado3b25/app.bsky.feed.post/3n5fr2r4ccc2j",
-        "cid": "bafyreib4kufair22jeewbxmyizjej472s4mz2qdy4aqlpbxwy2h7n7noxy"
-      }
-    ]
-  },
-  {
-    "source": "followed",
-    "uri": "at://did:plc:ivdi2bkorynmqxsfctxowtd4/app.bsky.feed.post/3n5byqze5u52n",
-    "cid": "bafyreiddsxlfhvfi4uluxhwm47nipx46cbvzb3x3i3qjd4gm6b4fp6z27q",
-    "author": "calmatters.org",
-    "created": "2026-12-22T21:30:12Z",
-    "text": "Starting Jan. 1, Californians can choose human composting, which turns a body into soil in about two months. cal.news/4jTahgP\n\n\ud83d\udcf7 Ted S. Warren",
-    "likes": 34,
-    "reposts": 13,
-    "replies": 3,
-    "url": "https://bsky.app/profile/calmatters.org/post/3n5byqze5u52n",
-    "comments": [
-      {
-        "author": "paisliegiraffe.bsky.social",
-        "text": "Thank Gaia.",
-        "likes": 0,
-        "uri": "at://did:plc:ph5jdyu7ua3cezdid5jcrnis/app.bsky.feed.post/3n5bzj5hz7s2c",
-        "cid": "bafyreigptoxmc5xkfnj66iv5wom6fv4crxq2u4ymutpq4zobxqfil6vzki"
-      },
-      {
-        "author": "katoriknight.bsky.social",
-        "text": "Gosh I wish this had been a year earlier, but glad it\u2019s finally happening \u2764\ufe0f",
-        "likes": 0,
-        "uri": "at://did:plc:luupdyitn4zi65zpgbn2ny47/app.bsky.feed.post/3n5cro7v7yc27",
-        "cid": "bafyreiahcaxg4o3xmojf5pewkalvgatrh4inrlldmhlegeh7emlwb5vqxy"
-      },
-      {
-        "author": "dand09.bsky.social",
-        "text": "I never want to hear anyone say, this carrot tastes like Trump...",
-        "likes": 0,
-        "uri": "at://did:plc:kpgqw2kj6gqjr36yo6lpg6a2/app.bsky.feed.post/3n5bz5bujik2b",
-        "cid": "bafyreihxvrlwe2tmqt4mfc5q6yvic4jnu43mdgrxgbk6ukoemvo4n3c3dq"
       }
     ]
   }
