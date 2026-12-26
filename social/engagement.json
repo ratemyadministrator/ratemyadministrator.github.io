@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:49",
+  "updated": "2026-12-26T09:07",
   "items": {
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4ifqmra5o2x": {
       "type": "post",
@@ -320,6 +320,18 @@
       "text": "Burnout often gets answered with a wellness email. Much of it is a workload problem: who assigns the extra work, whether it's paid, and whether anyone listens when people say it's too much. Compassion",
       "at": "2026-12-25T21:17:44.546637Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n5jjhibj5m2d",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n5jrz2ck3k26": {
+      "type": "post",
+      "id": "news-csu-teamsters-1222",
+      "kind": "news",
+      "text": "Teamsters Local 2010 says its CSU members voted by an overwhelming majority to strike statewide on Feb. 1 unless there is a fair contract, joining CFA faculty. Source: the union's own post. #HigherEd ",
+      "at": "2026-12-25T23:50:43.860138Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n5jrz2ck3k26",
       "like": 0,
       "repost": 0,
       "reply": 0,
