@@ -191,5 +191,17 @@
     "root_cid": "bafyreigr2idjiuzpzttmthz6sv5plb2z6foo25szouerq7isdoy2shrfva",
     "answered": false,
     "url": "https://bsky.app/profile/chriscrandall.bsky.social/post/3n5cb2i46u22x"
+  },
+  {
+    "uri": "at://did:plc:gkrq3cicnyxzejxmynmpw55x/app.bsky.feed.post/3n5mdnwwuav2c",
+    "cid": "bafyreiabheowbdtmqq6mguzkxefedkg2c5cn6cjdtqzgf64dgqyzzeqxp4",
+    "reason": "reply",
+    "author": "vpeli.bsky.social",
+    "text": "That is a sharp look at how power works. A dean who only says yes misses the chance to guide the ship. True leaders need the space to think and speak freely. It helps everyone when voices stay strong.",
+    "at": "2026-12-27T00:11:58.001Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n5lvvkju2w27",
+    "root_cid": "bafyreiehb4et6bzigksjfviixuasqx3tdw3ifoz3n4wz3w4hlos7a5dx4a",
+    "answered": false,
+    "url": "https://bsky.app/profile/vpeli.bsky.social/post/3n5mdnwwuav2c"
   }
 ]
