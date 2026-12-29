@@ -215,5 +215,17 @@
     "root_cid": "bafyreiant7kaj2abdiuitgpay2o5bgzjbkhfczadmq4ibgciil2xybwen4",
     "answered": false,
     "url": "https://bsky.app/profile/kmetzpaz.bsky.social/post/3n5ouupewsc2t"
+  },
+  {
+    "uri": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5rukytoj22q",
+    "cid": "bafyreiaatonf6fhn4n535pg762fnrmvsc4uizwaqwxsesr6qqg2xrlyqw4",
+    "reason": "reply",
+    "author": "davidsicairos.bsky.social",
+    "text": "This is a helpful guide. California college pay and leadership records should be easy for students and taxpayers to check.",
+    "at": "2026-12-29T04:57:51.853Z",
+    "root_uri": "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4fwjsgusw2b",
+    "root_cid": "bafyreibq4wjwef5kiadaxcvmci3z2ym4uoczmozawdlwajpjd5ljwainqu",
+    "answered": false,
+    "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5rukytoj22q"
   }
 ]
