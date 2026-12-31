@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-30T21:59",
+  "updated": "2026-12-31T00:57",
   "items": {
-    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4t32hzkg22b": {
-      "type": "post",
-      "id": "ed-leaving",
-      "kind": "editorial",
-      "text": "The faculty colleges lose aren't the ones who don't care. They're the ones who cared, asked questions, got labeled difficult, and finally decided their talent was worth more somewhere else.\n\nBad admin",
-      "at": "2026-12-16T23:01:21.033967Z",
-      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n4t32hzkg22b",
-      "like": 0,
-      "repost": 0,
-      "reply": 0,
-      "quote": 0
-    },
     "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n4tcwlbzaj2v": {
       "type": "post",
       "id": "article-adjunct-unpaid-hours",
@@ -344,6 +332,18 @@
       "text": "Open question for faculty and staff: when was the last time leadership asked for your feedback and then told you what changed? No names, just what happened. #AcademicSky #HigherEd",
       "at": "2026-12-30T01:16:54.631283Z",
       "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n5tyotf3m62d",
+      "like": 0,
+      "repost": 0,
+      "reply": 0,
+      "quote": 0
+    },
+    "at://did:plc:3vsyrvojrqsnwkzubmn5igcq/app.bsky.feed.post/3n5w67x442f24": {
+      "type": "post",
+      "id": "ed-calendar-1221",
+      "kind": "editorial",
+      "text": "\"It was on the calendar\" is not the same as \"you were paid for it.\"\n\nRequired events outside your assignment are work. Ask whether the contract covers them before you say yes.\n\n#FacultyUnion #Academic",
+      "at": "2026-12-30T22:01:16.859414Z",
+      "url": "https://bsky.app/profile/ratemyadmin.bsky.social/post/3n5w67x442f24",
       "like": 0,
       "repost": 0,
       "reply": 0,
