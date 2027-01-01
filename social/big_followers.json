@@ -1,15 +1,35 @@
 {
  "phranicholas.bsky.social": {
   "name": "Some Random Monk",
-  "followers": 40925,
+  "followers": 41028,
   "bio": "Educator. Community builder. \u2638\ufe0f monk. Tragically woke. Race traitor. Tends not to reply to DMs.",
-  "checked": "2026-12-25T09:32:21.676999+00:00",
+  "checked": "2027-01-01T10:16:51.531057+00:00",
   "recent": [
+   {
+    "type": "repost",
+    "author": "tjeerdroyaards.com",
+    "text": "Hoping for a more peaceful 2027. Happy new year everyone!\n\n#HappyNewYear #peace",
+    "likes": 37,
+    "reposts": 13,
+    "at": "2027-01-01",
+    "has_link": false,
+    "has_image": true
+   },
+   {
+    "type": "post",
+    "author": "phranicholas.bsky.social",
+    "text": "Welcome A.Altannar! Something good from \ud83c\uddfa\ud83c\uddf8 for a change! We could do with some new blood \ud83e\udd2d",
+    "likes": 7,
+    "reposts": 1,
+    "at": "2026-12-30",
+    "has_link": false,
+    "has_image": false
+   },
    {
     "type": "post",
     "author": "phranicholas.bsky.social",
     "text": "Flattered to be included in the latest Starter Pack from @funchatanime.bsky.social Happy Holidays and a Joyful New Year to all \ud83c\udf89 bsky.app/profile/did:...",
-    "likes": 4,
+    "likes": 6,
     "reposts": 0,
     "at": "2026-12-24",
     "has_link": false,
@@ -29,7 +49,7 @@
     "type": "repost",
     "author": "alisonfisk.bsky.social",
     "text": "A small bronze Buddha found far from home in a #VikingAge building on the small Swedish island of Helg\u00f6. \n\nThis exotic artefact probably originated in the Swat Valley, Pakistan, some 3,000 miles away.\n\nAn example of long-distance travel and exchange during the Viking Age.\n\n\ud83d\udcf7 by me\n\n#Archaeology",
-    "likes": 574,
+    "likes": 576,
     "reposts": 145,
     "at": "2026-12-06",
     "has_link": false,
@@ -169,8 +189,8 @@
     "type": "repost",
     "author": "kaitlinkallee.bsky.social",
     "text": "",
-    "likes": 4007,
-    "reposts": 770,
+    "likes": 4005,
+    "reposts": 769,
     "at": "2026-11-03",
     "has_link": false,
     "has_image": true
@@ -199,7 +219,7 @@
     "type": "repost",
     "author": "duchessofdis.bsky.social",
     "text": "",
-    "likes": 1402,
+    "likes": 1401,
     "reposts": 205,
     "at": "2026-10-24",
     "has_link": false,
@@ -259,8 +279,8 @@
     "type": "repost",
     "author": "quiltersblock.bsky.social",
     "text": "",
-    "likes": 7440,
-    "reposts": 3631,
+    "likes": 7441,
+    "reposts": 3630,
     "at": "2026-10-05",
     "has_link": false,
     "has_image": false
@@ -584,26 +604,6 @@
     "at": "2026-06-18",
     "has_link": false,
     "has_image": true
-   },
-   {
-    "type": "post",
-    "author": "phranicholas.bsky.social",
-    "text": "Joined the Nordic Conference on Religious Education from 8-11 June 2026 in #Helsinki \ud83c\uddeb\ud83c\uddee 120 delegates here seen resting from paper presentations on #superdiversity and #existential #resilience by visiting the National #OrthodoxChistian \u2626\ufe0f Cathedral #NCRE #AcademicSky",
-    "likes": 15,
-    "reposts": 1,
-    "at": "2026-06-11",
-    "has_link": false,
-    "has_image": true
-   },
-   {
-    "type": "repost",
-    "author": "npr.org",
-    "text": "The National Museum of Korea is home to the Room of Quiet Contemplation, which features two of South Korea's most treasured artworks: gilt-bronze bodhisattva statues from the 6th and 7th centuries. n.pr/4eeEGBZ",
-    "likes": 139,
-    "reposts": 19,
-    "at": "2026-06-11",
-    "has_link": true,
-    "has_image": false
    }
   ]
  },
